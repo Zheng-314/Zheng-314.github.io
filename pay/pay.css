@@ -1,0 +1,7 @@
+:root { color-scheme: light dark; --bg: #f7f7f5; --fg: #1d1d1b; --muted: #6b6b66; --card: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #161615; --fg: #ececea; --muted: #a3a39e; --card: #20201f; } }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", sans-serif; }
+.pay-card { box-sizing: border-box; width: min(440px, calc(100% - 32px)); padding: 32px; border-radius: 16px; background: var(--card); }
+.pay-card h1 { margin: 0 0 12px; font-size: 22px; }
+.pay-card p { margin: 0 0 8px; }
+.pay-en { color: var(--muted); font-size: 14px; }

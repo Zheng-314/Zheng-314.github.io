@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">Talos</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#19BC66"/><stop offset="1" stop-color="#067C3E"/></linearGradient></defs>
+  <rect width="100" height="100" rx="22.45" fill="url(#g)"/>
+  <path d="M44.9 13.4L51.6 13.5L58.1 14.8L64.2 17.3L69.6 20.8L74.3 25.2L78.0 30.3L80.7 35.9L82.3 41.8L82.8 47.9L82.2 53.8L80.6 59.5L77.9 64.7L74.5 69.2L70.3 73.0L65.5 75.9L60.4 77.9L55.1 78.8L49.7 78.8L44.6 77.8L39.8 76.0L35.5 73.3L31.8 69.9L28.8 66.0L26.7 61.7L25.4 57.1L24.9 52.5L25.4 47.9L26.6 43.6L28.5 39.7L31.1 36.2L34.3 33.3L37.8 31.1L41.6 29.7L45.5 28.9L49.5 28.9L53.2 29.6L56.7 31.0L59.9 32.9L62.5 35.3L64.6 38.1L66.1 41.2L67.0 44.4L67.3 47.7L67.0 50.8" fill="none" stroke="#FBFAF4" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="50" cy="50" r="9.5" fill="#FBFAF4"/>
+  <circle cx="50" cy="50" r="4" fill="#0B9A4E"/>
+</svg>

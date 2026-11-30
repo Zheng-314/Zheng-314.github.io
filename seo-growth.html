@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Talos 接入 Search Console、GA4 和 Bing Webmaster，持续检查技术问题、点击率、关键词与收录，把每个可改进的地方变成替你做好的修改。">
+  <link rel="canonical" href="https://taloswork.ai/seo-growth">
+  <link rel="alternate" hreflang="zh-CN" href="https://taloswork.ai/seo-growth">
+  <link rel="alternate" hreflang="en" href="https://taloswork.ai/en/seo-growth">
+  <link rel="alternate" hreflang="x-default" href="https://taloswork.ai/seo-growth">
+  <!-- seo:start -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Nexora AI Limited">
+  <!-- shared:head-assets:start -->
+  <link rel="icon" href="assets/icons/talos-mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/talos-mark-180.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="google-site-verification" content="IPTvV4vidGaiCMnrngnU-DQtm7iVMrESgZStfmhSJPE">
+  <meta name="baidu-site-verification" content="codeva-evFXj2d1aD">
+  <meta name="baidu-site-verification" content="codeva-H7sNpOCmf1">
+  <script src="assets/js/lang-redirect.js"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QCHZV1J5F0"></script>
+  <script src="assets/js/analytics.js"></script>
+  <!-- shared:head-assets:end -->
+  <link rel="alternate" type="text/markdown" href="https://taloswork.ai/seo-growth.md" title="Markdown 版本">
+  <link rel="alternate" type="application/json" href="https://taloswork.ai/content/site-facts.json" title="Talos 机器可读事实">
+  <link rel="index" type="application/json" href="https://taloswork.ai/content/manifest.json" title="Talos 内容清单">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Talos">
+  <meta property="og:title" content="SEO 增长｜Talos">
+  <meta property="og:description" content="Talos 接入 Search Console、GA4 和 Bing Webmaster，持续检查技术问题、点击率、关键词与收录，把每个可改进的地方变成替你做好的修改。">
+  <meta property="og:url" content="https://taloswork.ai/seo-growth">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:image" content="https://taloswork.ai/assets/images/social/talos-og-zh-cn.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Talos：让增长机会，主动来找你。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SEO 增长｜Talos">
+  <meta name="twitter:description" content="Talos 接入 Search Console、GA4 和 Bing Webmaster，持续检查技术问题、点击率、关键词与收录，把每个可改进的地方变成替你做好的修改。">
+  <meta name="twitter:image" content="https://taloswork.ai/assets/images/social/talos-og-zh-cn.png">
+  <meta name="twitter:image:alt" content="Talos：让增长机会，主动来找你。">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://taloswork.ai/#organization",
+          "name": "Nexora AI Limited",
+          "legalName": "Nexora AI Limited",
+          "url": "https://taloswork.ai/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://taloswork.ai/assets/icons/talos-mark-512.png",
+            "width": 512,
+            "height": 512
+          },
+          "email": "support@taloswork.ai",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "Hong Kong Business Registration Number",
+            "value": "80561870"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Flat/Room 1618A, 16/F, Pioneer Centre, 750 Nathan Road, Mong Kok, Kowloon",
+            "addressLocality": "Hong Kong",
+            "addressCountry": "HK"
+          },
+          "sameAs": [
+            "https://github.com/landerzhang/talos-releases"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://taloswork.ai/#website",
+          "url": "https://taloswork.ai/",
+          "name": "Talos",
+          "description": "Talos 是 AI 增长引擎：主动发现增长机会，变成任务并替你完成，让产品收获精准用户。",
+          "inLanguage": [
+            "zh-CN",
+            "en"
+          ],
+          "publisher": {
+            "@id": "https://taloswork.ai/#organization"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://taloswork.ai/#software",
+          "name": "Talos",
+          "url": "https://taloswork.ai/",
+          "description": "Talos 是 AI 增长引擎：主动发现增长机会，变成任务并替你完成，让产品收获精准用户。",
+          "applicationCategory": "BusinessApplication",
+          "applicationSubCategory": "AI growth engine",
+          "operatingSystem": "macOS 11 or later; Windows 10 or 11 x64",
+          "softwareVersion": "0.91.0",
+          "softwareRequirements": "macOS 11+ on Apple silicon or Intel; Windows 10/11 on x64",
+          "downloadUrl": "https://taloswork.ai/downloads",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "CNY",
+            "availability": "https://schema.org/InStock",
+            "url": "https://taloswork.ai/downloads"
+          },
+          "releaseNotes": "https://taloswork.ai/en/changelog",
+          "inLanguage": [
+            "zh-CN",
+            "en"
+          ],
+          "publisher": {
+            "@id": "https://taloswork.ai/#organization"
+          },
+          "sameAs": [
+            "https://github.com/landerzhang/talos-releases"
+          ]
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://taloswork.ai/seo-growth#webpage",
+          "url": "https://taloswork.ai/seo-growth",
+          "name": "SEO 增长｜Talos",
+          "description": "Talos 接入 Search Console、GA4 和 Bing Webmaster，持续检查技术问题、点击率、关键词与收录，把每个可改进的地方变成替你做好的修改。",
+          "dateModified": "2026-11-24",
+          "inLanguage": "zh-CN",
+          "isPartOf": {
+            "@id": "https://taloswork.ai/#website"
+          },
+          "about": {
+            "@id": "https://taloswork.ai/#software"
+          },
+          "publisher": {
+            "@id": "https://taloswork.ai/#organization"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://taloswork.ai/assets/images/social/talos-og-zh-cn.png",
+            "width": 1200,
+            "height": 630
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://taloswork.ai/seo-growth#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首页",
+              "item": "https://taloswork.ai/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "解决方案",
+              "item": "https://taloswork.ai/use-cases"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "SEO",
+              "item": "https://taloswork.ai/seo-growth"
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+  <!-- seo:end -->
+  <title>SEO 增长｜Talos</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/growth.css">
+  <!-- shared:site-shell-styles:start -->
+  <link rel="stylesheet" href="assets/css/site-shell.css">
+  <!-- shared:site-shell-styles:end -->
+</head>
+<body>
+  <!-- shared:header:start -->
+  <nav class="nav" aria-label="主导航">
+    <div class="container nav-inner">
+      <a title="Talos 首页" class="brand" href="/#top" aria-label="Talos 首页">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M44.9 13.4L51.6 13.5L58.1 14.8L64.2 17.3L69.6 20.8L74.3 25.2L78.0 30.3L80.7 35.9L82.3 41.8L82.8 47.9L82.2 53.8L80.6 59.5L77.9 64.7L74.5 69.2L70.3 73.0L65.5 75.9L60.4 77.9L55.1 78.8L49.7 78.8L44.6 77.8L39.8 76.0L35.5 73.3L31.8 69.9L28.8 66.0L26.7 61.7L25.4 57.1L24.9 52.5L25.4 47.9L26.6 43.6L28.5 39.7L31.1 36.2L34.3 33.3L37.8 31.1L41.6 29.7L45.5 28.9L49.5 28.9L53.2 29.6L56.7 31.0L59.9 32.9L62.5 35.3L64.6 38.1L66.1 41.2L67.0 44.4L67.3 47.7L67.0 50.8" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="50" cy="50" r="6.75" fill="none" stroke="currentColor" stroke-width="5.5"/>
+        </svg>
+        <span>talos</span>
+      </a>
+      <div class="nav-links" id="site-navigation">
+        <a href="/" title="首页">首页</a>
+        <a href="/scenarios" title="怎么运作">怎么运作</a>
+        <div class="nav-menu" data-nav-menu>
+          <a class="nav-menu-top" href="/use-cases" title="解决方案" aria-haspopup="true" aria-current="page">解决方案<svg class="nav-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="mega"><div class="mega-inner"><div class="mega-col"><a class="mega-head" href="/social-media-growth" title="社交媒体"><strong>社交媒体</strong></a><div class="mega-list"><a class="mega-link" href="/reddit-marketing" title="Reddit"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/reddit.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>Reddit</strong></span></a><a class="mega-link" href="/x-twitter-marketing" title="X"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/x.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>X</strong></span></a><a class="mega-link" href="/xiaohongshu-marketing" title="小红书"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/xhs.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>小红书</strong></span></a><a class="mega-link" href="/zhihu-marketing" title="知乎"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/zhihu.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>知乎</strong></span></a></div></div><div class="mega-col"><a class="mega-head" href="/seo-growth" title="SEO"><strong>SEO</strong></a><div class="mega-list"><a class="mega-link" href="/technical-seo-audit" title="技术体检"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/gsc.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>技术体检</strong></span></a><a class="mega-link" href="/seo-click-through-rate" title="点击率优化"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/gsc.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>点击率优化</strong></span></a><a class="mega-link" href="/seo-keyword-content" title="关键词与内容"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/google.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>关键词与内容</strong></span></a><a class="mega-link" href="/seo-indexing" title="收录与索引"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/bing.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>收录与索引</strong></span></a></div></div><div class="mega-col"><a class="mega-head" href="/geo-ai-search" title="GEO"><strong>GEO</strong></a><div class="mega-list"><a class="mega-link" href="/chatgpt-geo" title="ChatGPT"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/chatgpt.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>ChatGPT</strong></span></a><a class="mega-link" href="/deepseek-geo" title="DeepSeek"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/deepseek.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>DeepSeek</strong></span></a><a class="mega-link" href="/doubao-geo" title="豆包"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/doubao.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>豆包</strong></span></a><a class="mega-link" href="/perplexity-geo" title="Perplexity"><span class="mega-ico" aria-hidden="true"><img src="assets/images/logos/perplexity.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>Perplexity</strong></span></a></div></div></div></div>
+        </div>
+        <a href="/pricing" title="定价">定价</a>
+        <a href="/blog" title="博客">博客</a>
+      </div>
+      <div class="nav-actions">
+        <a title="切换到英文" class="language-switch" href="/en/seo-growth" lang="en" hreflang="en" aria-label="切换到英文"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+        <a title="下载 Talos" class="download" href="/downloads">下载 Talos</a>
+        <button class="mobile-menu" type="button" aria-label="打开菜单" data-open-label="打开菜单" data-close-label="关闭菜单" aria-expanded="false" aria-controls="site-navigation" data-site-menu-toggle><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <!-- shared:header:end -->
+
+  <main class="growth">
+<section class="ch-hero"><div class="ch-wrap">
+
+<div class="ch-hero-grid is-solo"><div>
+<span class="ch-eyebrow"><span class="ch-logo" aria-hidden="true"><img src="assets/images/logos/google.png" alt="" width="28" height="28" loading="lazy"></span>SEO</span>
+<h1 class="ch-h1"><span class="ch-nb">让搜索带来的流量，</span><span class="ch-nb">一项一项变多</span></h1>
+<p class="ch-lead">SEO 的机会大多藏在你已有的数据里。Talos 每天读数据、找问题、写好修改，必要时直接提交到你的官网仓库。</p>
+<div class="ch-actions"><a class="ch-btn primary" href="/downloads">免费试用 3 天</a><a class="ch-btn ghost" href="/scenarios">Talos 怎么运作</a></div>
+<div class="ch-logos"><span class="ch-logo lg" aria-hidden="true"><img src="assets/images/logos/gsc.png" alt="" width="28" height="28" loading="lazy"></span><span class="ch-logo lg" aria-hidden="true"><img src="assets/images/logos/gsc.png" alt="" width="28" height="28" loading="lazy"></span><span class="ch-logo lg" aria-hidden="true"><img src="assets/images/logos/google.png" alt="" width="28" height="28" loading="lazy"></span><span class="ch-logo lg" aria-hidden="true"><img src="assets/images/logos/bing.png" alt="" width="28" height="28" loading="lazy"></span></div>
+</div></div></div></section><section class="ch-sec mist"><div class="ch-wrap fade-up"><h2 class="ch-h2">SEO增长，难在哪里</h2><div class="ch-cards"><article class="ch-card"><span class="ch-num">01</span><h3>机会在数据里</h3><p>展示多点击少的页面、没被收录的文章、排在第二页的关键词，都是现成的增长空间。</p></article><article class="ch-card"><span class="ch-num">02</span><h3>改动要能验证</h3><p>每次修改都记录日期和前后数据，两到四周后对比效果。</p></article><article class="ch-card"><span class="ch-num">03</span><h3>技术与内容一起做</h3><p>从 sitemap、结构化数据到标题和正文，Talos 覆盖技术与内容两侧。</p></article></div></div></section><section class="ch-sec"><div class="ch-wrap fade-up"><h2 class="ch-h2">Talos 覆盖的SEO场景</h2><div class="ch-grid"><a class="ch-tile" href="/technical-seo-audit"><span class="ch-logo lg" aria-hidden="true"><img src="assets/images/logos/gsc.png" alt="" width="28" height="28" loading="lazy"></span><strong>技术体检</strong><span class="t">先把挡住搜索的技术问题清掉</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="ch-tile" href="/seo-click-through-rate"><span class="ch-logo lg" aria-hidden="true"><img src="assets/images/logos/gsc.png" alt="" width="28" height="28" loading="lazy"></span><strong>点击率优化</strong><span class="t">有展示没点击，就从标题和描述改起</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="ch-tile" href="/seo-keyword-content"><span class="ch-logo lg" aria-hidden="true"><img src="assets/images/logos/google.png" alt="" width="28" height="28" loading="lazy"></span><strong>关键词与内容</strong><span class="t">写用户正在搜的内容，而不是你想写的内容</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="ch-tile" href="/seo-indexing"><span class="ch-logo lg" aria-hidden="true"><img src="assets/images/logos/bing.png" alt="" width="28" height="28" loading="lazy"></span><strong>收录与索引</strong><span class="t">页面没被收录，就等于不存在</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div></div></section><section class="ch-sec mist"><div class="ch-wrap fade-up"><h2 class="ch-h2">其他领域</h2><div class="ch-grid three" style="grid-template-columns:repeat(2,1fr)"><a class="ch-tile" href="/social-media-growth"><span class="ch-logo lg" aria-hidden="true"><img src="assets/images/logos/reddit.png" alt="" width="28" height="28" loading="lazy"></span><strong>社交媒体</strong><span class="t">在用户聚集的社区，找到正在找你的人</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a><a class="ch-tile" href="/geo-ai-search"><span class="ch-logo lg" aria-hidden="true"><img src="assets/images/logos/chatgpt.png" alt="" width="28" height="28" loading="lazy"></span><strong>GEO</strong><span class="t">当用户问 AI 时，让答案里有你</span><span class="go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div></div></section><section style="position: relative; padding: 120px 24px 140px; overflow: hidden">
+      <div aria-hidden="true" style="position: absolute; left: 50%; top: 52%; width: 1000px; height: 520px; margin: -260px 0 0 -500px; background: radial-gradient(50% 50% at 50% 50%, rgba(63,196,138,0.28), rgba(255,255,255,0) 70%); filter: blur(10px)"></div>
+      <div class="cta-scene" style="position: relative; max-width: 1040px; margin: 0 auto; perspective: 1600px">
+        <div class="cta-card" style="position: relative; overflow: hidden; border-radius: 28px; padding: 76px 64px 72px; background: radial-gradient(90% 120% at 90% 0%, #E2F5EB 0%, rgba(226,245,235,0) 55%), linear-gradient(160deg, #FFFFFF 0%, #F6FBF8 60%, #EEF8F3 100%); color: var(--ink); border: 1px solid rgba(25,162,106,0.16); box-shadow: 0 1px 0 #FFFFFF inset, 0 50px 100px -60px rgba(14,122,78,0.45), 0 24px 48px -36px rgba(11,26,19,0.2)">
+          <!-- 网格与高光 -->
+          <div aria-hidden="true" style="position: absolute; inset: 0; background-image: linear-gradient(rgba(14,122,78,0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(14,122,78,0.06) 1px, transparent 1px); background-size: 44px 44px; -webkit-mask-image: radial-gradient(70% 90% at 80% 20%, #000, transparent 75%); mask-image: radial-gradient(70% 90% at 80% 20%, #000, transparent 75%)"></div>
+          <div aria-hidden="true" class="cta-shine" style="position: absolute; top: -40%; left: -30%; width: 60%; height: 180%; background: linear-gradient(105deg, rgba(255,255,255,0) 30%, rgba(255,255,255,0.7) 50%, rgba(255,255,255,0) 70%); transform: rotate(8deg)"></div>
+          <!-- 3D 标志 -->
+          <div class="cta-mark" aria-hidden="true" style="position: absolute; right: 72px; top: 50%; width: 220px; height: 220px; margin-top: -110px; border-radius: 52px; background: linear-gradient(150deg, #5FD6A2 0%, #19A26A 45%, #0B6B45 100%); box-shadow: inset 0 2px 0 rgba(255,255,255,0.5), inset 0 -10px 24px rgba(11,107,69,0.25), 0 36px 60px -24px rgba(14,122,78,0.5), 0 0 0 10px rgba(25,162,106,0.06), 0 0 80px rgba(63,196,138,0.25); display: flex; align-items: center; justify-content: center">
+            <svg width="132" height="132" viewBox="0 0 100 100" style="filter: drop-shadow(0 6px 10px rgba(0,0,0,0.25))"><path d="M44.9 13.4L51.6 13.5L58.1 14.8L64.2 17.3L69.6 20.8L74.3 25.2L78.0 30.3L80.7 35.9L82.3 41.8L82.8 47.9L82.2 53.8L80.6 59.5L77.9 64.7L74.5 69.2L70.3 73.0L65.5 75.9L60.4 77.9L55.1 78.8L49.7 78.8L44.6 77.8L39.8 76.0L35.5 73.3L31.8 69.9L28.8 66.0L26.7 61.7L25.4 57.1L24.9 52.5L25.4 47.9L26.6 43.6L28.5 39.7L31.1 36.2L34.3 33.3L37.8 31.1L41.6 29.7L45.5 28.9L49.5 28.9L53.2 29.6L56.7 31.0L59.9 32.9L62.5 35.3L64.6 38.1L66.1 41.2L67.0 44.4L67.3 47.7L67.0 50.8" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="50" cy="50" r="7.5" fill="#FFFFFF"></circle></svg>
+          </div>
+          <div style="position: relative; max-width: 560px">
+            <h2 style="margin: 0; font-size: 56px; line-height: 1.08; font-weight: 600; letter-spacing: -0.04em">让增长机会，<br><span style="background: linear-gradient(92deg, #0E7A4E 0%, #22A06B 60%, #4BBE8B 100%); -webkit-background-clip: text; background-clip: text; color: transparent">主动来找你。</span></h2>
+            <p style="margin: 22px 0 0; color: var(--muted); font-size: 17px; line-height: 1.7">下载 Talos，免费试用 3 天。<br>装上之后，马上就能看到第一批增长机会。</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 38px">
+              <a class="cta-btn" href="https://talos-dl-1256833134.cos.ap-guangzhou.myqcloud.com/v0.91.0/Talos-0.91.0-universal.dmg" target="_blank" rel="noopener" data-platform="mac" style="display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0 26px; border-radius: 14px; background: linear-gradient(180deg, #14915B, #0E7A4E); color: #FFFFFF; font-weight: 700; text-decoration: none; box-shadow: inset 0 1px 0 rgba(255,255,255,0.2), 0 14px 28px -14px rgba(14,122,78,0.7)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"></path></svg>下载 macOS 版</a>
+              <a class="cta-btn" href="https://talos-dl-1256833134.cos.ap-guangzhou.myqcloud.com/v0.91.0/Talos-Setup-0.91.0.exe" target="_blank" rel="noopener" data-platform="win" style="display: inline-flex; align-items: center; gap: 10px; min-height: 54px; padding: 0 24px; border-radius: 14px; background: #FFFFFF; border: 1px solid rgba(20,32,26,0.14); color: var(--ink); font-weight: 600; text-decoration: none; box-shadow: 0 8px 20px -16px rgba(11,26,19,0.4)"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"></path></svg>下载 Windows 版</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- shared:footer:start -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-column">
+          <div class="footer-brand-lockup">
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <path d="M44.9 13.4L51.6 13.5L58.1 14.8L64.2 17.3L69.6 20.8L74.3 25.2L78.0 30.3L80.7 35.9L82.3 41.8L82.8 47.9L82.2 53.8L80.6 59.5L77.9 64.7L74.5 69.2L70.3 73.0L65.5 75.9L60.4 77.9L55.1 78.8L49.7 78.8L44.6 77.8L39.8 76.0L35.5 73.3L31.8 69.9L28.8 66.0L26.7 61.7L25.4 57.1L24.9 52.5L25.4 47.9L26.6 43.6L28.5 39.7L31.1 36.2L34.3 33.3L37.8 31.1L41.6 29.7L45.5 28.9L49.5 28.9L53.2 29.6L56.7 31.0L59.9 32.9L62.5 35.3L64.6 38.1L66.1 41.2L67.0 44.4L67.3 47.7L67.0 50.8" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="50" cy="50" r="6.75" fill="none" stroke="currentColor" stroke-width="5.5"/>
+            </svg>
+            <span>talos</span>
+          </div>
+          <p class="footer-tagline">让增长机会，主动来找你。</p>
+        </div>
+        <div>
+          <h2 class="footer-heading">产品</h2>
+          <div class="footer-list"><a class="footer-item" href="/use-cases" title="解决方案">解决方案</a><a class="footer-item" href="/scenarios" title="怎么运作">怎么运作</a><a class="footer-item" href="/pricing" title="定价">定价</a><a class="footer-item" href="/downloads#latest" title="下载 Talos">下载 Talos</a><a class="footer-item" href="/downloads#requirements" title="系统要求">系统要求</a><a class="footer-item" href="/changelog" title="更新日志">更新日志</a></div>
+        </div>
+        <div>
+          <h2 class="footer-heading">资源</h2>
+          <div class="footer-list"><a class="footer-item" href="/blog" title="博客">博客</a><a class="footer-item" href="/learn" title="学习中心">学习中心</a><a class="footer-item" href="/faq" title="常见问题">常见问题</a><a class="footer-item" href="/about" title="关于 Talos">关于 Talos</a><a class="footer-item" href="/testimonials" title="用户声音">用户声音</a><a class="footer-item" href="https://github.com/landerzhang/talos-releases" title="发布仓库" target="_blank" rel="noopener">发布仓库</a></div>
+        </div>
+        <div>
+          <h2 class="footer-heading">联系</h2>
+          <div class="footer-list"><a class="footer-item" href="/contact" title="合作">合作</a><a class="footer-item" href="mailto:support@taloswork.ai" title="支持邮箱">支持邮箱</a><a class="footer-item" href="/privacy" title="隐私政策">隐私政策</a><a class="footer-item" href="/terms" title="服务条款">服务条款</a><a class="footer-item" href="/legal" title="法律信息">法律信息</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copyright">© 2026 Nexora AI Limited</span>
+        <div class="footer-social"><a class="footer-social-link" href="#" title="Reddit" aria-label="Reddit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg></a><a class="footer-social-link" href="#" title="X" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a><a class="footer-social-link" href="#" title="小红书" aria-label="小红书"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.405 9.879c.002.016.01.02.07.019h.725a.797.797 0 0 0 .78-.972.794.794 0 0 0-.884-.618.795.795 0 0 0-.692.794c0 .101-.002.666.001.777zm-11.509 4.808c-.203.001-1.353.004-1.685.003a2.528 2.528 0 0 1-.766-.126.025.025 0 0 0-.03.014L7.7 16.127a.025.025 0 0 0 .01.032c.111.06.336.124.495.124.66.01 1.32.002 1.981 0 .01 0 .02-.006.023-.015l.712-1.545a.025.025 0 0 0-.024-.036zM.477 9.91c-.071 0-.076.002-.076.01a.834.834 0 0 0-.01.08c-.027.397-.038.495-.234 3.06-.012.24-.034.389-.135.607-.026.057-.033.042.003.112.046.092.681 1.523.787 1.74.008.015.011.02.017.02.008 0 .033-.026.047-.044.147-.187.268-.391.371-.606.306-.635.44-1.325.486-1.706.014-.11.021-.22.03-.33l.204-2.616.022-.293c.003-.029 0-.033-.03-.034zm7.203 3.757a1.427 1.427 0 0 1-.135-.607c-.004-.084-.031-.39-.235-3.06a.443.443 0 0 0-.01-.082c-.004-.011-.052-.008-.076-.008h-1.48c-.03.001-.034.005-.03.034l.021.293c.076.982.153 1.964.233 2.946.05.4.186 1.085.487 1.706.103.215.223.419.37.606.015.018.037.051.048.049.02-.003.742-1.642.804-1.765.036-.07.03-.055.003-.112zm3.861-.913h-.872a.126.126 0 0 1-.116-.178l1.178-2.625a.025.025 0 0 0-.023-.035l-1.318-.003a.148.148 0 0 1-.135-.21l.876-1.954a.025.025 0 0 0-.023-.035h-1.56c-.01 0-.02.006-.024.015l-.926 2.068c-.085.169-.314.634-.399.938a.534.534 0 0 0-.02.191.46.46 0 0 0 .23.378.981.981 0 0 0 .46.119h.59c.041 0-.688 1.482-.834 1.972a.53.53 0 0 0-.023.172.465.465 0 0 0 .23.398c.15.092.342.12.475.12l1.66-.001c.01 0 .02-.006.023-.015l.575-1.28a.025.025 0 0 0-.024-.035zm-6.93-4.937H3.1a.032.032 0 0 0-.034.033c0 1.048-.01 2.795-.01 6.829 0 .288-.269.262-.28.262h-.74c-.04.001-.044.004-.04.047.001.037.465 1.064.555 1.263.01.02.03.033.051.033.157.003.767.009.938-.014.153-.02.3-.06.438-.132.3-.156.49-.419.595-.765.052-.172.075-.353.075-.533.002-2.33 0-4.66-.007-6.991a.032.032 0 0 0-.032-.032zm11.784 6.896c0-.014-.01-.021-.024-.022h-1.465c-.048-.001-.049-.002-.05-.049v-4.66c0-.072-.005-.07.07-.07h.863c.08 0 .075.004.075-.074V8.393c0-.082.006-.076-.08-.076h-3.5c-.064 0-.075-.006-.075.073v1.445c0 .083-.006.077.08.077h.854c.075 0 .07-.004.07.07v4.624c0 .095.008.084-.085.084-.37 0-1.11-.002-1.304 0-.048.001-.06.03-.06.03l-.697 1.519s-.014.025-.008.036c.006.01.013.008.058.008 1.748.003 3.495.002 5.243.002.03-.001.034-.006.035-.033v-1.539zm4.177-3.43c0 .013-.007.023-.02.024-.346.006-.692.004-1.037.004-.014-.002-.022-.01-.022-.024-.005-.434-.007-.869-.01-1.303 0-.072-.006-.071.07-.07l.733-.003c.041 0 .081.002.12.015.093.025.16.107.165.204.006.431.002 1.153.001 1.153zm2.67.244a1.953 1.953 0 0 0-.883-.222h-.18c-.04-.001-.04-.003-.042-.04V10.21c0-.132-.007-.263-.025-.394a1.823 1.823 0 0 0-.153-.53 1.533 1.533 0 0 0-.677-.71 2.167 2.167 0 0 0-1-.258c-.153-.003-.567 0-.72 0-.07 0-.068.004-.068-.065V7.76c0-.031-.01-.041-.046-.039H17.93s-.016 0-.023.007c-.006.006-.008.012-.008.023v.546c-.008.036-.057.015-.082.022h-.95c-.022.002-.028.008-.03.032v1.481c0 .09-.004.082.082.082h.913c.082 0 .072.128.072.128V11.19s.003.117-.06.117h-1.482c-.068 0-.06.082-.06.082v1.445s-.01.068.064.068h1.457c.082 0 .076-.006.076.079v3.225c0 .088-.007.081.082.081h1.43c.09 0 .082.007.082-.08v-3.27c0-.029.006-.035.033-.035l2.323-.003c.098 0 .191.02.28.061a.46.46 0 0 1 .274.407c.008.395.003.79.003 1.185 0 .259-.107.367-.33.367h-1.218c-.023.002-.029.008-.028.033.184.437.374.871.57 1.303a.045.045 0 0 0 .04.026c.17.005.34.002.51.003.15-.002.517.004.666-.01a2.03 2.03 0 0 0 .408-.075c.59-.18.975-.698.976-1.313v-1.981c0-.128-.01-.254-.034-.38 0 .078-.029-.641-.724-.998z"/></svg></a><a class="footer-social-link" href="#" title="知乎" aria-label="知乎"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.721 0C2.251 0 0 2.25 0 5.719V18.28C0 21.751 2.252 24 5.721 24h12.56C21.751 24 24 21.75 24 18.281V5.72C24 2.249 21.75 0 18.281 0zm1.964 4.078c-.271.73-.5 1.434-.68 2.11h4.587c.545-.006.445 1.168.445 1.171H9.384a58.104 58.104 0 01-.112 3.797h2.712c.388.023.393 1.251.393 1.266H9.183a9.223 9.223 0 01-.408 2.102l.757-.604c.452.456 1.512 1.712 1.906 2.177.473.681.063 2.081.063 2.081l-2.794-3.382c-.653 2.518-1.845 3.607-1.845 3.607-.523.468-1.58.82-2.64.516 2.218-1.73 3.44-3.917 3.667-6.497H4.491c0-.015.197-1.243.806-1.266h2.71c.024-.32.086-3.254.086-3.797H6.598c-.136.406-.158.447-.268.753-.594 1.095-1.603 1.122-1.907 1.155.906-1.821 1.416-3.6 1.591-4.064.425-1.124 1.671-1.125 1.671-1.125zM13.078 6h6.377v11.33h-2.573l-2.184 1.373-.401-1.373h-1.219zm1.313 1.219v8.86h.623l.263.937 1.455-.938h1.456v-8.86z"/></svg></a><a class="footer-social-link" href="#" title="抖音" aria-label="抖音"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/site-shell.js" defer></script>
+  <!-- shared:footer:end -->
+
+  <script src="assets/js/growth.js" defer></script>
+</body>
+</html>

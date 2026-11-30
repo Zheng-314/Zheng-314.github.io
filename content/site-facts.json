@@ -1,0 +1,146 @@
+{
+  "$schema": "https://taloswork.ai/content/site-facts.schema.json",
+  "schema_version": "1.0",
+  "last_verified": "2026-11-07",
+  "canonical_site": "https://taloswork.ai",
+  "entity": {
+    "product_name": "Talos",
+    "product_type": "desktop AI workspace",
+    "operator": {
+      "name": "Nexora AI Limited",
+      "jurisdiction": "Hong Kong",
+      "hong_kong_business_registration_number": "80561870",
+      "registered_address": "Flat/Room 1618A, 16/F, Pioneer Centre, 750 Nathan Road, Mong Kok, Kowloon, Hong Kong",
+      "contact_email": "support@taloswork.ai"
+    },
+    "official_urls": {
+      "website": "https://taloswork.ai",
+      "release_repository": "https://github.com/landerzhang/talos-releases",
+      "releases": "https://github.com/landerzhang/talos-releases/releases"
+    }
+  },
+  "positioning": {
+    "zh-CN": "Talos 不是问答工具，而是面向真实工作与日常事务的沉浸式 AI 工作空间。",
+    "en": "Talos isn’t built for quick Q&A. It is an immersive AI workspace for real work and everyday tasks."
+  },
+  "interface_languages": [
+    "zh-CN",
+    "en"
+  ],
+  "current_release": {
+    "version": "0.91.0",
+    "tag": "v0.91.0",
+    "published_at": "2026-11-07T03:11:29Z",
+    "prerelease": false,
+    "release_notes": "https://github.com/landerzhang/talos-releases/releases/tag/v0.91.0",
+    "installers": [
+      {
+        "platform": "macOS",
+        "architecture": "Universal 2",
+        "supported_processors": [
+          "Apple silicon",
+          "Intel x64"
+        ],
+        "minimum_os": "macOS 11",
+        "file_name": "Talos-0.91.0-universal.dmg",
+        "file_size_bytes": 291690344,
+        "download_url": "https://talos-dl-1256833134.cos.ap-guangzhou.myqcloud.com/v0.91.0/Talos-0.91.0-universal.dmg",
+        "sha256": "9c6d3c97d0ae39c71568ae6d8b25a09f0b74ccaee2e499d4c8874f2dd6675a21",
+        "security": [
+          "Developer ID signed",
+          "notarized by Apple"
+        ]
+      },
+      {
+        "platform": "Windows",
+        "architecture": "x64",
+        "supported_os": [
+          "Windows 10",
+          "Windows 11"
+        ],
+        "file_name": "Talos-Setup-0.91.0.exe",
+        "file_size_bytes": 194012459,
+        "download_url": "https://talos-dl-1256833134.cos.ap-guangzhou.myqcloud.com/v0.91.0/Talos-Setup-0.91.0.exe",
+        "sha256": "f802f183e57607afae0aa0385934d9ad7268555bd3a8ec482f8ffa99674629c6",
+        "installation_scope": "per-user",
+        "administrator_privileges_required": false
+      }
+    ],
+    "unsupported_installers": [
+      "Linux",
+      "Windows ARM64",
+      "MSI",
+      "portable Windows build"
+    ]
+  },
+  "capabilities": [
+    {
+      "id": "content-creation",
+      "zh-CN": "从图片生成推进到成套图文，并交付可发布的内容素材。",
+      "en": "Move from generated images to a coordinated set of ready-to-publish content assets."
+    },
+    {
+      "id": "scheduled-tasks",
+      "zh-CN": "按设定时间启动重复任务，并保留每次执行和结果。",
+      "en": "Start recurring tasks on schedule and retain each run and its results.",
+      "execution_condition": "Talos must be running at the scheduled time."
+    },
+    {
+      "id": "multi-file-processing",
+      "zh-CN": "在同一任务中处理多份不同格式的文件并直接交付结果。",
+      "en": "Work with multiple files and formats in one task, then deliver the finished files.",
+      "demonstrated_formats": [
+        "PDF",
+        "Word",
+        "PPTX",
+        "images"
+      ]
+    },
+    {
+      "id": "model-choice",
+      "zh-CN": "使用托管模型，或连接自己的模型账号或 API Key。",
+      "en": "Use hosted models, or connect your own model account or API key."
+    },
+    {
+      "id": "focused-workspace",
+      "zh-CN": "通过会话快速导航与全屏工作区保持复杂任务连续。",
+      "en": "Keep complex work connected with quick session navigation and a full-screen workspace."
+    }
+  ],
+  "model_access": {
+    "hosted_models": "Available after account sign-in and billed through included credits where applicable.",
+    "bring_your_own_key": "A user-provided API key is stored on the user's device, and requests go directly from the device to the relevant model service provider.",
+    "credit_ledger": "Transactions involving included credits are itemized in the product."
+  },
+  "data_handling": {
+    "design": "local-first",
+    "fully_offline": false,
+    "stored_on_device_by_default": [
+      "conversation history",
+      "authorized files",
+      "skills",
+      "configuration"
+    ],
+    "included_credit_requests": "Request content passes through the Talos gateway to the model service provider selected by the user for fulfillment and billing.",
+    "conversation_content_used_for_model_training": false,
+    "data_sold": false,
+    "website_analytics": "Self-hosted Umami analytics plus Google Analytics (cookie-based, processed by Google); website analytics data is not used for advertising."
+  },
+  "product_boundaries": [
+    "Local-first does not mean fully offline.",
+    "Ready-to-publish assets do not mean automatic publishing; the user decides whether and when to publish.",
+    "Scheduled tasks run while Talos is running.",
+    "Only DMG and EXE files are intended for first-time manual installation; update assets are managed by Talos in the background."
+  ],
+  "content_interfaces": {
+    "llms_index": "https://taloswork.ai/llms.txt",
+    "full_context_en": "https://taloswork.ai/llms-full.txt",
+    "full_context_zh_cn": "https://taloswork.ai/llms-full-zh.txt",
+    "content_manifest": "https://taloswork.ai/content/manifest.json",
+    "markdown_negotiation": [
+      "Append .md to a page route",
+      "Add the query parameter ?md",
+      "Send the request header Accept: text/markdown"
+    ]
+  }
+}

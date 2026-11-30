@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talos Changelog | Release History</title>
+  <meta name="description" content="Release notes for every Talos desktop version, synced automatically on release.">
+  <link rel="canonical" href="https://taloswork.ai/en/changelog">
+  <link rel="alternate" hreflang="zh-CN" href="https://taloswork.ai/changelog">
+  <link rel="alternate" hreflang="en" href="https://taloswork.ai/en/changelog">
+  <link rel="alternate" hreflang="x-default" href="https://taloswork.ai/changelog">
+<!-- shared:head-assets:start -->
+  <link rel="icon" href="../assets/icons/talos-mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icons/talos-mark-180.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="google-site-verification" content="IPTvV4vidGaiCMnrngnU-DQtm7iVMrESgZStfmhSJPE">
+  <meta name="baidu-site-verification" content="codeva-evFXj2d1aD">
+  <meta name="baidu-site-verification" content="codeva-H7sNpOCmf1">
+  <script src="../assets/js/lang-redirect.js"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QCHZV1J5F0"></script>
+  <script src="../assets/js/analytics.js"></script>
+  <!-- shared:head-assets:end -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Talos">
+  <meta property="og:title" content="Talos Changelog | Release History">
+  <meta property="og:description" content="Release notes for every Talos desktop version, synced automatically on release.">
+  <meta property="og:url" content="https://taloswork.ai/en/changelog">
+  <meta property="og:image" content="https://taloswork.ai/assets/images/social/talos-og-en.png?v=2aaccdbf">
+  <script type="application/ld+json" data-seog="page">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://taloswork.ai/en/changelog#webpage",
+      "url": "https://taloswork.ai/en/changelog",
+      "name": "Talos Changelog | Release History",
+      "description": "Release notes for every Talos desktop version, synced automatically on release.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://taloswork.ai/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://taloswork.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "en",
+          "item": "https://taloswork.ai/en"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Changelog",
+          "item": "https://taloswork.ai/en/changelog"
+        }
+      ]
+    }
+  ]
+}</script>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/legal.css">
+<!-- shared:site-shell-styles:start -->
+  <link rel="stylesheet" href="../assets/css/site-shell.css">
+  <!-- shared:site-shell-styles:end -->
+</head>
+<body>
+<!-- shared:header:start -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a title="Talos home" class="brand" href="/en/#top" aria-label="Talos home">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M44.9 13.4L51.6 13.5L58.1 14.8L64.2 17.3L69.6 20.8L74.3 25.2L78.0 30.3L80.7 35.9L82.3 41.8L82.8 47.9L82.2 53.8L80.6 59.5L77.9 64.7L74.5 69.2L70.3 73.0L65.5 75.9L60.4 77.9L55.1 78.8L49.7 78.8L44.6 77.8L39.8 76.0L35.5 73.3L31.8 69.9L28.8 66.0L26.7 61.7L25.4 57.1L24.9 52.5L25.4 47.9L26.6 43.6L28.5 39.7L31.1 36.2L34.3 33.3L37.8 31.1L41.6 29.7L45.5 28.9L49.5 28.9L53.2 29.6L56.7 31.0L59.9 32.9L62.5 35.3L64.6 38.1L66.1 41.2L67.0 44.4L67.3 47.7L67.0 50.8" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="50" cy="50" r="6.75" fill="none" stroke="currentColor" stroke-width="5.5"/>
+        </svg>
+        <span>talos</span>
+      </a>
+      <div class="nav-links" id="site-navigation">
+        <a href="/en/" title="Home">Home</a>
+        <a href="/en/scenarios" title="How It Works">How It Works</a>
+        <a href="/en/pricing" title="Pricing">Pricing</a>
+        <a href="/en/blog" title="Blog">Blog</a>
+      </div>
+      <div class="nav-actions">
+        <a title="Switch to Chinese" class="language-switch" href="/changelog" lang="zh-CN" hreflang="zh-CN" aria-label="Switch to Chinese"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>中文</span></a>
+        <a title="Download Talos" class="download" href="/en/downloads">Download Talos</a>
+        <button class="mobile-menu" type="button" aria-label="Open menu" data-open-label="Open menu" data-close-label="Close menu" aria-expanded="false" aria-controls="site-navigation" data-site-menu-toggle><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <!-- shared:header:end -->
+  <main>
+    <header class="legal-hero">
+      <div class="container legal-hero-inner">
+        <p class="eyebrow">Talos · Changelog</p>
+        <h1>Changelog</h1>
+        <p class="updated">Data synced：2026-11-23</p>
+      </div>
+    </header>
+    <div class="container legal-content">
+<section class="legal-section changelog-entry" id="v0.91.0">
+  <h2><a href="#v0.91.0">v0.91.0</a> <span class="changelog-meta">2026-11-07</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>One-click AI live on Douyin: a host chats, draws and answers comments, so you need not watch over the stream.</li>
+<li>Interface follows your system language: Talos opens in a language you know, and Settings can override it.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Tool durations: a file write shows its real time, not 2ms after a wait of minutes.</li>
+<li>Long chats: oversized history is compacted before a new message, so each turn costs less.</li>
+<li>Skill loading: a loaded skill is not loaded again, so long tasks cost less.</li>
+<li>Browser work: comments and replies are found by their words, so clicks land better, and learned reads carry over to other communities.</li>
+<li>Queue shortcut on Windows: Ctrl+Enter during a run queues your message.</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.90.0">
+  <h2><a href="#v0.90.0">v0.90.0</a> <span class="changelog-meta">2026-10-22</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Schedules on weekdays, weekends or chosen days: &quot;every weekday at 9&quot; becomes one rule, its card says Weekdays, and editing is a row of day toggles, instead of five identical tasks.</li>
+<li>Content ops that sounds like a person: posts and comments read like a regular on the platform, with no AI note, link or stock pitch, and bring in the product as its maker where it fits; platform rules show as one line of risk, never a stop.</li>
+<li>The browser reads same-site embedded frames: reports and export buttons inside a business system's frame can be read and clicked, with no hand-over to you.</li>
+<li>Faster, leaner browser work: every action returns the page it left, with fewer repeated skill loads, so the same post or comment takes far fewer rounds.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Expired model sign-ins: Talos renews the token and resends once, instead of failing every turn.</li>
+<li>A model account that needs signing in again: tasks and scheduled runs say so plainly, not just &quot;agent error&quot;.</li>
+<li>Smoother sign-in: you get feedback as soon as the code is entered, new users see their models soon after, and an error names the step that failed.</li>
+<li>Task titles: new tasks get a title from their content, not the first sentence cut short.</li>
+<li>An address opens in the tab asked for and the reload shortcut works; while a page waits for you, the task card says what it is waiting for.</li>
+<li>Only deliverables in your folder: making a workbook or deck no longer leaves working files in the folder you chose.</li>
+<li>Waiting on you: the &quot;working N s&quot; timer pauses while a question or approval waits.</li>
+<li>More reliable numbers: multi-step figures are computed by a tool, and delivered workbooks recalculate their formulas and print one page wide, landscape when wide.</li>
+<li>2 more changes</li>
+</ul>
+<h3>Other improvements</h3>
+<ul>
+<li>Usage panel: each model appears once in the split by model, and top tasks show the first three, readable at a glance.</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.89.0">
+  <h2><a href="#v0.89.0">v0.89.0</a> <span class="changelog-meta">2026-10-16</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Local experts: say &quot;make me an expert for X&quot; in any conversation to create, edit or delete your own experts on this machine, with a confirmation for every change.</li>
+<li>Content Ops, rebuilt: no longer limited to Xiaohongshu, it researches, plans, posts, comments and reviews on any platform the built-in browser can open, and before any step a platform's rules may penalise, it tells you the cost and lets you decide.</li>
+<li>One-step shared Skill install: pick the expert, see whether the Skill is ready and confirm, all in one dialog with no initialization run; share by code, and authors add notes to each new version.</li>
+<li>PDF export with Keynote on Mac: without LibreOffice, slide decks are converted to PDF by Keynote, and the file never leaves your machine.</li>
+<li>Image workspace annotation, redone: marking works the same way as in the browser, the picture stays still when you start annotating, versions float under the picture and the filter bar fills its width.</li>
+<li>Calmer task plans: plan items show progress in quiet text, and a finished plan can be folded away.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Pictures picked from your computer: a picture opened in the image workspace from any folder on your computer no longer shows as broken.</li>
+<li>Skill list: a Skill with too many files or a mismatched name no longer stops the whole list from loading, and the Skill itself keeps working.</li>
+<li>After an expert is deleted: restarting Talos after the current expert was deleted no longer leaves every new task unable to start.</li>
+<li>Borders in editable decks: a left or top accent rule is no longer lost or turned into a four-sided frame.</li>
+<li>Moving the window on Windows: with the browser or image workspace docked, the empty band at the top drags the window again.</li>
+<li>Windows taskbar icon: no longer looks a size smaller than the icons beside it.</li>
+</ul>
+<h3>Other improvements</h3>
+<ul>
+<li>ID photo Skill retired: Content Ops no longer makes ID photos.</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.88.1">
+  <h2><a href="#v0.88.1">v0.88.1</a> <span class="changelog-meta">2026-10-13</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Clear failure reasons: when a task fails, Talos says in your interface language whether the request timed out, couldn't reach the server, ran out of credits, was rate-limited or hit an unavailable model service, and what to do next, instead of showing a raw English error.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Tasks after an unexpected shutdown: after a power loss or forced shutdown, reopening Talos no longer treats your earlier tasks as &quot;in use elsewhere&quot;, so messages send and models switch again, and Skill publishing and settings saves no longer get stuck.</li>
+<li>Image generation on a shaky network: tasks opened while the network is unstable keep the image generation tools, the first generation after the network returns works, and a change in the available image models reaches a running task on its next turn.</li>
+<li>Browser button: Shared, Schedules and Deliverables no longer carry the previous task's browser button, and in full-window browsing the address field no longer spans the whole window.</li>
+<li>Composer hint: the empty composer's hint now says ↑↓ brings back messages you sent before, so you don't have to retype them.</li>
+<li>Menu bar icon: the Talos icon in the macOS menu bar is as large as the icons next to it, so it is easy to spot.</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.88.0">
+  <h2><a href="#v0.88.0">v0.88.0</a> <span class="changelog-meta">2026-10-12</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Shared space: share a Skill with one email address or your whole team; recipients preview it, install it in one step and update when a new version lands, and teammates join by email invitation.</li>
+<li>Skill learning: experts turn the fixes you made and the steps you keep repeating into suggested Skill changes that apply only after you approve them, with every change versioned so you can roll back.</li>
+<li>File menu: every deliverable has the same ⋯ menu to open it, show it in its folder, copy the file or delete it, and Windows can now copy a file to share it.</li>
+<li>Sent files: attachments in a sent message appear as the same small capsules as in the composer, and an image opens straight in the workspace, so the conversation stays compact.</li>
+<li>Web development mode for local files: a local HTML file opened in the built-in browser can be annotated in web development mode, and the page reloads when the file is saved.</li>
+<li>Usage shortcut: ⌘U (Ctrl+U on Windows) opens the usage panel, so checking usage is one keystroke.</li>
+<li>Report a problem: type /bug and add a sentence to send us the run logs and error records, with no screenshot, so problems get looked at faster.</li>
+<li>A new brand mark: the app icon, sign-in page and About page share the new mark, the Windows installer icon fills its tile, and the tray icon stays visible on a dark taskbar.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Model choice on a new task: switching model or thinking level on a new task applies to that task only and no longer changes the expert's defaults.</li>
+<li>Sending messages: no more &quot;Failed to send message&quot; when nobody pressed Stop, and messages with PDF attachments go through more reliably.</li>
+<li>Settings window: with the built-in browser open, the web page no longer covers Settings.</li>
+<li>Web-page deliverables open even with no task open; the sidebar file count no longer jumps when you switch tasks, and deleted files stay out of it.</li>
+<li>⌘K search: no more rows of empty &quot;Untitled&quot; tasks, and empty tasks are cleared after 8 hours.</li>
+<li>Expert names: in the English interface, Settings, Channels and /status show expert names in English too.</li>
+<li>Right-click menu: the edit menu opens only on message text, reply text and the composer, not on images or empty space.</li>
+<li>Sign-in window: only a strip along the top drags the window, so clicking the artwork or beside the form no longer moves it.</li>
+<li>1 more changes</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.87.2">
+  <h2><a href="#v0.87.2">v0.87.2</a> <span class="changelog-meta">2026-10-10</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Prompt list: rest on the ruler at the right edge to list every prompt in the task, scroll and click to jump, so the turn you want is easy to find even in a long task.</li>
+<li>A fresher home: a greeting for the time of day, and an input that is ready with hints for / commands and @ files, so you can start right away.</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Deliverable previews: in the installed app, Markdown, CSV and other text cards show their opening lines again, so you can tell files apart without opening them.</li>
+<li>Starting and switching experts: a restart or an expert switch lands on a new task instead of dropping you into an old one.</li>
+<li>Sign-in page: Network settings now sit at the bottom right, clear of the Windows window buttons, and the terms and privacy links open.</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.87.0">
+  <h2><a href="#v0.87.0">v0.87.0</a> <span class="changelog-meta">2026-10-10</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>A new look: the Paper and Mist Jade palettes retuned, a type size and line height made for reading in replies, a sidebar grouped by calendar week, and the theme switch in the account menu or on ⌘D, so the app is calmer and easier on the eyes over long sessions.</li>
+<li>Reply layout: tables fit the width and wrap, SVG and Mermaid diagrams are drawn right in the reply, formulas are centred, and nothing jumps while a reply streams, so tables and diagrams read in place without sideways scrolling.</li>
+<li>Prompt ruler: hover the ruler on the right of a task to preview each turn's prompt and the start of its answer, and click to jump there, so you can get back to any turn in a long task at once.</li>
+<li>Browse them grouped as a list or a grid, select several to export or delete, and see thumbnails for PDF, Word, slides, spreadsheets and video plus the opening of text files, so the file you want stands out even among hundreds.</li>
+<li>Videos in the built-in browser: read a video's subtitles and transcript, its likes, comments and other engagement, and save the video or a clip of it, so summarising a video or gauging a post's reception takes far less effort.</li>
+<li>Sign-ins handed to you: when a page needs you to sign in or pass a check, Talos hands you the page and shows the task is waiting, then carries on once you are done, instead of stalling on a sign-in page.</li>
+<li>Page annotations: select elements on a page in the built-in browser and write a note on each, then send up to ten with your message, so web changes land exactly where you point.</li>
+<li>Better slide decks: styles suggested for the scenario with your saved styles first, your own PPT template learned as a personal style, two or three generated images where they help, an explaining sentence and takeaway on each slide, and the companion PDF exported from the final PPT, so a deck is ready to present or to send.</li>
+<li>3 more changes</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Attachments and PDFs: attached documents are no longer missed in multi-step tasks, an encrypted PDF gets a request for its password instead of an empty reply, and Chinese OCR and Chinese text in PDF forms and stamps work, so whatever you hand Talos gets read.</li>
+<li>Continue after a failure: when a network problem or timeout stops a task, the reply says why in plain words and offers Continue task, so one click picks the work back up.</li>
+<li>Deck compatibility: template decks with speaker notes open in Keynote, Chinese bold no longer smears into blocks, titles and numbers no longer vanish on export, and charts are clearer, so a finished file looks right in any app.</li>
+<li>Steadier runs: messages sent during a manual compaction are no longer lost, your plan and credits no longer hang while loading, and file edits succeed more often, so long tasks hit fewer snags.</li>
+<li>Image and video previews: scrubbing a video no longer keeps eating memory, copying and annotating large images works again, and images that fail to load no longer show as broken tiles, so long viewing stays smooth.</li>
+<li>Reading and windows: scrolling up through history no longer snaps back to the bottom, the fullscreen browser toolbar drags the window, and fullscreen on Windows no longer shows the sidebar through, so reading and moving the window just work.</li>
+<li>Clicks in background tasks: links and cards clicked by a task running in the background now open instead of doing nothing, so browser tasks get finished.</li>
+</ul>
+<h3>Other improvements</h3>
+<ul>
+<li>Questions and permissions: both use one card, and a pick waits for Next or Submit, so a quick tap never skips ahead by mistake.</li>
+<li>Consistent details: buttons, switches and file icons share one style across the app, and delete stays quiet until you hover it, so the interface is calmer.</li>
+<li>Message attachments: attachments and text sit in one message bubble, and several images in one message can be paged through, so conversations look tidier.</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.86.0">
+  <h2><a href="#v0.86.0">v0.86.0</a> <span class="changelog-meta">2026-10-03</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Pay by card through an in-app Airwallex checkout window</li>
+<li>Add the hand-drawn styles skill and a switch for prompt expansion</li>
+<li>Add an image workspace for versions, edits and generation</li>
+<li>Cap the generation card at 8 images and crop to a stated pixel size</li>
+<li>Add reviewed glasses-free id photo generation</li>
+<li>Research by sorted lists, one catalog, per-page pictures</li>
+<li>Make image generation keep intent, references and every picture</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Store the managed catalog verbatim so a PI upgrade can surface new models</li>
+<li>Keep filter samples out of the main chunk and drop an unused export</li>
+<li>Keep ordinary tool results inline and leave pruning to eviction</li>
+<li>Structure search output and preserve omitted snippets</li>
+<li>Build id photo runtime before packaging ose bundles</li>
+<li>Plan the directory in preflight and pace the npm index wait</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.85.0">
+  <h2><a href="#v0.85.0">v0.85.0</a> <span class="changelog-meta">2026-09-27</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Open the running turn's work card and hand the view to the reply</li>
+<li>Sign off decks in one call and read only the slides Office changed</li>
+<li>Show run state in the sidebar and copy lightbox images</li>
+<li>Let live-ab load uncommitted local replay cases</li>
+<li>Act on the 2026-09-25 manual test and its code audit</li>
+<li>One-chain Xiaohongshu production, no paid-call replay, parallel generation</li>
+<li>.txt/.md inputs and inline <code>items</code>; no pricing or confidence advice</li>
+<li>Bundle exceljs into doc-run so a formatted workbook keeps its formatting</li>
+<li>6 more changes</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Print a deck's CJK text instead of leaving it blank in its PDF</li>
+<li>Stop image generation dropping references and misusing its params</li>
+<li>Hold every default-session page to Talos's own documents</li>
+<li>Ship pi's image resize worker and photon wasm beside main.cjs</li>
+<li>Order the sidebar by last activity and pin into a capped group</li>
+<li>Keep turns whole across pages and make steering read as steering</li>
+<li>Hold the browser to eight invariants instead of per-site patches</li>
+<li>Lay background pages out at desktop size and read wall copy from the page</li>
+<li>23 more changes</li>
+</ul>
+<h3>Other improvements</h3>
+<ul>
+<li>Test(eval),docs: make the live runners portable, and add docs/37 and docs/38</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.84.0">
+  <h2><a href="#v0.84.0">v0.84.0</a> <span class="changelog-meta">2026-09-21</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Learn an unseen site from measurement instead of from guesses</li>
+<li>Rebuild talos-xhs-ops around four gates and two card paths</li>
+<li>Ship the Serenity supply-chain research skill in the library</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Drop the in-page verdict test the merge brought back</li>
+<li>Make collection and note reading honest about what they got</li>
+<li>Derive the three-column shell's geometry once and fix its yielding order</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.83.0">
+  <h2><a href="#v0.83.0">v0.83.0</a> <span class="changelog-meta">2026-09-19</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Learn a page type once, then collect it in resumable batches</li>
+<li>Refine reply layout and add turn-scoped image navigation</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Let a walled site's pacing penalty expire on its own clock</li>
+<li>Stop failed mermaid renders from stacking diagrams on &lt;body&gt;</li>
+<li>Bound and interrupt browser actions, and rebuild a wedged session</li>
+<li>Lead delivery replies with the file's conclusion</li>
+<li>Separate preflight compaction and return undelivered prompts</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.82.0">
+  <h2><a href="#v0.82.0">v0.82.0</a> <span class="changelog-meta">2026-09-16</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Let generation carry conversation context, and rebuild the parameter strip</li>
+<li>Make browser tabs addressable and open local files without file://</li>
+<li>Give Talos its own prompt layer and fold progress notes into the work card</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Tell the memory tool what to save and file work preferences under the expert</li>
+<li>Run sub-agents like scheduled runs and give each tool its own when-to-use call</li>
+<li>Close the two Talos rules a live model walked straight through</li>
+<li>Treat a sub-agent as headless everywhere, not only for writes</li>
+<li>Drop the running-turn interrupt hint from the work card footer</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.81.0">
+  <h2><a href="#v0.81.0">v0.81.0</a> <span class="changelog-meta">2026-09-15</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Publish to COS alongside GitHub and update from COS first</li>
+<li>Embed a browser panel as a handoff surface</li>
+<li>Report task outcomes truthfully as llm_task</li>
+<li>One notice system for toasts, banners, inline errors and updates</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Close the browser panel's gaps against upstream's UI guards</li>
+<li>Space and truncate question option descriptions</li>
+<li>Keep scheduled output in the task's language and never block</li>
+<li>/clear and /rewind only moved the pointer while the old conversation was still sent to the model</li>
+<li>Share the packaged client for LLM turn reporting</li>
+<li>A vertical line cut through the circle centre, and a fixed card height left half a blank strip</li>
+<li>Content-driven blocks-2x2 height and a clipped-text gate</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.80.0">
+  <h2><a href="#v0.80.0">v0.80.0</a> <span class="changelog-meta">2026-09-13</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Seconds-aware task durations and sentence-shaped notifications</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Read every run duration from the prompt's run clock</li>
+<li>Fail the dead-code gate when knip cannot load a config</li>
+<li>Share composer ↑/↓ history per expert and step once per press</li>
+<li>Refuse ⌘R and the other reload chords in packaged builds</li>
+<li>Stop the ref-picker spec racing the browser's image decoder</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.79.0">
+  <h2><a href="#v0.79.0">v0.79.0</a> <span class="changelog-meta">2026-09-12</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Default keyless profiles to the hosted deepseek flash model</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Unwrap IPC rejections and keep backend error detail</li>
+<li>Stop the Settings dialog from trapping the modals opened inside it</li>
+<li>Carry id-held references through the turn_end entry-id rename</li>
+<li>Give every composer attachment one chip, so an @-mentioned image previews</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.78.0">
+  <h2><a href="#v0.78.0">v0.78.0</a> <span class="changelog-meta">2026-09-12</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Rework the rail's identity surfaces and drop the auto-update switch</li>
+<li>Add file history and rewind support</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Replace the image chip's delivery tooltip with a corner mark</li>
+<li>Retain OS notifications, fix the awake gate's due time, land schedule diagnostics on disk</li>
+<li>Share engineering rules and refresh architecture and slash-command tests</li>
+<li>Reserved-directory contract in fs/paths and restore the composer @ mention</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.77.0">
+  <h2><a href="#v0.77.0">v0.77.0</a> <span class="changelog-meta">2026-09-11</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Typography and ink system and the UI refinements built on it</li>
+<li>Add the cozy-static-svg illustration skill</li>
+<li>Replace the initial avatar with the Talos mark and the login name</li>
+<li>Show the update download as a status chip in About</li>
+<li>Rail popovers: cross-expert latest-task list and local usage statistics</li>
+<li>Retrieval targeted by scenario, scenarios extended to 18, and required sections written in both languages</li>
+<li>Html2pptx preview gains --preview-density, so thumbnails are not baked at four times the pixel size</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Per-process session ownership, task-panel snapshot recovery, contract tests</li>
+<li>Sync live branch points and simplify slash panels</li>
+<li>Stabilize session ownership and task activity</li>
+<li>Give the settings identity card the Talos mark instead of an initial</li>
+<li>Enforce wall-clock run deadlines, survive host sleep, and notify task outcomes via the OS</li>
+<li>Keep selected slash command visible during keyboard navigation</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.76.0">
+  <h2><a href="#v0.76.0">v0.76.0</a> <span class="changelog-meta">2026-09-10</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Integrate thinking level selection into model menu</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Close the defects found by the code-hygiene audit and restore the layering it exposed</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.75.0">
+  <h2><a href="#v0.75.0">v0.75.0</a> <span class="changelog-meta">2026-09-09</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Give the dark reading canvas the deepest surface rung</li>
+<li>Add OfferCraft expert (项目教练)</li>
+<li>Live run timers, &quot;New task&quot; naming, and a reworked sidebar head</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Sync the tone preview swatches and guard with the dark surface swap</li>
+<li>Unify settings tab rhythm and prune dead string keys</li>
+<li>Separate mid-turn narration from the final reply by ink alone</li>
+<li>Stop the lightbox collapsing on percentage-sized SVGs</li>
+<li>Sign the macOS DMG, not just the app inside it</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.74.0">
+  <h2><a href="#v0.74.0">v0.74.0</a> <span class="changelog-meta">2026-09-08</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Move the rail's identity and shell actions into a bottom action bar</li>
+<li>Refine About settings content and legal links</li>
+<li>Let users turn automatic updates off, and move the update UI into Settings</li>
+<li>Move the avatar with the traffic lights and keep task rows live</li>
+<li>Drop the composer affordance line and tighten the shell chrome</li>
+<li>Media-first deliverables, lightbox, and attachment hover previews</li>
+<li>Replace the message bell with a task panel</li>
+<li>Refine memory management and shortcut settings</li>
+<li>28 more changes</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Stop the release preflight failing on hand-written merge subjects</li>
+<li>Stop burying the delivery summary in the activity card</li>
+<li>Cancel revert-of-revert chains depth-first in changelog notes</li>
+<li>Label slash rows with the command they type</li>
+<li>Atomically replace skill bin scripts to end the matrix spawn race</li>
+<li>Key output paths on agentId and make profile scoping explicit</li>
+<li>Complete shortcut editor merge integration</li>
+<li>Keep in-app shortcuts panel keycaps compact, separate from Settings' spaced hotkey display</li>
+<li>17 more changes</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.73.1">
+  <h2><a href="#v0.73.1">v0.73.1</a> <span class="changelog-meta">2026-09-07</span></h2>
+  <h3>Fixes</h3>
+<ul>
+<li>Render raster windows offscreen so Windows cannot suppress frame production</li>
+<li>Unblock npm publish and artifact names on Windows, and start verifying there</li>
+<li>Correct Windows path scopes, credential keys and voice gating</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.73.0">
+  <h2><a href="#v0.73.0">v0.73.0</a> <span class="changelog-meta">2026-09-07</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Curate user-facing highlights ahead of the generated changelog</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Unblock macOS universal pack and Windows notes generation</li>
+<li>Stop Windows MCP runtime writes landing inside bundled OSE dirs</li>
+<li>Resolve talos-media:// Windows paths so previews stop 403ing</li>
+<li>Stop Windows raster screenshots hanging forever on hidden windows</li>
+<li>Render CJK bold labels correctly via remark-cjk-friendly</li>
+<li>Verify the DMG device is detached, not just unmounted</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.72.0">
+  <h2><a href="#v0.72.0">v0.72.0</a> <span class="changelog-meta">2026-09-06</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Declare every raster contract; open the chat zero-state with real demos</li>
+<li>Add HTML-to-image composition skill</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Reconcile image layout raster contract</li>
+<li>Require attachments to be declared before they are sent</li>
+<li>Merge and order inbound messages</li>
+</ul>
+<h3>Other improvements</h3>
+<ul>
+<li>Snapshot in-flight telemetry work before branch merges</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.71.0">
+  <h2><a href="#v0.71.0">v0.71.0</a> <span class="changelog-meta">2026-09-05</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Let experts install their own skills; fix isolated-page file URLs</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.70.0">
+  <h2><a href="#v0.70.0">v0.70.0</a> <span class="changelog-meta">2026-09-05</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Have the default expert state its plan before non-trivial work</li>
+<li>Name sub-agent fan-out in the turn header and settle the file-card corner</li>
+<li>Add HTML-to-image composition skill</li>
+<li>Whole-card open with native share and OS file drag on deliverable cards</li>
+<li>@ mention to attach expert files; OSE picker footer</li>
+<li>Gate packaging on a lockfile-aligned node_modules</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Keep generation guidance compact</li>
+<li>Merge and order inbound messages</li>
+<li>Clarify independent image output count</li>
+<li>Align assistant-voice lines on one text column and quiet mid-turn narration</li>
+<li>Restore sidebar drag-to-project past the document drop guard</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.69.0">
+  <h2><a href="#v0.69.0">v0.69.0</a> <span class="changelog-meta">2026-09-03</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Order experts by recent use</li>
+<li>Improve WeChat interaction reliability</li>
+<li>Three more families past 30: 29 skins plus 2 packs, 31 entries</li>
+<li>First five families for the P3 industry direction: 26 skins plus 2 packs, 28 entries</li>
+<li>Structural signatures extended to 13 masters, a vector vocabulary taxonomy, and a drift gate for generated output</li>
+<li>13 hand-written skins gain motion presets, 23 of 23 covered</li>
+<li>Gate 8 measures HTML instead of baked text, which removes blind spots and overlap false positives and runs in CI</li>
+<li>Reverse channel exercised once: quote-aside promoted from press-room to a shared layout</li>
+<li>15 more changes</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Flatten the full style gallery</li>
+<li>Filter unused CJK font aliases</li>
+<li>Animation tests use fixture entries instead of naming a real family</li>
+<li>verify-catalog blocks leaked test fixture ids</li>
+<li>Skin font stacks use packaged fonts only, so the pixel gate can run in CI</li>
+<li>Big-stat titles sat on the giant number, and three stale baselines are fixed</li>
+<li>deck-fidelity --update now merges instead of rewriting from an empty baseline</li>
+<li>Correct regex literal escaping in transition matcher (line 147)</li>
+<li>3 more changes</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.68.0">
+  <h2><a href="#v0.68.0">v0.68.0</a> <span class="changelog-meta">2026-09-03</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Rewrite the Coder role and ship eight progressive-disclosure skills</li>
+<li>Deck skin/pack catalog, motion presets, and the ppt-tpl production line</li>
+<li>Run-process projection, run cancellation, trigger convergence</li>
+<li>Channel diagnostics, code-based session-gone recovery, timeline paging</li>
+<li>Keep user-stopped turns out of the error path; retire geo-figure support</li>
+<li>Rebuild the expert switcher as a click-to-open picker</li>
+<li>Add official bilingual site</li>
+<li>Add diagram-design skill</li>
+<li>1 more changes</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Stop timeline paging retrying a failed history boundary forever</li>
+<li>Match the expert switcher's display name and draft retention</li>
+<li>Assert the tracked skill source, drop the dead preset copy</li>
+<li>Resolve materialize-ose script path relative to repo root</li>
+<li>Localize lesson lab output</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.66.1">
+  <h2><a href="#v0.66.1">v0.66.1</a> <span class="changelog-meta">2026-08-29</span></h2>
+  <h3>Fixes</h3>
+<ul>
+<li>Repair stale assertions + drop orphan style token</li>
+<li>JSON-decode SKILL.md frontmatter so save round-trips don't double escapes</li>
+<li>Invalidate pack-mac resume state when the version changes</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.66.0">
+  <h2><a href="#v0.66.0">v0.66.0</a> <span class="changelog-meta">2026-08-28</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>In-place re-scan for XHS accounts with single-bound-user enforcement</li>
+<li>Native density-2 cards (2160x2880), preview delivery contract, and render QA calibration</li>
+<li>Prompt 标尺跟随 timeline 的阅读位置</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Stop schema-invalid user_question items from freezing the timeline</li>
+<li>Seed OSE defaults before runtime boot and always run the boot integrity pass</li>
+<li>Stop corrupting binary skill assets in the OSE save round-trip</li>
+<li>Harden packaged login and browser detection</li>
+</ul>
+<h3>Other improvements</h3>
+<ul>
+<li>Wip snapshot 2026-08-27（已丢弃 compaction 改动）</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.65.0">
+  <h2><a href="#v0.65.0">v0.65.0</a> <span class="changelog-meta">2026-08-27</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Prompt 标尺、skill 加载缓存与异步导入、消息全部已读</li>
+<li>Finalize Channels migration + review-round cleanup</li>
+<li>Add warm-note/creator-pop themes, robust publish tab activation, and audit cleanup</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Render-cards uses Talos loopback Chromium + emits its own contact sheet</li>
+<li>Account_status projection-only + session idle TTL + preview-delivery</li>
+<li>Queued followUp messages render gray, stack without loss, and keep the running turn alive</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.64.0">
+  <h2><a href="#v0.64.0">v0.64.0</a> <span class="changelog-meta">2026-08-25</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Persist manual reason across restarts + redesign compaction UI</li>
+<li>Add Cmd+B shortcut to toggle the sidebar</li>
+<li>Client-side content integrity for installed bundles (P0)</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Purge hidden-timeline localStorage marks when a session is deleted</li>
+<li>Make Cmd+, toggle the settings dialog instead of only opening it</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.63.0">
+  <h2><a href="#v0.63.0">v0.63.0</a> <span class="changelog-meta">2026-08-24</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Deck layouts move to slots, and geometry data drives the graphics</li>
+<li>OAuth credential renewal results are surfaced</li>
+<li>Timeline paging window, and the renderer recovers from memory pressure</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>The question panel shows errors inline when cancel fails</li>
+<li>The OAuth renewal inline message loses the stray comma and reads shorter</li>
+<li>Unify the compaction divider class name to timeline-compaction-divider</li>
+<li>The backend default address moves to api/llm.taloswork.ai</li>
+<li>Scope compaction feedback to the session</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.62.0">
+  <h2><a href="#v0.62.0">v0.62.0</a> <span class="changelog-meta">2026-08-17</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Fixed-width attachment chip grid + compact width-capped deliverable card</li>
+<li>Size meta for reconstructed attachment chips + name-first tooltip</li>
+<li>Compact grouped attachment chips + 12-file prompt cap</li>
+<li>End-to-end observability — CompactionResult on the timeline + DevPanel Context Compact</li>
+<li>LLM-generated session titles from the first user prompt</li>
+<li>Export share cards at 3x (1620px) so zoomed viewing stays sharp</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>隔离手动压缩与对话轮次状态</li>
+<li>纯附件消息保留删除+时间，无可复制内容时隐藏 copy 按钮</li>
+<li>Confine sub-agents to their own workspace</li>
+<li>Serialize deleteSession with in-flight runs behind the turn-entry lock</li>
+<li>Settle child cards when the run dies + drop legacy renderer</li>
+<li>Renderer 零文档字节 + worker 线程文档预处理 + echo/replay chips 统一解析</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.60.1">
+  <h2><a href="#v0.60.1">v0.60.1</a> <span class="changelog-meta">2026-08-13</span></h2>
+  <h3>Fixes</h3>
+<ul>
+<li>Register pi's bundled OAuth flows so packaged logins work</li>
+<li>Wipe dist/src in pack pre-flight so orphans can't ship</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.60.0">
+  <h2><a href="#v0.60.0">v0.60.0</a> <span class="changelog-meta">2026-08-13</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Add --set to pick an explicit version</li>
+<li>Switch Cloudflare remote MCP auth to OAuth DCR</li>
+<li>Route attachments by what the document is, not what the model claims</li>
+<li>Add configurable Quick Prompt shortcut</li>
+<li>Load 积分明细 by scrolling, 50 rows at a time</li>
+<li>Define default model sets and fix Copilot login</li>
+<li>Upgrade PI to 0.84.1 and adopt ModelRuntime</li>
+<li>Thinking-block guard (413 prevention), gen MCP catalog refactor, i18n/UI polish</li>
+<li>65 more changes</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Restore --lh-body and credit standalone HTML consumers</li>
+<li>Prevent provider model grid overflow</li>
+<li>Unify provider controls and delete confirms</li>
+<li>Enforce managed model capability and protocol boundaries</li>
+<li>Remove invalid thinking rewrite and refresh E2E</li>
+<li>Center overlays in workspace</li>
+<li>Avoid signed-out bootstrap on reload</li>
+<li>Explain quick prompt sign-in requirement</li>
+<li>48 more changes</li>
+</ul>
+<h3>Other improvements</h3>
+<ul>
+<li>Drop redundant command preview from the collapsed toggle</li>
+<li>Reorder quick-prompt shortcut controls so the chip aligns with the row above</li>
+<li>Refine the Talos welcome</li>
+<li>Remove first-run identity onboarding</li>
+<li>Scope storage by account profile</li>
+<li>Shared gen cmp</li>
+<li>Test+docs(prompt-v3): P12.5 admin→client lifecycle validation</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.47.0">
+  <h2><a href="#v0.47.0">v0.47.0</a> <span class="changelog-meta">2026-07-24</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Promote tushare to a library skill</li>
+<li>V1 redesign — cards, per-card toggle, popup dialog, next-run label</li>
+<li>Env-driven stub-model registration for E2E specs</li>
+<li>Skin/layout hardening, headless CJK, fidelity harness, design-lint</li>
+<li>Theme+family merge to 8, B2 upload-deck templating, admin publish drift fix</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Route alert-modal-title font-weight through --fw-structure</li>
+<li>Put rule + run details in content.text so LLM can see them</li>
+<li>Pin 定时任务 / 交付文件 rows even when empty</li>
+<li>Auto-retry transient pi-ai errors + share timeout budget</li>
+<li>Drop letter chrome copy + resolve geo figure vars on export</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.46.1">
+  <h2><a href="#v0.46.1">v0.46.1</a> <span class="changelog-meta">2026-07-21</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Harden Rule 0 figure gate + 9-dim eval framework (v186)</li>
+<li>Ship OSE + hint-coach pedagogy + math figure engine</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Align workspace versions unconditionally in next-version.mjs</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.44.0">
+  <h2><a href="#v0.44.0">v0.44.0</a> <span class="changelog-meta">2026-07-20</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Normalize + surface provider error messages in timeline</li>
+<li>Drop present_file; deliver via workspace files; zod-validate reports</li>
+<li>Document skill pipeline + network proxy modes</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>/dev/null and friends never trigger external_write ask</li>
+</ul>
+<h3>Other improvements</h3>
+<ul>
+<li>Snapshot feat-document before merging main</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.43.1">
+  <h2><a href="#v0.43.1">v0.43.1</a> <span class="changelog-meta">2026-07-19</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Artifact-root writes ask (only present_file publishes silently) + install silent-allow</li>
+<li>Silent-allow network egress + MCP + generic tools</li>
+<li>Unified log-level infrastructure — debug/info/warn/error</li>
+<li>Phase B seq + snapshot currentSeq + canonical lint + semantic docs</li>
+<li>Add 归心 preset, restructure bundle v151→v159</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Bypass dev-instance limit under TALOS_E2E — root cause of chronic e2e flakes</li>
+<li>Tighten default runner timeout 30min → 20min</li>
+<li>4 bugs from 2026-07-19 post-launch log audit</li>
+<li>Phase B + C event system hardening</li>
+<li>Emit session_ended on deleteSession (was a dead type)</li>
+<li>Eliminate event amplification — remove duplicate emit sources</li>
+<li>Extend origin filter to schedule sessions (symmetry patch)</li>
+<li>Skip renderer IPC for subagent-owned events → -81% total</li>
+<li>1 more changes</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.38.0">
+  <h2><a href="#v0.38.0">v0.38.0</a> <span class="changelog-meta">2026-07-17</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Default model + thinking effort live-apply to active session</li>
+<li>Live-update compaction boundary chip + align to body text</li>
+<li>Persisted message center with tabs, detail dialog, and lazy render</li>
+<li>Sticky header, pulse-only running signal, chat-aligned attachment cards (#10)</li>
+<li>Bump headless-runner hard timeout from 15 min to 30 min</li>
+<li>V5-hourly-factors + v6-slim schedule-authoring reports</li>
+<li>Sonnet-4-6 iteration judge infra + calibration (failed 85% gate)</li>
+<li>Ship v6-slim as production authoring guideline</li>
+<li>11 more changes</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Root-cause the B2 E2E flake — stub.route bypasses queue for background LLM calls</li>
+<li>User-question row alignment + right-sized radio + brand logo</li>
+<li>Root-cause auto-compaction flake by polling on semantic completion</li>
+<li>Security, seed hygiene, retention pruner, and API tightening</li>
+<li>Stop KaTeX from mis-rendering \&quot;SNAKE_CASE\&quot; as math (#11)</li>
+<li>Post-merge hardening from code review</li>
+<li>Harden confirmation contract against markdown-table + english-label bugs (#9)</li>
+<li>Auto-resume cold session on session.compact</li>
+<li>5 more changes</li>
+</ul>
+<h3>Other improvements</h3>
+<ul>
+<li>Docs+tests: sync numbered docs with code, deep hot-path coverage push</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.28.0">
+  <h2><a href="#v0.28.0">v0.28.0</a> <span class="changelog-meta">2026-07-14</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Drop the redundant &quot;对话 / Chats&quot; section header</li>
+<li>Flip showComposerControls default back to true, drop V4 upgrade toast</li>
+<li>Remove screenshot capture, keep text-only input</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.25.2">
+  <h2><a href="#v0.25.2">v0.25.2</a> <span class="changelog-meta">2026-07-14</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Acceptance-round hardening + UX polish</li>
+<li>Theme system upgrade — layered palette + 12 built-in themes</li>
+<li>Boot cleanup + integration + E2E coverage; retire automation origin</li>
+<li>Wire runtime + IPC + strings (backend integration)</li>
+<li>Editorial UI redesign</li>
+<li>Preview harness + minimum-viable stylesheet</li>
+<li>UI scaffold (hook + reason + Overview + Result + Edit)</li>
+<li>Unified LLM tool (schedule)</li>
+<li>11 more changes</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Force-detach + verify mount gone before hdiutil convert</li>
+<li>Don't math-ify SNAKE_CASE identifiers</li>
+<li>Channel log writes survive broken stderr/stdio bridges</li>
+<li>Green up 16 pre-existing UI playwright failures</li>
+<li>Stop composer/Advanced xhigh silent-downgrade on unsupported models</li>
+<li>Don't auto-open browser on startup for enabled OAuth servers</li>
+<li>4 bugs from deep review of last 5 commits</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.18.9">
+  <h2><a href="#v0.18.9">v0.18.9</a> <span class="changelog-meta">2026-07-11</span></h2>
+  <h3>Fixes</h3>
+<ul>
+<li>Finalize on error / abort / empty-output when snapshot lies idle</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.18.8">
+  <h2><a href="#v0.18.8">v0.18.8</a> <span class="changelog-meta">2026-07-11</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Route V4 model prompts to Advanced tab, swap Account row for Notifications</li>
+<li>V4 sign-in capsule, avatar menu polish, dead-code sweep</li>
+<li>V4 Advanced tab + Plugins polish + token/dead-code sweep</li>
+<li>V4 P1-3 ③ fake plan popover + purchase sheet</li>
+<li>V4 P1-3 ③ fake login three-screen + avatar menu</li>
+<li>4-column tabular Skills tab + backend updatedAt (P1-2b)</li>
+<li>Connector detail sub-view (V4 P1-2b)</li>
+<li>V4 P1-3 ② — TopBar bell + notifications panel</li>
+<li>13 more changes</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Unskip auto-compaction — 3-layer root-cause under Electron + stub</li>
+<li>Mkdir parent before seeding default-expert settings patch</li>
+<li>Seed showComposerControls=true so composer chip tests still find the model picker</li>
+<li>Read permissionMode from global settings + skip pre-existing compaction flake</li>
+<li>Remaining V4 UI drift — embedded ChannelsModal, Advanced permission select, renamed add-skill label</li>
+<li>Match V4 UI reshuffle — Channels+Plugins now Settings tabs, Permissions moved to Advanced, suppress toast under E2E</li>
+<li>Auto-repair nested helpers missing hardened runtime + drop SIGPIPE noise</li>
+<li>Stop CI from stomping release notes with a degraded body</li>
+<li>17 more changes</li>
+</ul>
+<h3>Other improvements</h3>
+<ul>
+<li>Test+chore: ChatHome logo matches AuthDialog + coverage for account/upgrade surfaces</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.14.5">
+  <h2><a href="#v0.14.5">v0.14.5</a> <span class="changelog-meta">2026-07-05</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Unique filenames + filename_hint schema</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Move sourcemap across devices via copy+unlink (EXDEV)</li>
+<li>Cross-platform entry-point check (silent no-op on Windows)</li>
+<li>Extract via @electron/asar API, not the .bin/asar shim</li>
+<li>Minify via esbuild API instead of the .cmd shim</li>
+<li>UUID filenames + title_hint, kill the cp-rename urge</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.13.1">
+  <h2><a href="#v0.13.1">v0.13.1</a> <span class="changelog-meta">2026-07-02</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Table-authoritative capabilities, provider List/Add, DashScope Qwen-Image-2.0, docx dedup</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Forward dist:mac:publish + signing script variants from root</li>
+<li>Declare app-builder-bin + dmg-notarized resume + win minify maxBuffer</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.12.4">
+  <h2><a href="#v0.12.4">v0.12.4</a> <span class="changelog-meta">2026-06-29</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Bundle main process so @talos/core architecture disappears from asar</li>
+<li>Live per-child timeline + artifact ids in report</li>
+<li>Parallel sub-agent dispatch (dispatch_subagents)</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Wipe bundled main.cjs + tsbuildinfo after pack + before dev</li>
+<li>Bump @earendil-works/pi-* to 0.80.2 + undici 8.5.0 (security)</li>
+<li>Bundle-main.mjs metafile cleanup + Gate 7 (split from ddb5e98)</li>
+<li>Bundle owns its cleanup + Gate 7 + delete dead main helpers</li>
+<li>Tighten sourcemap perms + glob voice externals</li>
+<li>Keep ready-state icon and label on one row</li>
+<li>Upload binaries before manifest so existing clients never 404</li>
+<li>Repair malformed dollar-math before KaTeX rendering</li>
+<li>2 more changes</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.10.1">
+  <h2><a href="#v0.10.1">v0.10.1</a> <span class="changelog-meta">2026-06-29</span></h2>
+  <h3>What's new</h3>
+<ul>
+<li>Auto-generate GitHub release notes from Conventional Commits</li>
+<li>Close all IP-leak vectors in app.asar (mac + win)</li>
+<li>Lock UpdatePill button after click with 'Restarting…' state</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+<li>Base 'since' on last published GitHub release, not git tag</li>
+<li>Bypass zsh NOMATCH on <code>gh release</code> args</li>
+</ul>
+</section>
+<section class="legal-section changelog-entry" id="v0.7.2">
+  <h2><a href="#v0.7.2">v0.7.2</a> <span class="changelog-meta">2026-06-28</span></h2>
+  <h3>Fixes</h3>
+<ul>
+<li>Force appQuitting=true on install so process actually exits</li>
+</ul>
+</section>
+    </div>
+  </main>
+<!-- shared:footer:start -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-column">
+          <div class="footer-brand-lockup">
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <path d="M44.9 13.4L51.6 13.5L58.1 14.8L64.2 17.3L69.6 20.8L74.3 25.2L78.0 30.3L80.7 35.9L82.3 41.8L82.8 47.9L82.2 53.8L80.6 59.5L77.9 64.7L74.5 69.2L70.3 73.0L65.5 75.9L60.4 77.9L55.1 78.8L49.7 78.8L44.6 77.8L39.8 76.0L35.5 73.3L31.8 69.9L28.8 66.0L26.7 61.7L25.4 57.1L24.9 52.5L25.4 47.9L26.6 43.6L28.5 39.7L31.1 36.2L34.3 33.3L37.8 31.1L41.6 29.7L45.5 28.9L49.5 28.9L53.2 29.6L56.7 31.0L59.9 32.9L62.5 35.3L64.6 38.1L66.1 41.2L67.0 44.4L67.3 47.7L67.0 50.8" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="50" cy="50" r="6.75" fill="none" stroke="currentColor" stroke-width="5.5"/>
+            </svg>
+            <span>talos</span>
+          </div>
+          <p class="footer-tagline">Let growth opportunities find you.</p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Product</h2>
+          <div class="footer-list"><a class="footer-item" href="/en/use-cases" title="Solutions">Solutions</a><a class="footer-item" href="/en/scenarios" title="How It Works">How It Works</a><a class="footer-item" href="/en/pricing" title="Pricing">Pricing</a><a class="footer-item" href="/en/downloads#latest" title="Download Talos">Download Talos</a><a class="footer-item" href="/en/downloads#requirements" title="System Requirements">System Requirements</a><a class="footer-item" href="/en/changelog" title="Release Notes">Release Notes</a></div>
+        </div>
+        <div>
+          <h2 class="footer-heading">Resources</h2>
+          <div class="footer-list"><a class="footer-item" href="/en/blog" title="Blog">Blog</a><a class="footer-item" href="/en/learn" title="Learn">Learn</a><a class="footer-item" href="/en/faq" title="FAQ">FAQ</a><a class="footer-item" href="/en/about" title="About Talos">About Talos</a><a class="footer-item" href="/en/testimonials" title="Testimonials">Testimonials</a><a class="footer-item" href="https://github.com/landerzhang/talos-releases" title="Release Repository" target="_blank" rel="noopener">Release Repository</a></div>
+        </div>
+        <div>
+          <h2 class="footer-heading">Contact</h2>
+          <div class="footer-list"><a class="footer-item" href="/en/contact" title="Partners">Partners</a><a class="footer-item" href="mailto:support@taloswork.ai" title="Contact Support">Contact Support</a><a class="footer-item" href="/en/privacy" title="Privacy Policy">Privacy Policy</a><a class="footer-item" href="/en/terms" title="Terms of Service">Terms of Service</a><a class="footer-item" href="/en/legal" title="Legal Information">Legal Information</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copyright">© 2026 Nexora AI Limited</span>
+        <div class="footer-social"><a class="footer-social-link" href="#" title="Reddit" aria-label="Reddit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg></a><a class="footer-social-link" href="#" title="X" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a><a class="footer-social-link" href="#" title="Xiaohongshu" aria-label="Xiaohongshu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.405 9.879c.002.016.01.02.07.019h.725a.797.797 0 0 0 .78-.972.794.794 0 0 0-.884-.618.795.795 0 0 0-.692.794c0 .101-.002.666.001.777zm-11.509 4.808c-.203.001-1.353.004-1.685.003a2.528 2.528 0 0 1-.766-.126.025.025 0 0 0-.03.014L7.7 16.127a.025.025 0 0 0 .01.032c.111.06.336.124.495.124.66.01 1.32.002 1.981 0 .01 0 .02-.006.023-.015l.712-1.545a.025.025 0 0 0-.024-.036zM.477 9.91c-.071 0-.076.002-.076.01a.834.834 0 0 0-.01.08c-.027.397-.038.495-.234 3.06-.012.24-.034.389-.135.607-.026.057-.033.042.003.112.046.092.681 1.523.787 1.74.008.015.011.02.017.02.008 0 .033-.026.047-.044.147-.187.268-.391.371-.606.306-.635.44-1.325.486-1.706.014-.11.021-.22.03-.33l.204-2.616.022-.293c.003-.029 0-.033-.03-.034zm7.203 3.757a1.427 1.427 0 0 1-.135-.607c-.004-.084-.031-.39-.235-3.06a.443.443 0 0 0-.01-.082c-.004-.011-.052-.008-.076-.008h-1.48c-.03.001-.034.005-.03.034l.021.293c.076.982.153 1.964.233 2.946.05.4.186 1.085.487 1.706.103.215.223.419.37.606.015.018.037.051.048.049.02-.003.742-1.642.804-1.765.036-.07.03-.055.003-.112zm3.861-.913h-.872a.126.126 0 0 1-.116-.178l1.178-2.625a.025.025 0 0 0-.023-.035l-1.318-.003a.148.148 0 0 1-.135-.21l.876-1.954a.025.025 0 0 0-.023-.035h-1.56c-.01 0-.02.006-.024.015l-.926 2.068c-.085.169-.314.634-.399.938a.534.534 0 0 0-.02.191.46.46 0 0 0 .23.378.981.981 0 0 0 .46.119h.59c.041 0-.688 1.482-.834 1.972a.53.53 0 0 0-.023.172.465.465 0 0 0 .23.398c.15.092.342.12.475.12l1.66-.001c.01 0 .02-.006.023-.015l.575-1.28a.025.025 0 0 0-.024-.035zm-6.93-4.937H3.1a.032.032 0 0 0-.034.033c0 1.048-.01 2.795-.01 6.829 0 .288-.269.262-.28.262h-.74c-.04.001-.044.004-.04.047.001.037.465 1.064.555 1.263.01.02.03.033.051.033.157.003.767.009.938-.014.153-.02.3-.06.438-.132.3-.156.49-.419.595-.765.052-.172.075-.353.075-.533.002-2.33 0-4.66-.007-6.991a.032.032 0 0 0-.032-.032zm11.784 6.896c0-.014-.01-.021-.024-.022h-1.465c-.048-.001-.049-.002-.05-.049v-4.66c0-.072-.005-.07.07-.07h.863c.08 0 .075.004.075-.074V8.393c0-.082.006-.076-.08-.076h-3.5c-.064 0-.075-.006-.075.073v1.445c0 .083-.006.077.08.077h.854c.075 0 .07-.004.07.07v4.624c0 .095.008.084-.085.084-.37 0-1.11-.002-1.304 0-.048.001-.06.03-.06.03l-.697 1.519s-.014.025-.008.036c.006.01.013.008.058.008 1.748.003 3.495.002 5.243.002.03-.001.034-.006.035-.033v-1.539zm4.177-3.43c0 .013-.007.023-.02.024-.346.006-.692.004-1.037.004-.014-.002-.022-.01-.022-.024-.005-.434-.007-.869-.01-1.303 0-.072-.006-.071.07-.07l.733-.003c.041 0 .081.002.12.015.093.025.16.107.165.204.006.431.002 1.153.001 1.153zm2.67.244a1.953 1.953 0 0 0-.883-.222h-.18c-.04-.001-.04-.003-.042-.04V10.21c0-.132-.007-.263-.025-.394a1.823 1.823 0 0 0-.153-.53 1.533 1.533 0 0 0-.677-.71 2.167 2.167 0 0 0-1-.258c-.153-.003-.567 0-.72 0-.07 0-.068.004-.068-.065V7.76c0-.031-.01-.041-.046-.039H17.93s-.016 0-.023.007c-.006.006-.008.012-.008.023v.546c-.008.036-.057.015-.082.022h-.95c-.022.002-.028.008-.03.032v1.481c0 .09-.004.082.082.082h.913c.082 0 .072.128.072.128V11.19s.003.117-.06.117h-1.482c-.068 0-.06.082-.06.082v1.445s-.01.068.064.068h1.457c.082 0 .076-.006.076.079v3.225c0 .088-.007.081.082.081h1.43c.09 0 .082.007.082-.08v-3.27c0-.029.006-.035.033-.035l2.323-.003c.098 0 .191.02.28.061a.46.46 0 0 1 .274.407c.008.395.003.79.003 1.185 0 .259-.107.367-.33.367h-1.218c-.023.002-.029.008-.028.033.184.437.374.871.57 1.303a.045.045 0 0 0 .04.026c.17.005.34.002.51.003.15-.002.517.004.666-.01a2.03 2.03 0 0 0 .408-.075c.59-.18.975-.698.976-1.313v-1.981c0-.128-.01-.254-.034-.38 0 .078-.029-.641-.724-.998z"/></svg></a><a class="footer-social-link" href="#" title="Zhihu" aria-label="Zhihu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.721 0C2.251 0 0 2.25 0 5.719V18.28C0 21.751 2.252 24 5.721 24h12.56C21.751 24 24 21.75 24 18.281V5.72C24 2.249 21.75 0 18.281 0zm1.964 4.078c-.271.73-.5 1.434-.68 2.11h4.587c.545-.006.445 1.168.445 1.171H9.384a58.104 58.104 0 01-.112 3.797h2.712c.388.023.393 1.251.393 1.266H9.183a9.223 9.223 0 01-.408 2.102l.757-.604c.452.456 1.512 1.712 1.906 2.177.473.681.063 2.081.063 2.081l-2.794-3.382c-.653 2.518-1.845 3.607-1.845 3.607-.523.468-1.58.82-2.64.516 2.218-1.73 3.44-3.917 3.667-6.497H4.491c0-.015.197-1.243.806-1.266h2.71c.024-.32.086-3.254.086-3.797H6.598c-.136.406-.158.447-.268.753-.594 1.095-1.603 1.122-1.907 1.155.906-1.821 1.416-3.6 1.591-4.064.425-1.124 1.671-1.125 1.671-1.125zM13.078 6h6.377v11.33h-2.573l-2.184 1.373-.401-1.373h-1.219zm1.313 1.219v8.86h.623l.263.937 1.455-.938h1.456v-8.86z"/></svg></a><a class="footer-social-link" href="#" title="Douyin" aria-label="Douyin"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/site-shell.js" defer></script>
+  <!-- shared:footer:end -->
+</body>
+</html>

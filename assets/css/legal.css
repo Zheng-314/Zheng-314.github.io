@@ -1,0 +1,167 @@
+.legal-hero {
+  padding: var(--hero-pad-top) 0 var(--hero-pad-bottom);
+  background: var(--cream);
+}
+
+.legal-hero-inner {
+  max-width: 720px;
+}
+
+.legal-hero h1 {
+  max-width: 720px;
+  font-size: var(--text-brand);
+  line-height: 1.12;
+  letter-spacing: -0.032em;
+}
+
+.updated {
+  margin: 20px 0 0;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 13px;
+}
+
+.policy-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 32px;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 14px;
+}
+
+.policy-switcher a {
+  padding-bottom: 5px;
+  border-bottom: 1px solid transparent;
+}
+
+.policy-switcher a:hover,
+.policy-switcher a[aria-current="page"] {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+.legal-content {
+  max-width: 720px;
+  padding: 20px 0 96px;
+}
+
+.legal-intro {
+  margin: 0 0 48px;
+  color: var(--charcoal);
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.legal-sections {
+  max-width: none;
+}
+
+.legal-section + .legal-section {
+  margin-top: 42px;
+}
+
+.legal-section h2 {
+  margin: 0 0 14px;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+}
+
+.section-body {
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.section-body p {
+  margin: 0;
+}
+
+.section-body p + p,
+.section-body p + ul,
+.section-body ul + p {
+  margin-top: 14px;
+}
+
+.section-body ul {
+  margin: 0;
+  padding-left: 1.3em;
+}
+
+.section-body li + li {
+  margin-top: 7px;
+}
+
+.section-body a {
+  color: var(--green);
+  text-decoration: underline;
+  text-decoration-color: rgba(63, 107, 86, 0.38);
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 840px) {
+  .legal-hero {
+    padding: var(--hero-pad-top) 0 36px;
+  }
+
+  .legal-content {
+    padding: 20px 0 72px;
+  }
+}
+
+@media (max-width: 760px) {
+  .legal-intro {
+    margin-bottom: 44px;
+  }
+}
+
+@media (max-width: 410px) {
+  .policy-switcher {
+    gap: 14px 20px;
+  }
+}
+
+/* 更新日志（scripts/build-changelog-page.mjs 生成，复用法务页版式） */
+.changelog-entry h2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 14px;
+}
+
+.changelog-entry h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.changelog-entry h2 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.changelog-meta {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.changelog-entry h3 {
+  margin: 20px 0 6px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.changelog-entry ul {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.changelog-entry li {
+  margin: 4px 0;
+}

@@ -1,0 +1,348 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://taloswork.ai/content/site-facts.schema.json",
+  "title": "Talos Site Facts",
+  "description": "Schema for the machine-readable Talos product and publisher facts endpoint.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "last_verified",
+    "canonical_site",
+    "entity",
+    "positioning",
+    "interface_languages",
+    "current_release",
+    "capabilities",
+    "model_access",
+    "data_handling",
+    "product_boundaries",
+    "content_interfaces"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "format": "uri"
+    },
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$"
+    },
+    "last_verified": {
+      "type": "string",
+      "format": "date"
+    },
+    "canonical_site": {
+      "type": "string",
+      "format": "uri"
+    },
+    "entity": {
+      "type": "object",
+      "required": [
+        "product_name",
+        "product_type",
+        "operator",
+        "official_urls"
+      ],
+      "properties": {
+        "product_name": {
+          "const": "Talos"
+        },
+        "product_type": {
+          "type": "string"
+        },
+        "operator": {
+          "type": "object",
+          "required": [
+            "name",
+            "jurisdiction",
+            "hong_kong_business_registration_number",
+            "registered_address",
+            "contact_email"
+          ],
+          "properties": {
+            "name": {
+              "const": "Nexora AI Limited"
+            },
+            "jurisdiction": {
+              "type": "string"
+            },
+            "hong_kong_business_registration_number": {
+              "const": "80561870"
+            },
+            "registered_address": {
+              "type": "string",
+              "minLength": 1
+            },
+            "contact_email": {
+              "type": "string",
+              "format": "email"
+            }
+          },
+          "additionalProperties": false
+        },
+        "official_urls": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "format": "uri"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "positioning": {
+      "$ref": "#/$defs/localizedText"
+    },
+    "interface_languages": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "zh-CN",
+          "en"
+        ]
+      }
+    },
+    "current_release": {
+      "type": "object",
+      "required": [
+        "version",
+        "tag",
+        "published_at",
+        "prerelease",
+        "release_notes",
+        "installers",
+        "unsupported_installers"
+      ],
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "tag": {
+          "type": "string",
+          "pattern": "^v[0-9]+\\.[0-9]+\\.[0-9]+$"
+        },
+        "published_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "prerelease": {
+          "type": "boolean"
+        },
+        "release_notes": {
+          "type": "string",
+          "format": "uri"
+        },
+        "installers": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/installer"
+          }
+        },
+        "unsupported_installers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "capabilities": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "zh-CN",
+          "en"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "zh-CN": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en": {
+            "type": "string",
+            "minLength": 1
+          },
+          "execution_condition": {
+            "type": "string"
+          },
+          "demonstrated_formats": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "model_access": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "data_handling": {
+      "type": "object",
+      "required": [
+        "design",
+        "fully_offline",
+        "stored_on_device_by_default",
+        "included_credit_requests",
+        "conversation_content_used_for_model_training",
+        "data_sold",
+        "website_analytics"
+      ],
+      "properties": {
+        "design": {
+          "const": "local-first"
+        },
+        "fully_offline": {
+          "type": "boolean"
+        },
+        "stored_on_device_by_default": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "included_credit_requests": {
+          "type": "string"
+        },
+        "conversation_content_used_for_model_training": {
+          "type": "boolean"
+        },
+        "data_sold": {
+          "type": "boolean"
+        },
+        "website_analytics": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "product_boundaries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "content_interfaces": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "oneOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "localizedText": {
+      "type": "object",
+      "required": [
+        "zh-CN",
+        "en"
+      ],
+      "properties": {
+        "zh-CN": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "installer": {
+      "type": "object",
+      "required": [
+        "platform",
+        "architecture",
+        "file_name",
+        "file_size_bytes",
+        "download_url",
+        "sha256"
+      ],
+      "properties": {
+        "platform": {
+          "enum": [
+            "macOS",
+            "Windows"
+          ]
+        },
+        "architecture": {
+          "type": "string"
+        },
+        "supported_processors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "minimum_os": {
+          "type": "string"
+        },
+        "supported_os": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "file_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "file_size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "download_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "security": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "installation_scope": {
+          "type": "string"
+        },
+        "administrator_privileges_required": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

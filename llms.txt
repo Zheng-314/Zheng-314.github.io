@@ -1,0 +1,193 @@
+# Talos
+
+> Talos is an AI growth engine: it proactively finds growth opportunities, turns them into tasks, completes them for you, and brings your product the right users. It is operated by Nexora AI Limited and published at taloswork.ai.
+
+This document describes only the Talos product at https://taloswork.ai. Talos is not positioned as a quick Q&A chatbot: it works with authorized files and tools, carries tasks forward, and delivers usable results. The interface is available in Simplified Chinese and English.
+
+
+<!-- seog:facts:start -->
+## Verified facts
+
+- Product: Talos
+- Current version: 0.90.0
+- Platforms: macOS 11 or later; Windows 10 or 11 x64
+- Website: https://taloswork.ai/
+- Release notes: https://taloswork.ai/en/changelog
+- Interface languages: zh-CN, en
+- Operator: Nexora AI Limited
+- Contact: support@taloswork.ai
+- Company registration: Hong Kong Business Registration Number 80561870
+<!-- seog:facts:end -->
+
+## Core facts
+
+- Platforms: macOS 11 or later (Universal for Apple silicon and Intel); Windows 10 and 11 on x64 processors
+- Current stable release: v0.91.0
+- Capabilities shown on the official site: proactive discovery of growth opportunities across communities, search and AI answers; growth tasks prepared and completed for the user; a brand profile built from the product's own materials; results tracking and learning
+- Model access: hosted models, a connected model account, or a user-provided API key
+- Data model: local-first, not fully offline; conversations and files stay on the device by default
+- Scheduled tasks: run while Talos is running
+- Publishing boundary: Talos can prepare ready-to-publish assets; the user decides whether and when to publish
+- Operator: Nexora AI Limited, Hong Kong Business Registration Number 80561870
+- Support: support@taloswork.ai
+
+## Primary English content
+
+- [Product overview](https://taloswork.ai/en/index.md): what Talos is and its four core capabilities—opportunity discovery, tasks done for you, brand understanding, and coverage across community, search and AI
+- [About Talos](https://taloswork.ai/en/about.md): factual product overview, model access, data handling, and supported platforms
+- [Frequently Asked Questions](https://taloswork.ai/en/faq.md): direct answers about capabilities, privacy boundaries, scheduled tasks, publishing, and updates
+- [Downloads](https://taloswork.ai/en/downloads.md): current installers and system requirements
+- [Contact](https://taloswork.ai/en/contact.md): partnership, enterprise purchase, content and investment enquiries
+- [How it works](https://taloswork.ai/en/scenarios.md): the growth loop, where opportunities come from, what Talos does for you, results and learning, brand context, and integrations
+- [Pricing](https://taloswork.ai/en/pricing.md): Solo, Growth and Scale plans, the 3-day free trial, billing periods and credit packs
+- [Use Cases: Social, SEO and GEO | Talos](https://taloswork.ai/en/use-cases.md): Talos covers three areas of growth: social media, SEO and GEO. See what opportunities Talos finds on Reddit, Xiaohongshu, Google, ChatGPT and more, and how it completes them for you.
+- [Social Media Growth | Talos](https://taloswork.ai/en/social-media-growth.md): Talos finds real demand for your product on Reddit, X, Xiaohongshu and Zhihu, drafts replies and posts that fit each community, and tracks results after you approve.
+- [SEO Growth | Talos](https://taloswork.ai/en/seo-growth.md): Talos connects to Search Console, GA4 and Bing Webmaster to keep checking technical issues, click-through, keywords and indexing, and turns every improvement into a change it makes for you.
+- [GEO: Get Recommended in AI Answers | Talos](https://taloswork.ai/en/geo-ai-search.md): Every week Talos checks questions about your product in ChatGPT, DeepSeek, Doubao, Perplexity and more, records the mention rate, claims and cited sources, and fills the gaps AI draws on.
+- [Reddit Promotion: Find Recommendation Threads and Reply Honestly | Talos](https://taloswork.ai/en/reddit-marketing.md): Talos finds threads asking for recommendations, alternatives or complaining about competitors in relevant subreddits, reads the rules, and drafts replies that disclose who you are and answer first. You approve, then it tracks clicks and sign-ups.
+- [X (Twitter) Growth: Catch Demand in Real-time Conversations | Talos](https://taloswork.ai/en/x-twitter-marketing.md): Talos tracks category keywords, competitor mentions and "any recommendations?" posts on X, and drafts short, useful replies and threads that you publish from your own account after approval.
+- [Xiaohongshu (RED) Growth: Find Users in Notes and Comments | Talos](https://taloswork.ai/en/xiaohongshu-marketing.md): Talos finds notes, comment-section questions and competitor discussions related to your category on Xiaohongshu, drafts comments and notes in the platform's voice, and tracks engagement and conversions after you approve.
+- [Zhihu Growth: Write Great Answers to High-value Questions | Talos](https://taloswork.ai/en/zhihu-marketing.md): Talos finds high-value questions related to your category on Zhihu, judges the room to answer, drafts clear and thorough answers, and tracks reads and conversions after you publish.
+- [Technical SEO Audit: Find What Blocks Search | Talos](https://taloswork.ai/en/technical-seo-audit.md): Talos regularly checks crawling, indexing, speed, structured data, canonical and hreflang on your site, ranks issues by impact, writes the fixes, and can open pull requests in your site repository.
+- [Click-through Optimisation: Turn Impressions into Clicks | Talos](https://taloswork.ai/en/seo-click-through-rate.md): Talos finds pages in Search Console with many impressions, a high position and a low CTR, compares them with top results, writes new titles and descriptions, and tracks CTR over the following weeks.
+- [Keywords and Content: Find Topics Worth Writing | Talos](https://taloswork.ai/en/seo-keyword-content.md): Talos combines Search Console, competitor pages and community discussions to find keywords with demand that you do not cover yet or rank on page two for, then plans content and drafts outlines and articles.
+- [Indexing: Make Every Page Findable | Talos](https://taloswork.ai/en/seo-indexing.md): Talos compares your sitemap, internal links and Search Console index reports to find pages that are not indexed, excluded or slow to index, diagnoses why, fixes them, and speeds things up with IndexNow.
+- [ChatGPT GEO: Get ChatGPT to Recommend Your Product | Talos](https://taloswork.ai/en/chatgpt-geo.md): Every week Talos asks ChatGPT a set of questions about your space, records whether you are mentioned, whether the details are right and which sources it cites, and fills the content ChatGPT reads and cites.
+- [DeepSeek GEO: Get Recommended in DeepSeek Answers | Talos](https://taloswork.ai/en/deepseek-geo.md): Every week Talos checks Chinese-language questions about your category on DeepSeek, records the mention rate and claims, finds errors and gaps, and fills the Chinese sources DeepSeek tends to cite.
+- [Doubao GEO: Get Doubao to Recommend Your Product | Talos](https://taloswork.ai/en/doubao-geo.md): Every week Talos checks questions about your space on Doubao, records whether and how you are described, finds gaps and errors, and adds accurate information on the content platforms Doubao tends to cite.
+- [Perplexity GEO: Become a Source Perplexity Cites | Talos](https://taloswork.ai/en/perplexity-geo.md): Perplexity lists its sources. Every week Talos checks questions about your space, records which pages are cited and whether yours are among them, and helps you write content that is easier to cite.
+- [Testimonials](https://taloswork.ai/en/testimonials.md): what users say about setup, models, file delivery and everyday tasks
+- [Privacy Policy](https://taloswork.ai/en/privacy.md): local data, gateway requests, third parties, retention, and user rights
+- [Terms of Service](https://taloswork.ai/en/terms.md): service terms, acceptable use, intellectual property, and liability
+- [Legal Information](https://taloswork.ai/en/legal.md): operator, registration, address, and contact details
+
+## 简体中文内容
+
+- [产品概览](https://taloswork.ai/index.md)：Talos 定位与主动发现机会、替你完成任务、理解品牌、覆盖社区搜索与 AI 四项核心能力
+- [关于 Talos](https://taloswork.ai/about.md)：产品事实、模型选择、数据处理与支持平台
+- [常见问题](https://taloswork.ai/faq.md)：能力、隐私边界、定时任务、发布与更新的直接回答
+- [下载](https://taloswork.ai/downloads.md)：当前安装包与系统要求
+- [合作联系](https://taloswork.ai/contact.md)：渠道代理、企业采购、内容与媒体、投资的合作入口
+- [怎么运作](https://taloswork.ai/scenarios.md)：增长闭环、机会从哪来、替你做的事、结果与学习、品牌上下文与连接生态
+- [定价](https://taloswork.ai/pricing.md)：个人版、增长版、规模版，3 天免费试用、付费周期与加量包
+- [产品场景：社交媒体、SEO 与 GEO｜Talos](https://taloswork.ai/use-cases.md)：Talos 覆盖社交媒体、SEO 和 GEO 三大增长领域。了解 Talos 在 Reddit、小红书、Google、ChatGPT 等平台上发现什么机会、怎么替你完成。
+- [社交媒体增长｜Talos](https://taloswork.ai/social-media-growth.md)：Talos 在 Reddit、X、小红书、知乎上持续发现与你产品相关的真实需求，写好符合各社区规矩的回复和帖子，你确认后发布并追踪效果。
+- [SEO 增长｜Talos](https://taloswork.ai/seo-growth.md)：Talos 接入 Search Console、GA4 和 Bing Webmaster，持续检查技术问题、点击率、关键词与收录，把每个可改进的地方变成替你做好的修改。
+- [GEO：让 AI 回答推荐你｜Talos](https://taloswork.ai/geo-ai-search.md)：Talos 每周在 ChatGPT、DeepSeek、豆包、Perplexity 等 AI 里检查与你相关的问题，记录提及率、说法和引用来源，并替你补齐 AI 会引用的内容。
+- [Reddit 推广：找到求推荐的帖子并真诚回复｜Talos](https://taloswork.ai/reddit-marketing.md)：Talos 在相关子版块里发现求推荐、找替代、吐槽竞品的帖子，读懂版规，写好先表明身份、先回答问题的回复，你确认后发布并追踪点击与注册。
+- [X（Twitter）增长：在实时讨论里找到需求｜Talos](https://taloswork.ai/x-twitter-marketing.md)：Talos 在 X 上追踪与你品类相关的关键词、竞品提及和求推荐推文，写好简短、有信息量的回复和推文串，你确认后用自己的账号发布。
+- [小红书推广：从笔记和评论里找到精准用户｜Talos](https://taloswork.ai/xiaohongshu-marketing.md)：Talos 在小红书上发现与你品类相关的笔记、评论区提问和竞品讨论，写好符合平台语气的评论和笔记草稿，你确认后发布并追踪互动与转化。
+- [知乎推广：在高价值问题下写出好回答｜Talos](https://taloswork.ai/zhihu-marketing.md)：Talos 在知乎上发现与你品类相关的高价值问题，判断回答空间，起草结构清晰、信息充分的回答，你确认后发布，并持续追踪回答带来的阅读和转化。
+- [技术 SEO 体检：找出挡住搜索的问题｜Talos](https://taloswork.ai/technical-seo-audit.md)：Talos 定期检查你官网的抓取、索引、速度、结构化数据、canonical 与 hreflang 等技术问题，按影响排序，并写好修复方案，必要时直接向你的官网仓库提交修改。
+- [点击率优化：让有展示的页面被点击｜Talos](https://taloswork.ai/seo-click-through-rate.md)：Talos 从 Search Console 里找出展示多、排名靠前、点击率低的页面，对比排名靠前的结果，写好新的标题和描述，并在之后几周追踪点击率变化。
+- [关键词与内容：找到值得写的主题｜Talos](https://taloswork.ai/seo-keyword-content.md)：Talos 结合 Search Console、竞品页面和社区讨论，找出有搜索需求、你还没覆盖或排在第二页的关键词，规划内容并起草文章大纲与正文。
+- [收录与索引：让每个页面都能被搜到｜Talos](https://taloswork.ai/seo-indexing.md)：Talos 对比 sitemap、站内链接和 Search Console 的索引报告，找出没被收录、被排除或收录缓慢的页面，判断原因并修复，必要时通过 IndexNow 加速收录。
+- [ChatGPT GEO：让 ChatGPT 推荐你的产品｜Talos](https://taloswork.ai/chatgpt-geo.md)：Talos 每周向 ChatGPT 提出一组与你相关的问题，记录是否提到你、说得对不对、引用了哪些来源，并替你补齐 ChatGPT 会读取和引用的内容。
+- [DeepSeek GEO：在 DeepSeek 的回答里被推荐｜Talos](https://taloswork.ai/deepseek-geo.md)：Talos 每周在 DeepSeek 上检查与你品类相关的中文问题，记录提及率和说法，发现错误信息与缺失，并补齐 DeepSeek 常引用的中文内容来源。
+- [豆包 GEO：让豆包推荐你的产品｜Talos](https://taloswork.ai/doubao-geo.md)：Talos 每周在豆包上检查与你相关的问题，记录是否提到你、怎么描述你，找出缺失和错误，并补齐豆包常引用的内容平台上的准确信息。
+- [Perplexity GEO：成为 Perplexity 引用的来源｜Talos](https://taloswork.ai/perplexity-geo.md)：Perplexity 的回答会列出引用来源。Talos 每周检查与你相关的问题，记录哪些网页被引用、你的页面是否在列，并帮你写出更容易被引用的内容。
+- [用户声音](https://taloswork.ai/testimonials.md)：用户对配置、模型、文件交付与日常使用的真实评价
+- [隐私政策](https://taloswork.ai/privacy.md)
+- [服务条款](https://taloswork.ai/terms.md)
+- [法律信息](https://taloswork.ai/legal.md)
+
+<!-- blog:start -->
+
+## 博客 (中文)
+
+- [有展示没点击：从 Search Console 里找出最值得改的页面](https://taloswork.ai/blog/seo-impressions-without-clicks.md)：页面已经被看到，却没人点进来，这是最快能见效的 SEO 机会。用 Search Console 五步找出这些页面，判断原因，改好标题和描述，再验证效果。
+- [在 Reddit 推广独立产品，怎样才不被当成广告](https://taloswork.ai/blog/reddit-promotion-without-ads.md)：大多数被删的帖子，问题不在于提到了产品，而在于出现的方式。6 条可以照着做的回帖规矩，帮独立开发者在 Reddit 上找到精准用户。
+- [你的产品在 AI 回答里吗？一份 10 个问题的 GEO 自查清单](https://taloswork.ai/blog/geo-ai-answer-checklist.md)：越来越多人直接问 AI 要推荐。用 10 个问题自查 ChatGPT、DeepSeek、豆包有没有提到你、说得对不对、引用了哪里，再从三个方向补上。
+
+## Blog (English)
+
+- [Seen but not clicked: find the pages worth fixing in Search Console](https://taloswork.ai/en/blog/seo-impressions-without-clicks.md): Pages that are seen but not clicked are the fastest SEO wins. Five steps to find them in Search Console, diagnose why, rewrite titles and descriptions, and verify the result.
+- [How to promote your product on Reddit without looking like an ad](https://taloswork.ai/en/blog/reddit-promotion-without-ads.md): Most removed posts aren't removed for mentioning a product, but for how it shows up. Six rules indie makers can follow to reach the right users on Reddit.
+- [Is your product in AI answers? A 10-question GEO self-check](https://taloswork.ai/en/blog/geo-ai-answer-checklist.md): More people ask AI for recommendations instead of searching. Use 10 questions to check whether ChatGPT, DeepSeek and Doubao mention you, get you right and cite you, then fix the gaps three ways.
+
+<!-- blog:end -->
+
+<!-- learn:start -->
+
+## 学习中心 (中文)
+
+- [国内可用桌面AI智能体对比：4类方案与7项自测标准](https://taloswork.ai/learn/desktop-ai-agent-comparison-china.md)：国内可用的桌面AI智能体可分为通用桌面客户端、厂商自家应用、开源自部署和RPA四类，按模型接入、文件交付、本机存储等7项标准动手自测后再决定。
+- [类似 Manus 的 AI 智能体有桌面版：9 项选择清单](https://taloswork.ai/learn/manus-like-ai-agent-desktop-app.md)：有，类似 Manus 的 AI 智能体有桌面版，如 Claude Desktop 和 Talos。Talos 支持 macOS 11+（Apple 芯片/Intel）与 Windows 10/11 x64，本地优先，处理 PDF、Word、PPTX。
+- [如何用AI整理分析本地文件：6步流程与数据去向](https://taloswork.ai/learn/ai-organize-analyze-local-files.md)：用AI自动整理和分析本地文件分六步：写清任务、只授权相关文件夹、选模型、读取分析、核对结果，再导出Word或PPT等可编辑文件。
+- [Windows AI 智能体软件有哪些？6款按三类对比](https://taloswork.ai/learn/windows-ai-agent-software-comparison.md)：Windows 上可选的 AI 智能体软件有 Cherry Studio、ChatGPT、Claude 桌面版、Claude Cowork、Manus 和 Talos，可按执行位置与交付形式分三类挑选。
+- [Windows上用AI自动生成周报：5步交付可编辑文件](https://taloswork.ai/learn/ai-weekly-report-windows.md)：在Windows上用AI自动生成周报，可先把本周素材放进固定文件夹，再用Talos参照公司模板的栏目结构，生成可编辑的Word或PPTX文件，并设定每周定时运行后人工核对。
+- [一个应用里用多种 AI 模型：4 种方式怎么选](https://taloswork.ai/learn/use-multiple-ai-models-in-one-app.md)：想在一个应用里用多种 AI 模型，可用 Talos 这类桌面 AI 工作空间：登录后选托管模型或填入自己的 API Key，对话与文件默认保存在本机。
+- [本地优先的AI数据处理安全吗？降低风险但不等于不上传](https://taloswork.ai/learn/is-local-first-ai-data-processing-safe.md)：本地优先的AI数据处理能降低数据长期存放在厂商服务器的风险，但调用云端模型和联网搜索时内容仍会发出，安全取决于存储位置、模型接收方、授权范围与设备防护。
+- [Talos vs Microsoft Copilot：单文档还是多文件任务怎么选](https://taloswork.ai/learn/talos-vs-microsoft-copilot-file-tasks.md)：在 Office 里编辑单个文档且数据在 Microsoft 365 时选 Copilot；要跨 PDF、Word、PPTX 和图片完成任务并交付成品文件时选 Talos。
+- [Mac设置AI助手连接办公工具：6步配好模型、文件与网页](https://taloswork.ai/learn/mac-ai-assistant-connect-office-tools.md)：在 Mac 上安装 Talos，选好托管模型或自己的 API Key，只授权所需文件夹，再用内置 Browser 处理网页，AI 助手就能连接常用办公工具。
+- [Mac 日常办公 AI 助手推荐：4 款按 4 项标准对比](https://taloswork.ai/learn/mac-ai-assistant-for-daily-office-work.md)：Mac 日常办公的 AI 助手：对话写作选 Claude Desktop 或 ChatGPT Desktop，本地文件代办选 Claude Cowork，交付文件、定时任务和本机保存选 Talos。
+- [AI 读取与生成 PDF：读、核对、交付文件三步做法](https://taloswork.ai/learn/ai-read-and-generate-pdf.md)：AI 读取与生成 PDF 的做法：写清任务让 AI 读取并提取信息，对照原文核对，再交付 PDF、Word 或 PPTX 文件。
+- [ChatGPT Plus 替代方案价格对比：订阅、API 与自带 Key 怎么选](https://taloswork.ai/learn/chatgpt-plus-alternatives-pricing-comparison.md)：ChatGPT Plus 替代方案按计费分三类：用量稳定选固定月费订阅，用量起伏选 API 按量付费，要多模型和交付文件可选能接自带 Key 的工作空间。
+- [AI 浏览器搜索整理信息：5 步交付带来源的文件](https://taloswork.ai/learn/ai-browser-search-organize-information.md)：AI 浏览器搜索整理信息，是让 AI 在你授权的范围内搜索、读取网页，再汇总成带来源链接的 Word 或 PPTX 文件；关键数字和日期仍需你回到原网页核对。
+- [ChatGPT 桌面版有哪些替代品？4 款按用途对比](https://taloswork.ai/learn/chatgpt-desktop-alternatives.md)：ChatGPT 桌面版的替代品有 Claude Desktop（含 Cowork）、Cherry Studio 和 Talos，可按对话、多模型聊天、读资料并交付文件三类用途来选。
+- [从ChatGPT迁移到桌面AI工作区：10步清单与功能对照](https://taloswork.ai/learn/migrate-from-chatgpt-to-desktop-ai-workspace.md)：从ChatGPT迁移到桌面AI工作区，先导出数据并手动保存指令与记忆，再安装Talos、选模型、录入记忆，用真实文件任务验证后再停用订阅。
+- [给AI授权访问电脑文件夹：Mac与Windows分步设置](https://taloswork.ai/learn/how-to-grant-ai-access-to-computer-folder.md)：给AI授权访问电脑文件夹，需用桌面客户端，先建专用工作文件夹，再在macOS隐私与安全性或Windows受控文件夹访问中允许该应用，并在应用内只添加这个文件夹。
+- [桌面AI工作台和网页版AI聊天区别：4个关键差异](https://taloswork.ai/learn/desktop-ai-workspace-vs-web-ai-chat.md)：桌面AI工作台和网页版AI聊天工具常用相近的主流模型，区别在于资料从哪来、结果交付成文件还是文本、数据默认存在云端还是本机，以及能否按设定时间重复执行。
+- [云端与本地优先AI助手的区别：看三层落在哪](https://taloswork.ai/learn/cloud-vs-local-first-ai-assistant.md)：云端AI助手把对话、文件和执行环境放在服务商服务器上，本地优先AI助手默认把这些留在本机，只在调用模型等环节才把内容发出去。
+- [Claude、ChatGPT 桌面版与 Talos 对比：按任务选](https://taloswork.ai/learn/claude-desktop-vs-chatgpt-desktop-vs-talos.md)：Claude 与 ChatGPT 桌面版围绕各自厂商的模型对话；Talos 可在同一工作空间切换多家模型，处理 PDF、Word、PPT 并直接交付文件。
+- [好用的桌面 AI 工作空间有哪些？5 款按任务对比](https://taloswork.ai/learn/best-desktop-ai-workspace.md)：好用的桌面 AI 工作空间有 Claude Desktop（含 Cowork）、ChatGPT Desktop、Manus、Cherry Studio 和 Talos，可按模型来源、文件交付与数据存放来选。
+- [能操作本地文件的AI工具有哪些？4类工具对比与选择](https://taloswork.ai/learn/ai-tools-for-local-files.md)：能操作本地文件的AI工具主要有四类：上传式聊天助手、桌面AI工作空间、编程类Agent和系统或办公软件内置助手，可以按读取、修改、交付文件三个层次来选。
+- [AI 制作 PPT：从资料到可编辑 PPTX 的 5 步流程](https://taloswork.ai/learn/ai-ppt-from-documents-to-editable-pptx.md)：用 AI 制作 PPT 可以直接交付可编辑的 PPTX：先准备资料和目标说明，让 AI 先出大纲、确认后生成页面与讲者备注，再按清单核对数字和来源。
+- [哪个 agent 做 PPT 最好？Gamma、Manus、Talos 对比](https://taloswork.ai/learn/which-ai-agent-is-best-for-ppt.md)：做 PPT 时，要好看选 Gamma，要先联网调研选 Manus，素材在本机、要可编辑文件且看重数据本地优先就选 Talos。
+- [有哪些好用的agent？Talos、Claude Code、Codex 对比](https://taloswork.ai/learn/best-ai-agents-comparison.md)：好用的 Agent 有三款：办公与内容任务选桌面 AI 工作空间 Talos，写代码选 Anthropic 的 Claude Code 或 OpenAI 的 Codex。
+- [哪个 agent 做图文报表最好？6 款工具按场景选](https://taloswork.ai/learn/best-ai-agent-for-reports-with-charts.md)：做图文报表，基于本地文件交付成品选 Talos，做对外演示选 Gamma，临时出图用 ChatGPT 或 Claude，跨文件自主执行可看 Cowork 或 Manus。
+- [AI 爬虫工具怎么选：Scrapy、Firecrawl 等 5 款对比](https://taloswork.ai/learn/ai-crawler-tools-comparison.md)：AI 爬虫工具按需求选：大规模抓取用 Scrapy 或 Crawl4AI，转成大模型数据用 Firecrawl，现成爬虫用 Apify，整理网页成文档用 Talos。
+- [哪个 agent 做数据分析最好？按 6 个维度选型](https://taloswork.ai/learn/best-ai-agent-for-data-analysis.md)：做数据分析的 agent 没有哪个绝对最好，要看数据从哪来、最后交付什么文件、数据能不能离开本机；资料分散在本地文件和网页里、需要交付文件时，可以考虑 Talos。
+- [什么是桌面AI工作区？定义、核心能力与选择要点](https://taloswork.ai/learn/what-is-desktop-ai-workspace.md)：什么是桌面AI工作区？本文介绍它与聊天式AI的区别、文件处理、任务推进、模型接入、本地优先数据处理与平台要求，并说明评估要点。
+
+## Learn (English)
+
+- [Comparison of Desktop AI Agents Available in China: 4 Types of Solutions and 7 Self-Testing Standards](https://taloswork.ai/en/learn/desktop-ai-agent-comparison-china.md): Desktop AI agents available in China can be categorized into four types: general desktop clients, vendor-specific applications, open-source self-deployment, and RPA. Make your decision after hands-on self-testing based on seven criteria, including model access, file delivery, and local storage.
+- [Desktop Versions of Manus-like AI Agents: A Checklist of 9 Options](https://taloswork.ai/en/learn/manus-like-ai-agent-desktop-app.md): Yes, Manus-like AI agents have desktop versions, such as Claude Desktop and Talos. Talos supports macOS 11+ (Apple Silicon/Intel) and Windows 10/11 x64, with a local-first approach for handling PDF, Word, and PPTX files.
+- [How to Use AI to Organize and Analyze Local Files: A 6-Step Process and Data Flow](https://taloswork.ai/en/learn/ai-organize-analyze-local-files.md): Automatically organize and analyze local files with AI in six steps: clearly define tasks, authorize only relevant folders, select a model, read and analyze, verify results, then export to editable files like Word or PPT.
+- [What Are the AI Agent Software for Windows? A Comparison of 6 Options Across 3 Categories](https://taloswork.ai/en/learn/windows-ai-agent-software-comparison.md): Discover AI agent software available for Windows, including Cherry Studio, ChatGPT, Claude Desktop, Claude Cowork, Manus, and Talos, categorized by execution location and delivery format.
+- [Automated AI Weekly Report Generation on Windows: Deliver Editable Files in 5 Steps](https://taloswork.ai/en/learn/ai-weekly-report-windows.md): To automatically generate weekly reports using AI on Windows, first place this week's materials into a designated folder. Then, use Talos, following the section structure of your company's template, to generate editable Word or PPTX files. Set it to run automatically on a weekly schedule, followed by a manual review.
+- [Using Multiple AI Models in One App: How to Choose Among 4 Methods](https://taloswork.ai/en/learn/use-multiple-ai-models-in-one-app.md): To use multiple AI models in a single app, you can use a desktop AI workspace like Talos: log in to select managed models or enter your own API key, with conversations and files saved locally by default.
+- [Is Locally-First AI Data Processing Secure? Reducing Risk Doesn’t Mean No Uploads](https://taloswork.ai/en/learn/is-local-first-ai-data-processing-safe.md): Locally-first AI data processing can reduce the risk of data being stored long-term on vendor servers, but content is still sent out when calling cloud models or performing web searches. Security depends on storage location, model recipients, authorization scope, and device protection.
+- [Talos vs Microsoft Copilot: How to Choose Between Single-Document and Multi-File Tasks](https://taloswork.ai/en/learn/talos-vs-microsoft-copilot-file-tasks.md): Choose Copilot when editing a single document in Office with data in Microsoft 365; choose Talos when working across PDFs, Word, PPTX, and images to complete tasks and deliver finished files.
+- [Setting Up AI Assistant on Mac to Connect Office Tools: 6 Steps to Configure Models, Files, and Web Pages](https://taloswork.ai/en/learn/mac-ai-assistant-connect-office-tools.md): Install Talos on Mac, choose a hosted model or your own API Key, authorize only the necessary folders, and use the built-in Browser to handle web pages, allowing the AI assistant to connect to commonly used office tools.
+- [Mac Daily Office AI Assistant Recommendations: 4 Tools Compared by 4 Criteria](https://taloswork.ai/en/learn/mac-ai-assistant-for-daily-office-work.md): AI assistants for Mac daily office tasks: choose Claude Desktop or ChatGPT Desktop for dialogue and writing, Claude Cowork for local file handling and to-dos, and Talos for delivering files, scheduled tasks, and local saving.
+- [AI Reading and Generating PDFs: A Three-Step Approach for Reading, Verifying, and Delivering Documents](https://taloswork.ai/en/learn/ai-read-and-generate-pdf.md): A method for AI to read and generate PDFs: clearly specify tasks for AI to read and extract information, cross-check against the original, and then deliver files in PDF, Word, or PPTX format.
+- [ChatGPT Plus Alternative Price Comparison: Subscription, API, or Bring Your Own Key?](https://taloswork.ai/en/learn/chatgpt-plus-alternatives-pricing-comparison.md): ChatGPT Plus alternatives fall into three billing models: fixed monthly subscriptions for steady usage, API pay-per-use for fluctuating needs, and workspaces with bring-your-own-key for multi-model and file delivery requirements.
+- [AI-Powered Browser Search for Information Compilation: Delivering Cited Documents in 5 Steps](https://taloswork.ai/en/learn/ai-browser-search-organize-information.md): AI-powered browser search for information compilation involves allowing AI to search and read web pages within your authorized scope, then summarizing the findings into Word or PPTX files with source links; key figures and dates still require you to verify them against the original web pages.
+- [What Are the Alternatives to ChatGPT Desktop? A Comparison of 4 Apps by Use Case](https://taloswork.ai/en/learn/chatgpt-desktop-alternatives.md): Alternatives to ChatGPT Desktop include Claude Desktop (with Cowork), Cherry Studio, and Talos. They can be chosen based on three use cases: conversation, multi-model chat, and reading materials with document delivery.
+- [Replace ChatGPT with a Desktop AI Workspace in 8 Steps](https://taloswork.ai/en/learn/replace-chatgpt-with-desktop-ai-workspace.md): To replace ChatGPT with a desktop AI workspace, audit your usage, pick model access, install the app, move context into memories, then test both for two weeks.
+- [Migrating from ChatGPT to a Desktop AI Workspace: A 10-Step Checklist and Feature Comparison](https://taloswork.ai/en/learn/migrate-from-chatgpt-to-desktop-ai-workspace.md): To migrate from ChatGPT to a desktop AI workspace, first export your data and manually save instructions and memories, then install Talos, select a model, enter memories, verify with real file tasks, and finally cancel your subscription.
+- [Granting AI access to computer folders: A step-by-step guide for Mac and Windows](https://taloswork.ai/en/learn/how-to-grant-ai-access-to-computer-folder.md): To grant AI access to computer folders, you need to use a desktop client. First, create a dedicated work folder, then allow the application in macOS Privacy & Security or Windows Controlled Folder Access, and add only this folder within the app.
+- [Desktop AI Workstation vs Web-Based AI Chat: 4 Key Differences](https://taloswork.ai/en/learn/desktop-ai-workspace-vs-web-ai-chat.md): Desktop AI workstations and web-based AI chat tools often use similar mainstream models, but differ in where data comes from, whether results are delivered as files or text, if data is stored locally or in the cloud by default, and whether tasks can be scheduled to repeat at set times.
+- [Cloud vs. Local-First AI Assistants: Where the Three Layers Reside](https://taloswork.ai/en/learn/cloud-vs-local-first-ai-assistant.md): Cloud AI assistants keep conversations, files, and execution environments on service providers' servers, while local-first AI assistants default to keeping these on your device, only sending content out when calling models or similar processes.
+- [Claude vs. ChatGPT Desktop vs. Talos Comparison: Choose by Task](https://taloswork.ai/en/learn/claude-desktop-vs-chatgpt-desktop-vs-talos.md): Claude and ChatGPT Desktop converse based on their respective vendors' models; Talos allows switching between multiple models within a single workspace, handling PDF, Word, PPT, and directly delivering files.
+- [What Are Some Useful Desktop AI Workspaces? 5 Options Compared by Task](https://taloswork.ai/en/learn/best-desktop-ai-workspace.md): Useful desktop AI workspaces include Claude Desktop (with Cowork), ChatGPT Desktop, Manus, Cherry Studio, and Talos. Choose based on model source, file delivery, and data storage.
+- [What Are the AI Tools That Can Manipulate Local Files? Comparison and Selection of 4 Types of Tools](https://taloswork.ai/en/learn/ai-tools-for-local-files.md): AI tools capable of manipulating local files mainly fall into four categories: upload-based chat assistants, desktop AI workspaces, programming agents, and built-in assistants in system or office software. They can be selected based on three levels: reading, modifying, and delivering files.
+- [AI-Powered PPT Creation: A 5-Step Workflow from Raw Materials to Editable PPTX](https://taloswork.ai/en/learn/ai-ppt-from-documents-to-editable-pptx.md): Use AI to create PPTs and deliver editable PPTX files directly: start by preparing materials and objective descriptions, have the AI generate an outline, confirm it, then produce slides and speaker notes, and finally verify numbers and sources against a checklist.
+- [Which agent makes the best PPT? Gamma, Manus, and Talos compared](https://taloswork.ai/en/learn/which-ai-agent-is-best-for-ppt.md): When making a PPT, choose Gamma for aesthetics, Manus for online research, and Talos if your materials are local, you need editable files, and you prioritize data locality.
+- [What Are Some Useful Agents? Comparing Talos, Claude Code, and Codex](https://taloswork.ai/en/learn/best-ai-agents-comparison.md): Three useful Agents: choose the desktop AI workspace Talos for office and content tasks, and Anthropic's Claude Code or OpenAI's Codex for coding.
+- [Best AI Agents Compared: Talos, Claude Code, Codex & More](https://taloswork.ai/en/learn/best-ai-agents-compared.md): The best AI agents for everyday work are Talos for desktop file and research tasks, and Claude Code and OpenAI Codex for coding.
+- [Best AI Agent for Reports with Charts, by Use Case](https://taloswork.ai/en/learn/best-ai-agent-for-reports-with-charts.md): The best AI agent for reports with charts depends on your data: desktop agents suit local files, Gamma suits slides, and chat assistants suit quick charts.
+- [Best AI Agent for PPT: Manus vs Gamma vs Talos Compared](https://taloswork.ai/en/learn/best-ai-agent-for-ppt.md): The best AI agent for PPT depends on your source material: Gamma for fast styled decks, Manus for cloud research, Talos for decks built from your local files.
+- [Best AI Agent for Data Analysis: Talos vs Claude vs ChatGPT](https://taloswork.ai/en/learn/best-ai-agent-for-data-analysis.md): For data analysis mixing local files, web research and editable deliverables, try Talos first; Claude or ChatGPT Desktop suit single-vendor users.
+- [AI Web Scraping Tools: 6 Options Compared by Use Case](https://taloswork.ai/en/learn/ai-web-scraping-tools-compared.md): Six AI web scraping tools compared: Firecrawl, Crawl4AI, Apify, Browse AI, Scrapy and Talos, each suited to a different mix of coding skill, scale and output.
+- [How to Choose an AI Crawler Tool: A Comparison of 5 Options Including Scrapy and Firecrawl](https://taloswork.ai/en/learn/ai-crawler-tools-comparison.md): Choose AI crawler tools based on your needs: use Scrapy or Crawl4AI for large-scale scraping, Firecrawl for converting data into large model inputs, Apify for ready-made crawlers, and Talos for organizing web pages into documents.
+- [What Is a Desktop AI Workspace? Definition, Core Capabilities, and Key Selection Criteria](https://taloswork.ai/en/learn/what-is-desktop-ai-workspace.md): What is a desktop AI workspace? This article explains its differences from chat-based AI, covering file processing, task progression, model integration, local-first data handling, platform requirements, and evaluation essentials.
+- [PPT AI: Using a Desktop AI Workspace for Presentations](https://taloswork.ai/en/learn/ppt-ai-desktop-workspace-presentations.md): What PPT AI can do, where it falls short, and how Talos handles PPTX alongside PDF, Word and images in one task on macOS and Windows.
+
+<!-- learn:end -->
+
+## Machine-readable interfaces
+
+- [Full English context](https://taloswork.ai/llms-full.txt): complete English site content in one Markdown document
+- [完整中文上下文](https://taloswork.ai/llms-full-zh.txt)：完整中文站点内容
+- [Content manifest](https://taloswork.ai/content/manifest.json): canonical HTML and Markdown representations for every page
+- [Site facts](https://taloswork.ai/content/site-facts.json): versioned product, release, platform, capability, privacy, and operator facts
+- [Site facts schema](https://taloswork.ai/content/site-facts.schema.json): JSON Schema for the facts endpoint
+
+## Official release sources
+
+- [Release repository](https://github.com/landerzhang/talos-releases)
+- [All releases](https://github.com/landerzhang/talos-releases/releases)
+- [Current release v0.91.0](https://github.com/landerzhang/talos-releases/releases/tag/v0.91.0)

@@ -1,0 +1,1245 @@
+# Talos — Full English Context
+
+> This file combines the canonical English content of taloswork.ai for retrieval and citation by AI systems.
+
+- Language: English
+- Last updated: 2026-11-07
+- Canonical site: https://taloswork.ai
+- Machine-readable facts: https://taloswork.ai/content/site-facts.json
+
+---
+
+Source: https://taloswork.ai/en/
+Markdown: https://taloswork.ai/en/index.md
+
+# Talos
+
+> Let growth opportunities find you.
+
+Talos is an AI growth engine. Every day it finds growth opportunities, turns them into growth tasks and completes them for you, so your product keeps winning the right users.
+
+## Finds growth opportunities for you
+
+Talos continuously reads communities, search and AI answers, spots demand that fits your product, ranks it by value, and shows the source and evidence behind every opportunity.
+
+## High-value opportunities, done for you
+
+Talos picks the most valuable of each day’s opportunities, turns them into growth tasks and completes them: replies, posts, site edits and technical fixes. You just approve publishing, and it keeps tracking impressions, clicks and sign-ups.
+
+## Deeply understands your product and brand
+
+Your site, docs, changelog, competitors, your voice and every decision you make — Talos organizes it all into a brand profile, so everything it writes sounds like you.
+
+## Across community, search and AI
+
+Find pain points and demand that fit your product on Reddit, X, Xiaohongshu and Zhihu; catch the page issues holding back search; get ChatGPT, DeepSeek and Doubao to mention you in their recommendations.
+
+## Get started
+
+Download Talos and try it free for 3 days. Install it and see your first growth opportunities right away.
+
+- [Use cases](https://taloswork.ai/en/use-cases)
+- [How it works](https://taloswork.ai/en/scenarios)
+- [Pricing](https://taloswork.ai/en/pricing)
+- [Download Talos](https://taloswork.ai/en/downloads)
+- [FAQ](https://taloswork.ai/en/faq)
+
+---
+
+Source: https://taloswork.ai/en/about
+Markdown: https://taloswork.ai/en/about.md
+
+# About Talos
+
+Talos isn’t built for quick Q&A. It’s an immersive AI workspace for real work and everyday tasks. Tell it what needs to be done, and Talos can work with your source material, use the right tools, carry the task forward, and deliver something you can use.
+
+## Built around the task, not the prompt
+
+Real work rarely fits into a single question. Talos keeps the context together as it works with files, creates content, and organizes deliverables, so the task can move forward instead of ending with one response.
+
+## What Talos can help you do
+
+- turn images and writing into a coordinated set of ready-to-publish assets;
+- start recurring tasks on schedule while Talos is running, with a clear record of each run and result;
+- work across PDFs, Word documents, PowerPoint files, and images, then deliver the finished files;
+- choose between hosted models and your own model account or API key; and
+- keep complex work connected with quick session navigation and a full-screen workspace.
+
+## Choose how you access models
+
+Hosted models are available after you sign in. You can also connect your own model account or API key. When you use included credits, every credit transaction is clearly itemized.
+
+## Local-first, not fully offline
+
+Conversations, files, skills, and settings stay on your device by default. When you use included credits, requests pass through the Talos gateway to the model service provider you choose. With your own API key, requests go directly from your device to that provider. Model calls and some connected services require internet access.
+
+## Supported platforms
+
+Talos supports macOS 11 or later through a Universal app for Apple silicon and Intel. The Windows app supports Windows 10 and 11 on x64 processors. Linux and Windows on Arm are not currently supported.
+
+## Operator and support
+
+Talos and taloswork.ai are operated by Nexora AI Limited. For product, account, or privacy support, contact [support@taloswork.ai](mailto:support@taloswork.ai).
+
+---
+
+Source: https://taloswork.ai/en/faq
+Markdown: https://taloswork.ai/en/faq.md
+
+# Frequently Asked Questions
+
+Straight answers about what Talos does, where it runs, how it connects to models, and what stays on your device.
+
+## What is Talos?
+
+Talos is an immersive AI workspace for macOS and Windows. It is built for real tasks and can work with authorized files, use tools, carry work forward, and deliver finished results.
+
+## How is Talos different from a chatbot?
+
+A typical chatbot stops after answering a question. Talos is designed to keep the task moving by retaining context, working through source material, using the right capabilities, and producing files or content you can use.
+
+## Which operating systems does Talos support?
+
+The macOS app requires macOS 11 or later and is Universal for Apple silicon and Intel. The Windows app supports Windows 10 and 11 on x64 processors. Linux and Windows on Arm are not currently supported.
+
+## Does Talos work completely offline?
+
+No. Talos is local-first, not fully offline. Conversations and files stay on your device by default, but model requests and some connected services require internet access.
+
+## Can I use my own model account or API key?
+
+Yes. You can use hosted models provided through Talos, or connect your own model account or API key. With your own API key, requests go directly from your device to the relevant model service provider, and the key stays on your device.
+
+## What file types can Talos work with?
+
+Common supported formats shown in Talos include PDFs, Word documents, PowerPoint files, and images. You can bring several files and formats into one task and receive finished deliverables when the work is complete.
+
+## How do scheduled tasks run?
+
+Once you choose a schedule, Talos starts the task at the set time while the app is running. Each run and its results are kept in a timeline for review.
+
+## Does Talos publish generated content automatically?
+
+Talos can create a complete content package and deliver ready-to-publish assets. You decide whether and when anything is published.
+
+## Where are my conversations and files stored?
+
+Conversations, files, skills, and settings stay on your device by default and are not automatically uploaded to Talos servers. When you use included credits, request content passes through the Talos gateway to the model service provider you choose. See the [Privacy Policy](https://taloswork.ai/en/privacy) for details.
+
+## How does Talos update?
+
+Talos includes automatic updates, and the app manages update files in the background. For a first-time installation, choose the installer for your operating system on the [Downloads](https://taloswork.ai/en/downloads) page.
+
+---
+
+Source: https://taloswork.ai/en/downloads
+Markdown: https://taloswork.ai/en/downloads.md
+
+# Download Talos
+
+The current stable release is **v0.91.0**. For a first-time installation, choose the installer for your operating system. Talos manages automatic-update files in the background, so you do not need to download them manually.
+
+## macOS
+
+- Operating system: macOS 11 or later
+- Processor: Apple silicon or a 64-bit Intel processor
+- Format: Universal DMG
+- Size: 278 MB
+- Security: signed with Developer ID and notarized by Apple
+- [Download Talos v0.91.0 Universal DMG for macOS](https://talos-dl-1256833134.cos.ap-guangzhou.myqcloud.com/v0.91.0/Talos-0.91.0-universal.dmg)
+
+## Windows
+
+- Operating system: Windows 10 or Windows 11
+- Processor: x64
+- Format: EXE
+- Size: 185 MB
+- Installation: installs for your account with no administrator privileges required
+- [Download Talos v0.91.0 EXE for Windows x64](https://talos-dl-1256833134.cos.ap-guangzhou.myqcloud.com/v0.91.0/Talos-Setup-0.91.0.exe)
+
+## Release information
+
+- [v0.91.0 release notes](https://github.com/landerzhang/talos-releases/releases/tag/v0.91.0)
+- [All releases](https://github.com/landerzhang/talos-releases/releases)
+- [GitHub release repository](https://github.com/landerzhang/talos-releases)
+
+---
+
+Source: https://taloswork.ai/en/privacy
+Markdown: https://taloswork.ai/en/privacy.md
+
+# Privacy Policy
+
+This Policy explains how Nexora AI Limited processes your information when you use the Talos desktop application and the taloswork.ai website (collectively, the “Services”). Talos is designed to be local-first: by default, your conversations and files remain on your own computer.
+
+## Data Stored on Your Device
+
+By default, conversation history, files you ask Talos to read or write, skills, and configuration settings are stored locally on your device. You can remove this data by uninstalling the application or deleting it manually. It is not automatically uploaded to our servers.
+
+## Information We Collect
+
+- Account information: identifying information required to register and sign in;
+- Billing information: credit balances, usage records, and order status. Payments are processed by third-party payment service providers, and we do not store your payment card number;
+- Data transmitted through our gateway: when you use built-in credits, the content of your request is relayed through our gateway to the model service provider you select so that we can fulfill the request and process billing. We do not use the content of your conversations to train models, and we do not sell your data;
+- Website analytics: taloswork.ai uses both a self-hosted analytics service (Umami) and Google Analytics (provided by Google LLC) to understand how the website is used, including pages viewed, referral sources, browser and device type, and approximate geographic location. Google Analytics sets cookies in your browser (such as _ga) to distinguish visitors, and the related data is processed by Google under its privacy policy and may be stored outside your country or region. We use this data only to understand website traffic and do not use it to serve you advertising. You can refuse or clear cookies in your browser settings, or opt out using the Google Analytics Opt-out Browser Add-on (https://tools.google.com/dlpage/gaoptout).
+
+If you provide your own API key, requests are sent directly from your device to the relevant model service provider and do not pass through our servers. The API key is stored only on your device.
+
+## How We Use Information
+
+We use the information described above only to provide and maintain the Services, relay requests and process billing, prevent abuse and security incidents, improve the product using aggregated statistics rather than conversation content, and comply with legal obligations.
+
+## Sharing with Third Parties
+
+To fulfill your requests, relevant data is provided as necessary to the model service provider you select (subject to that provider's privacy policy), payment service providers (to process payments), cloud infrastructure providers (to host our gateway and distribute installation packages), and website analytics providers (Google Analytics, to measure website traffic). Other than these disclosures, we do not share your personal information with any third party unless required by law.
+
+## Data Retention and Security
+
+Account and billing records are retained for as long as your account remains active. After account closure, they are retained for the minimum period required by law and then deleted. Data is transmitted over encrypted channels. We use reasonable technical and organizational measures to protect server-side data, but please understand that no transmission over the internet can be guaranteed to be completely secure.
+
+## Your Rights
+
+You may access and correct your account information, or request account closure and deletion of the associated data. You retain direct control over data stored on your device at all times. To exercise these rights, please contact us at the email address at the bottom of this page.
+
+## Minors
+
+The Services are intended for adults. If we learn that we have collected a minor's personal information without the consent of their parent or guardian, we will delete it as soon as practicable.
+
+## International Data Processing and Server Locations
+
+Our servers are hosted in locations including Hong Kong SAR. Installation packages and static website assets are delivered through content distribution nodes in mainland China. By using the Services, you acknowledge and consent to data being processed in these locations.
+
+## Changes to This Policy and Contact Information
+
+When this Policy is updated, we will post the new effective date on this page and provide additional notice of material changes. If you have any privacy-related questions, please contact [support@taloswork.ai](mailto:support@taloswork.ai). Information about the entity operating the Services is available on the [Legal Information](https://taloswork.ai/en/legal) page.
+
+---
+
+Source: https://taloswork.ai/en/terms
+Markdown: https://taloswork.ai/en/terms.md
+
+# Terms of Service
+
+Welcome to Talos. These Terms constitute an agreement between you and Nexora AI Limited (referred to as “we,” “us,” or “our”) governing your use of the Talos desktop application and the taloswork.ai website (collectively, the “Services”). By downloading, installing, or using the Services, you agree to these Terms.
+
+## Description of the Services
+
+Talos is an AI assistant application that runs on your own computer and supports macOS and Windows. It can engage in conversations, read and write local files that you authorize, perform tasks that you confirm, and, at your option, connect to third-party large language model services. By default, conversation history and files are stored locally on your device.
+
+You may use included credits, in which case requests are routed through our gateway to model service providers and charged against those credits, or you may enter your own API key so that your device connects directly to a model service provider.
+
+## Accounts
+
+You must register for an account to use the Services. You must provide accurate information, keep your credentials secure, and are responsible for activity under your account. If you become aware of any unauthorized use, please contact us promptly.
+
+## Payments, Credits, and Refunds
+
+Certain features are charged on a credit or subscription basis. Applicable prices and billing methods are as displayed on the purchase page. Payments are processed by third-party payment service providers, and we do not store your bank card information.
+
+Except where otherwise required by law or stated on the purchase page, consumed credits are non-refundable. To request a refund for unused credits, contact us using the details at the bottom of this page. We will process your request within a reasonable period.
+
+## Acceptable Use
+
+You agree not to use the Services for any of the following purposes:
+
+- violating applicable laws or regulations, or infringing the lawful rights and interests of others;
+- generating or distributing unlawful or fraudulent content, malware, or other harmful content;
+- circumventing, probing, or compromising the security or billing mechanisms of the Services; or
+- engaging in unauthorized resale or scraping of the Services, or large-scale automated abuse.
+
+If you breach the foregoing requirements, we may suspend or terminate the provision of the Services to you.
+
+## Your Content and AI Output
+
+You retain ownership of the content you provide to the Services, including prompts and files. To the extent that you generate content through your use of the Services, we do not claim any rights in the resulting output. You are responsible for determining whether using generated content in any particular context is lawful and appropriate.
+
+AI output is generated automatically by models and may be inaccurate, incomplete, or biased. It does not constitute professional advice, including medical, legal, or investment advice. You should independently verify information before making important decisions.
+
+## Intellectual Property
+
+The Talos application and website, together with the trademarks, interfaces, and code contained in them, are owned by us or the applicable rights holders. Except for the rights to use the Services expressly granted under these Terms, no rights are transferred to you.
+
+## Third-Party Services
+
+The Services may connect to third-party model service providers, payment service providers, and third-party platforms that you choose to integrate, such as messaging tools. Those services are provided by third parties under their own terms, and we are not responsible for their availability or conduct.
+
+## Disclaimers and Limitation of Liability
+
+The Services are provided “as is.” To the maximum extent permitted by applicable law, we do not warrant that the Services will be uninterrupted or error-free; we are not liable for any indirect loss, loss of data, or loss of profits arising from the use of the Services; and our aggregate liability is limited to the fees you actually paid during the 12 months preceding the event giving rise to the claim. Nothing in this section excludes any liability that cannot lawfully be excluded.
+
+## Changes and Termination
+
+We may update the Services or these Terms. If we make material changes to these Terms, we will post notice on the website or in the application. Your continued use after a change constitutes acceptance of the updated Terms. You may stop using the Services and close your account at any time.
+
+## Governing Law and Contact Information
+
+These Terms are governed by the laws of the Hong Kong Special Administrative Region of the People’s Republic of China. Details of the operating entity and its contact information are available on the [Legal Information](https://taloswork.ai/en/legal) page. You may also contact us directly at [support@taloswork.ai](mailto:support@taloswork.ai).
+
+---
+
+Source: https://taloswork.ai/en/legal
+Markdown: https://taloswork.ai/en/legal.md
+
+# Legal Information
+
+Talos and taloswork.ai are operated by Nexora AI Limited, a company registered in Hong Kong with Hong Kong Business Registration Number 80561870.
+
+## Operating Entity
+
+- Company name: Nexora AI Limited
+- Hong Kong Business Registration Number: 80561870
+- Registered address: Flat/Room 1618A, 16/F, Pioneer Centre, 750 Nathan Road, Mong Kok, Kowloon, Hong Kong
+- Contact email: [support@taloswork.ai](mailto:support@taloswork.ai)
+
+---
+
+# What can you do with Talos?
+
+From study materials to e-commerce analysis, from content production to visual work.
+
+## 01 · Learning
+
+**Turn a pile of materials into study material you can actually use.**
+
+Bring course materials, papers, videos and lab requirements together. Get more than an explanation: structured content for studying, understanding and submitting.
+
+- You can: build a knowledge base, study videos and slides, read papers, organize lab reports
+- You get: structured notes, lab reports, review material
+
+## 02 · E-commerce
+
+**From market information to analysis and assets you can use.**
+
+Put product materials, competitor pages, customer reviews and platform data into one task. Finish the analysis, then keep going into product content.
+
+- You can: product research, competitor pages, review mining, data collection
+- You get: research reports, competitor pain points, product images and listing assets
+
+## 03 · Creators
+
+**From one idea to a complete piece of content.**
+
+Topics, research, copy, images and video do not have to live in separate tools. Talos can carry one idea into a complete content package.
+
+- You can: topic research, social posts, product videos, scripts, covers and images
+- You get: carousel cards, finished videos, copy and image packs
+
+## 04 · Design
+
+**From one idea to visual results you can keep using.**
+
+Whether you are making a game, generating images or exploring product visuals, Talos helps you move from directions to a complete set of assets.
+
+- You can: game art, character and scene images, 3D furniture and product visuals, footwear, posters and promo assets
+- You get: character art, image sets, posters and asset packs
+
+## Related pages
+
+- [Home](https://taloswork.ai/en/index.md)
+- [Testimonials](https://taloswork.ai/en/testimonials.md)
+- [Blog](https://taloswork.ai/en/blog)
+- [Downloads](https://taloswork.ai/en/downloads.md)
+
+---
+
+# Testimonials
+
+What Talos users say about models, file delivery, setup and everyday tasks.
+
+## Xiaohuan · Designer
+
+> Compared with Claude Code, Talos is far less trouble to set up. What surprised me most is that it lists every delivered file right there — no more hunting around and gathering things up like before.
+
+## Ami · Student, Shenzhen University
+
+> The output quality is impressive. Before, I had to screenshot dashboard data by hand and send it to an AI, which took forever and was hard to manage. Now this just works.
+
+## Aze · Game developer
+
+> Skill import hit exactly the right pain point. I can bulk import skills from other agents such as Codex, which solves the sync problem heavy multi-agent users have. Account information is clear, the layout is easy to follow, and the barrier to entry is low. Deliverables are tangible — code tasks come back as actual files.
+
+## Mia · Social media manager
+
+> I used to spend ages configuring Claude, Codex and Workbuddy. Talos just works once you download it. Skills and MCP are one click, WeChat ClawBot authorises by QR code, and there is nothing to configure yourself. The model lineup is broad — Claude, Gemini and GPT are all there. It makes AI usable for people who are not technical.
+
+## Alex · Office worker
+
+> This is the first tool that can actually publish to Xiaohongshu for me. Setup is incredibly easy. It is also friendly to newcomers: I can watch the whole thinking process, which is genuinely interesting.
+
+## Ryan · Product manager
+
+> Binding and integration is excellent. Connecting a platform like Xiaohongshu takes about thirty seconds — no more wrestling with openid and complicated setup.
+
+## Related pages
+
+- [Home](https://taloswork.ai/en/index.md)
+- [How it works](https://taloswork.ai/en/scenarios.md)
+- [Blog](https://taloswork.ai/en/blog)
+- [Downloads](https://taloswork.ai/en/downloads.md)
+
+<!-- EN-new-pages -->
+
+## Related pages
+
+- [How it works](https://taloswork.ai/en/scenarios)
+- [How it works Markdown](https://taloswork.ai/en/scenarios.md)
+- [Testimonials](https://taloswork.ai/en/testimonials)
+- [Testimonials Markdown](https://taloswork.ai/en/testimonials.md)
+
+Source: https://taloswork.ai/en/scenarios
+Markdown: https://taloswork.ai/en/scenarios.md
+
+Source: https://taloswork.ai/en/testimonials
+Markdown: https://taloswork.ai/en/testimonials.md
+
+Source: https://taloswork.ai/en/contact
+Markdown: https://taloswork.ai/en/contact.md
+
+---
+
+Source: https://taloswork.ai/en/pricing
+Markdown: https://taloswork.ai/en/pricing.md
+
+# Simple pricing that scales with your growth
+
+Every plan comes with a 3-day free trial, billed monthly.
+
+## Solo · $99 / month
+
+For one person doing marketing.
+
+- 60 task credits a month, about 2 a day
+- 1 account per platform
+- 2 AI assistants, 10 questions each
+- Track 2 competitors
+
+## Growth · $399 / month (most popular)
+
+For small teams across platforms.
+
+- 300 task credits a month
+- 2 accounts per platform
+- 4 AI assistants, 20 questions each
+- Track 5 competitors
+
+## Scale · $999 / month
+
+For high volume across many accounts.
+
+- 1,000 task credits a month
+- 3 accounts per platform
+- 6 AI assistants, 30 questions each
+- Track 8 competitors
+
+## Add credits as you go
+
+- 30 credits: $79 (about $2.6 per credit)
+- 100 credits: $199 (about $2.0 per credit)
+- 300 credits: $449 (about $1.5 per credit)
+
+## Billing questions
+
+### Do I need a card for the trial?
+
+No. The 3-day trial includes every feature. If you don't complete a single task in those 3 days, nothing is charged and the trial extends by 3 more days, once.
+
+### What happens if I don't subscribe after the trial?
+
+You move to the free plan: 2 opportunities a day, without tasks or drafts. Tasks from the trial are locked until you subscribe. Your health report, past work and results are all kept.
+
+### I have two products. How does that work?
+
+Each product has its own subscription and task credits. Add one from the product switcher at the top left of the app.
+
+### How does renewal work?
+
+Plans renew automatically on the period you chose, with a reminder 3 days before. If a payment fails, the plan pauses and all your records are kept.
+
+- [Download Talos](https://taloswork.ai/en/downloads)
+
+<!-- use-cases:start -->
+
+Source: https://taloswork.ai/en/use-cases
+Markdown: https://taloswork.ai/en/use-cases.md
+
+# A concrete playbook for every source of growth
+
+Real demand in communities, rankings in search, recommendations in AI answers: Talos watches them all, so no opportunity slips by.
+
+## [Social media](https://taloswork.ai/en/social-media-growth)
+
+Every day people ask for recommendations, compare tools and complain about competitors. Talos helps you show up in the right threads, the right way.
+
+- [Reddit](https://taloswork.ai/en/reddit-marketing): On Reddit, answer honestly as the maker
+- [X](https://taloswork.ai/en/x-twitter-marketing): Catch every need in real-time conversations on X
+- [Xiaohongshu](https://taloswork.ai/en/xiaohongshu-marketing): On Xiaohongshu, win people with real experience
+- [Zhihu](https://taloswork.ai/en/zhihu-marketing): On Zhihu, let one great answer bring users for years
+
+## [SEO](https://taloswork.ai/en/seo-growth)
+
+Most SEO opportunities already sit in your own data. Talos reads it daily, finds the issues, writes the fixes, and can commit them to your site repository.
+
+- [Technical SEO](https://taloswork.ai/en/technical-seo-audit): Clear the technical issues blocking search first
+- [Click-through](https://taloswork.ai/en/seo-click-through-rate): Seen but not clicked? Start with the title and description
+- [Keywords & content](https://taloswork.ai/en/seo-keyword-content): Write what people search for, not what you feel like writing
+- [Indexing](https://taloswork.ai/en/seo-indexing): A page that is not indexed does not exist
+
+## [GEO](https://taloswork.ai/en/geo-ai-search)
+
+More people ask AI for recommendations instead of searching. AI answers usually name three to five products, and Talos tells you whether you are one of them, and whether the details are right.
+
+- [ChatGPT](https://taloswork.ai/en/chatgpt-geo): Get mentioned when ChatGPT recommends
+- [DeepSeek](https://taloswork.ai/en/deepseek-geo): Get recommended accurately in DeepSeek answers
+- [Doubao](https://taloswork.ai/en/doubao-geo): Get mentioned in Doubao's answers
+- [Perplexity](https://taloswork.ai/en/perplexity-geo): Become a source Perplexity cites
+
+---
+
+Source: https://taloswork.ai/en/social-media-growth
+Markdown: https://taloswork.ai/en/social-media-growth.md
+
+# Reach the people already looking for you
+
+Every day people ask for recommendations, compare tools and complain about competitors. Talos helps you show up in the right threads, the right way.
+
+## Why it matters
+
+- **The most genuine demand**: Community questions come from people actively looking for a solution, so intent is clear and conversion quality is high.
+- **Every community has its own rules**: Reddit rules, Xiaohongshu tone and Zhihu answer structure differ completely, and Talos handles each channel on its own terms.
+- **Pace beats volume**: Every platform has a weekly cap and spacing, because a healthy account is what keeps growth going.
+
+## Use cases
+
+- [Reddit](https://taloswork.ai/en/reddit-marketing): Talos finds threads asking for recommendations, alternatives or complaining about competitors in relevant subreddits, reads the rules, and drafts replies that disclose who you are and answer first. You approve, then it tracks clicks and sign-ups.
+- [X](https://taloswork.ai/en/x-twitter-marketing): Talos tracks category keywords, competitor mentions and "any recommendations?" posts on X, and drafts short, useful replies and threads that you publish from your own account after approval.
+- [Xiaohongshu](https://taloswork.ai/en/xiaohongshu-marketing): Talos finds notes, comment-section questions and competitor discussions related to your category on Xiaohongshu, drafts comments and notes in the platform's voice, and tracks engagement and conversions after you approve.
+- [Zhihu](https://taloswork.ai/en/zhihu-marketing): Talos finds high-value questions related to your category on Zhihu, judges the room to answer, drafts clear and thorough answers, and tracks reads and conversions after you publish.
+
+---
+
+Source: https://taloswork.ai/en/seo-growth
+Markdown: https://taloswork.ai/en/seo-growth.md
+
+# Grow search traffic, one fix at a time
+
+Most SEO opportunities already sit in your own data. Talos reads it daily, finds the issues, writes the fixes, and can commit them to your site repository.
+
+## Why it matters
+
+- **The opportunities are in your data**: Pages seen but not clicked, articles not indexed, keywords stuck on page two: all ready-made growth.
+- **Every change is measurable**: Each fix is logged with its date and before/after numbers, and compared after two to four weeks.
+- **Technical and content together**: From sitemaps and structured data to titles and copy, Talos covers both sides.
+
+## Use cases
+
+- [Technical SEO](https://taloswork.ai/en/technical-seo-audit): Talos regularly checks crawling, indexing, speed, structured data, canonical and hreflang on your site, ranks issues by impact, writes the fixes, and can open pull requests in your site repository.
+- [Click-through](https://taloswork.ai/en/seo-click-through-rate): Talos finds pages in Search Console with many impressions, a high position and a low CTR, compares them with top results, writes new titles and descriptions, and tracks CTR over the following weeks.
+- [Keywords & content](https://taloswork.ai/en/seo-keyword-content): Talos combines Search Console, competitor pages and community discussions to find keywords with demand that you do not cover yet or rank on page two for, then plans content and drafts outlines and articles.
+- [Indexing](https://taloswork.ai/en/seo-indexing): Talos compares your sitemap, internal links and Search Console index reports to find pages that are not indexed, excluded or slow to index, diagnoses why, fixes them, and speeds things up with IndexNow.
+
+---
+
+Source: https://taloswork.ai/en/geo-ai-search
+Markdown: https://taloswork.ai/en/geo-ai-search.md
+
+# When people ask AI, make sure you are in the answer
+
+More people ask AI for recommendations instead of searching. AI answers usually name three to five products, and Talos tells you whether you are one of them, and whether the details are right.
+
+## Why it matters
+
+- **Only a handful of slots**: Search returns ten links; an AI answer names a few products. If you are not there, you do not exist.
+- **Each model reads different sources**: Different assistants favour different sites and communities, so each model needs its own check.
+- **Wrong is worse than missing**: An outdated price or a wrong feature claim turns away people who are comparing options.
+
+## Use cases
+
+- [ChatGPT](https://taloswork.ai/en/chatgpt-geo): Every week Talos asks ChatGPT a set of questions about your space, records whether you are mentioned, whether the details are right and which sources it cites, and fills the content ChatGPT reads and cites.
+- [DeepSeek](https://taloswork.ai/en/deepseek-geo): Every week Talos checks Chinese-language questions about your category on DeepSeek, records the mention rate and claims, finds errors and gaps, and fills the Chinese sources DeepSeek tends to cite.
+- [Doubao](https://taloswork.ai/en/doubao-geo): Every week Talos checks questions about your space on Doubao, records whether and how you are described, finds gaps and errors, and adds accurate information on the content platforms Doubao tends to cite.
+- [Perplexity](https://taloswork.ai/en/perplexity-geo): Perplexity lists its sources. Every week Talos checks questions about your space, records which pages are cited and whether yours are among them, and helps you write content that is easier to cite.
+
+---
+
+Source: https://taloswork.ai/en/reddit-marketing
+Markdown: https://taloswork.ai/en/reddit-marketing.md
+
+# On Reddit, answer honestly as the maker
+
+Redditors dislike ads but welcome makers who know their stuff. Talos helps you show up in the right threads and answer well, as the maker.
+
+## What Talos does
+
+- **Find threads worth replying to**: Watch subreddits and keywords related to your product, and pick threads where the need fits, the thread is active and the answer is still missing.
+- **Know each subreddit's rules**: Track how each subreddit treats self-promotion: banned, weekly thread only, or disclosure required.
+- **Draft an honest reply**: Write in the order: say who you are, respond to the need, offer other options, say where you fit, leave the door open.
+
+## Process
+
+1. Find recommendation and alternative threads
+2. Check the rules and account pacing
+3. Draft the reply with the reasoning
+4. You approve and publish; Talos tracks clicks and sign-ups
+
+## The details
+
+- **Disclose first**: The first line says you are the maker, which earns more trust on Reddit than posing as a random user.
+- **Weekly caps**: Each account has a weekly cap on product mentions, with spacing between replies.
+- **Respect no-promo subreddits**: Subreddits that ban promotion are excluded automatically and written into your brand know-how.
+- **Catch the follow-up**: Talos reminds you when the poster asks about price or platforms, which is often where conversion happens.
+
+## Example
+
+- Opportunity (r/macapps · 2 hours ago): Any tool to mark up screenshots right after capture? I keep adding arrows for docs.
+- Talos does it: Disclosure: I make FlowMark. Marking up right after capture is exactly what people use it for most…
+- Result: 46 clicks · 5 sign-ups
+
+## FAQ
+
+### Does Talos post to Reddit automatically?
+
+No. Every reply needs your approval, or you can copy it and post it yourself.
+
+### Can I use a new account?
+
+Yes, but Talos suggests joining discussions normally for a few weeks before mentioning your product.
+
+### How do I avoid removals?
+
+Talos reads the rules first, skips subreddits that ban promotion, and manages pacing and disclosure.
+
+### Will Talos post from my account automatically?
+
+No. Talos only finds threads and drafts replies; every reply needs your approval, or you can copy it and post it yourself.
+
+### What kind of product fits best?
+
+Products with a clear use case that people ask about in communities: productivity tools, developer tools, apps and SaaS.
+
+---
+
+Source: https://taloswork.ai/en/x-twitter-marketing
+Markdown: https://taloswork.ai/en/x-twitter-marketing.md
+
+# Catch every need in real-time conversations on X
+
+Conversations on X move fast. Talos helps you show up while the thread is still hot, with something genuinely useful to say.
+
+## What Talos does
+
+- **Track keywords and competitors**: Watch category keywords, competitor names and recommendation requests, ranked by freshness and relevance.
+- **Write short, substantive replies**: Replies on X need to be short, direct and specific; Talos drafts in that style, with the reasoning attached.
+- **Turn know-how into threads**: Pull thread ideas and drafts from your changelog and user feedback.
+
+## Process
+
+1. Find relevant posts and competitor mentions
+2. Judge freshness and relevance
+3. Draft a reply or a thread
+4. You approve and publish; Talos tracks engagement and clicks
+
+## The details
+
+- **Freshness first**: Older posts lose value quickly, so Talos surfaces fresh conversations first.
+- **No spamming**: No back-to-back replies in the same topic, and a daily cap on product mentions.
+- **Your voice**: Drafts follow the length and tone of your past posts, so they read like you.
+- **Follow-ups**: When a reply gets engagement, Talos reminds you to keep the conversation going.
+
+## Example
+
+- Opportunity (X · 18 min ago): Looking for a screenshot markup tool for writing technical docs, on Mac.
+- Talos does it: I built FlowMark for exactly this: mark up arrows and step numbers right after capture, share with one link.
+- Result: 12 engagements · 9 clicks
+
+## FAQ
+
+### Do I need to connect my X account?
+
+Only to publish directly. Without it, you can copy drafts and post them yourself.
+
+### Will it follow or like automatically?
+
+No. Talos only drafts content, and you approve every action.
+
+### Which products fit X best?
+
+Products for developers, creators and tech enthusiasts see the most active discussion on X.
+
+### Will Talos post from my account automatically?
+
+No. Every reply and thread needs your approval before it goes out, or you can copy it and post it yourself.
+
+### What kind of product fits best?
+
+Products people discuss and ask about on X: developer tools, productivity tools and SaaS.
+
+---
+
+Source: https://taloswork.ai/en/xiaohongshu-marketing
+Markdown: https://taloswork.ai/en/xiaohongshu-marketing.md
+
+# On Xiaohongshu, win people with real experience
+
+Xiaohongshu users value real experience and concrete detail. Talos finds the people asking "is there a good one?" and answers the way they expect.
+
+## What Talos does
+
+- **Find questions in comments**: Watch the comments under related notes for "any alternatives?" and "which one is better?" questions.
+- **Track competitor sentiment**: Log discussions when competitors raise prices or have issues, which is often when users look for something new.
+- **Draft notes that fit the platform**: Use the familiar structure: the pain point, the experience, concrete results, with image suggestions included.
+
+## Process
+
+1. Find related notes and questions
+2. Judge the need and freshness
+3. Draft a comment or a note
+4. You approve and publish; Talos tracks engagement and conversions
+
+## The details
+
+- **Real experience first**: Drafts focus on real use cases and avoid exaggerated or absolute claims.
+- **Platform norms**: No direct external links in comments; calls to action follow platform rules.
+- **Pacing**: Daily caps on comments and notes per account to avoid being flagged as marketing.
+- **Image suggestions**: Note drafts come with cover and image suggestions you can produce quickly.
+
+## Example
+
+- Opportunity (Xiaohongshu · comments): Markly raised prices. Any good alternative? Mainly for writing tutorials.
+- Talos does it: I use FlowMark: add arrows and step numbers right after capture. The free plan is enough for tutorials.
+- Result: 23 likes · 7 DMs
+
+## FAQ
+
+### Can Talos publish Xiaohongshu notes directly?
+
+Talos drafts the content and image suggestions; you approve and publish.
+
+### Will it look like marketing?
+
+Talos manages pacing, avoids links and exaggeration, and leads with real experience.
+
+### Which products fit best?
+
+Products for younger users, productivity, lifestyle and consumer goods have the most room on Xiaohongshu.
+
+### Will Talos publish on Xiaohongshu automatically?
+
+No. Talos only finds opportunities and drafts; every comment or note needs your approval.
+
+### Could it be flagged as marketing?
+
+Drafts use a real-experience voice, disclose who you are and follow the platform content rules without stacking marketing claims.
+
+---
+
+Source: https://taloswork.ai/en/zhihu-marketing
+Markdown: https://taloswork.ai/en/zhihu-marketing.md
+
+# On Zhihu, let one great answer bring users for years
+
+A great Zhihu answer keeps getting found, and cited by AI, for years. Talos helps you pick the right questions and write answers worth upvoting.
+
+## What Talos does
+
+- **Pick questions worth answering**: Judge which questions still have room by followers, views and the quality of existing answers.
+- **Write clear, long-form answers**: Lead with the conclusion, expand in points, add comparisons and use cases, and disclose interest where relevant.
+- **Work with GEO**: Zhihu answers are often cited by AI, so Talos prioritises questions AI is already citing.
+
+## Process
+
+1. Find high-value questions
+2. Judge the room to answer
+3. Draft a structured answer
+4. You approve and publish; Talos tracks reads and conversions
+
+## The details
+
+- **Disclosure**: When your own product is involved, disclose it at the start, as the community expects.
+- **Conclusion first**: Open with a direct answer, then explain in points, easy for readers and AI to quote.
+- **Long-term value**: Prefer questions with ongoing search volume, so one answer keeps bringing traffic.
+- **Keep it current**: When your product changes, Talos reminds you to update related answers.
+
+## Example
+
+- Opportunity (Zhihu · question): What is the most efficient screenshot markup tool for technical docs?
+- Talos does it: Disclosure: I make FlowMark. Short answer: if you mostly mark up right after capture…
+- Result: 3,200 reads · 14 sign-ups
+
+## FAQ
+
+### How does Zhihu relate to GEO?
+
+Top Zhihu answers are often cited by AI, so a great answer raises exposure in both search and AI answers.
+
+### Do I have to disclose?
+
+It is recommended. It is the community norm and makes the answer more credible.
+
+### How soon will I see results?
+
+Zhihu traffic builds over time, usually over weeks to months.
+
+### Do answers include a disclosure?
+
+Yes. Every answer opens by saying you are the product maker, in line with Zhihu rules.
+
+### How soon will an answer show results?
+
+Zhihu answers have a strong long tail: reads and sign-ups usually start within weeks, and AI may cite them.
+
+---
+
+Source: https://taloswork.ai/en/technical-seo-audit
+Markdown: https://taloswork.ai/en/technical-seo-audit.md
+
+# Clear the technical issues blocking search first
+
+Many pages are not bad; search engines simply cannot read them correctly. Talos clears these basics one by one.
+
+## What Talos does
+
+- **A full technical audit**: Check status codes, redirect chains, canonical, hreflang, robots, sitemaps and structured data.
+- **Ranked by impact**: Issues are ranked by affected pages and traffic, so the most valuable fixes come first.
+- **Commit the fix**: With your site repository connected, Talos opens pull requests for you to review and merge.
+
+## Process
+
+1. Crawl the site and read Search Console
+2. Find and rank technical issues
+3. Write the fix or a pull request
+4. Re-check after merge and track indexing
+
+## The details
+
+- **Canonical and duplicates**: Find wrong or conflicting canonicals that split ranking signals.
+- **Multilingual hreflang**: Check that language versions are paired and point to canonical URLs.
+- **Structured data**: Validate Organization, SoftwareApplication, FAQ and other schema for completeness.
+- **Speed and accessibility**: Flag oversized images, render-blocking resources and missing alt text.
+
+## Example
+
+- Opportunity (Site audit · this week): hreflang on 12 blog pages is unpaired; English versions point to Chinese pages.
+- Talos does it: PR #41: fix hreflang on /en/blog/*, add x-default.
+- Result: 12 pages indexed correctly again
+
+## FAQ
+
+### Does Talos need access to my site repository?
+
+No. Without it, Talos writes fix instructions; with it, Talos can open pull requests.
+
+### How often does it check?
+
+A full audit runs weekly by default, with separate alerts for serious issues.
+
+### Which site setups are supported?
+
+Static sites, common frameworks and CMSs can be checked; committing changes needs a code repository.
+
+### Will the audit affect my site?
+
+No. It only reads pages and the Search Console data you authorise; fixes take effect only after you review and merge them.
+
+### I am not technical. Will I understand the results?
+
+Every issue comes with a one-line impact summary and a ready-made fix; you only decide whether to merge it.
+
+---
+
+Source: https://taloswork.ai/en/seo-click-through-rate
+Markdown: https://taloswork.ai/en/seo-click-through-rate.md
+
+# Seen but not clicked? Start with the title and description
+
+Ranking on page one with nobody clicking is the fastest SEO win. Talos rewrites the few lines people see in results.
+
+## What Talos does
+
+- **Find low-CTR pages**: Filter pages with many impressions, an average position around the top 10 and a clearly low CTR.
+- **Compare the results page**: Analyse top-ranking titles and descriptions for the same query to see what yours is missing.
+- **Write new titles and descriptions**: Core phrase, outcome, difference, brand, kept within display length to avoid truncation.
+
+## Process
+
+1. Read the last 28 days of page data
+2. Filter pages seen but not clicked
+3. Write new titles and descriptions
+4. Compare CTR after two to four weeks
+
+## The details
+
+- **Keep the core phrase**: Rewrites keep the phrase that earns impressions, avoiding ranking swings.
+- **Mind the length**: Titles and descriptions stay within typical display length, reducing truncation and rewrites.
+- **Change in groups**: Changes go in groups with dates logged, so you can tell what made the difference.
+- **Match the intent**: If searchers want a tutorial and the page is a feature overview, Talos suggests new content, not just a new title.
+
+## Example
+
+- Opportunity (Search Console · /features): 1,240 impressions in 28 days, 18 clicks, average position 5.8.
+- Talos does it: New title: "Screenshot Markup for Mac: Capture, Annotate, Share | FlowMark"
+- Result: CTR 1.4% → 3.1%
+
+## FAQ
+
+### Will changing the title hurt rankings?
+
+Usually not if you keep the core phrase; the goal is more clicks from the same impressions.
+
+### How soon will I see results?
+
+Search engines need to recrawl first; comparing after two to four weeks is more reliable.
+
+### Does it work for Bing?
+
+Yes. Talos reads Bing Webmaster data too.
+
+### Could changing titles hurt rankings?
+
+Usually not, but it needs time to observe. Talos compares CTR after two to four weeks and tries another version if it did not improve.
+
+### What do I need to connect?
+
+Your Search Console, so Talos can read impressions and clicks.
+
+---
+
+Source: https://taloswork.ai/en/seo-keyword-content
+Markdown: https://taloswork.ai/en/seo-keyword-content.md
+
+# Write what people search for, not what you feel like writing
+
+Content is only valuable if people search for it. Talos finds real demand in data and communities, then decides what to write.
+
+## What Talos does
+
+- **Find content gaps**: Topics competitors cover that you do not, and keywords ranking 11–20.
+- **Turn community questions into topics**: Recurring questions on Reddit and Zhihu become article ideas.
+- **Draft outlines and articles**: Drafts follow search intent, with internal links and structured data suggestions.
+
+## Process
+
+1. Combine search data and community questions
+2. Find gaps and page-two keywords
+3. Draft the outline and article
+4. Track rankings and clicks after publishing
+
+## The details
+
+- **Write for intent**: Informational, comparison and transactional searches get different page structures.
+- **Page two first**: Keywords ranking 11–20 are the easiest to push onto page one with better content.
+- **Internal links**: New articles come with suggested links to product pages and existing posts.
+- **Works with GEO**: Clear structure and direct conclusions also make content easier for AI to cite.
+
+## Example
+
+- Opportunity (Search Console · keyword): "mac screenshot step numbers" ranks 14, 860 impressions a month.
+- Talos does it: New outline: "3 ways to add step numbers to screenshots on Mac"
+- Result: Rank 14 → 6
+
+## FAQ
+
+### Does Talos write full articles?
+
+It drafts outlines and full text; you can edit and publish, or use just the topics and outlines.
+
+### Do I need a keyword tool?
+
+No. Talos mainly uses Search Console data and public competitor pages.
+
+### How many articles should I write?
+
+Quality first; Talos ranks topics by opportunity, so start with the most valuable few.
+
+### Does Talos publish articles directly?
+
+No. Talos gives an outline, then a draft, and nothing is published until you approve it.
+
+### Will it produce piles of low-quality content?
+
+No. Talos only writes topics with real search demand that you have real experience in, in your own voice.
+
+---
+
+Source: https://taloswork.ai/en/seo-indexing
+Markdown: https://taloswork.ai/en/seo-indexing.md
+
+# A page that is not indexed does not exist
+
+When articles never show up in search, the problem is often not the content; the page was never indexed. Talos finds out why.
+
+## What Talos does
+
+- **Compare sitemap and index**: Find pages in your sitemap that are not indexed or are excluded.
+- **Diagnose the cause**: Tell apart duplicates, noindex, crawl failures and thin content.
+- **Speed up indexing**: Resubmit the sitemap after fixes and notify Bing and others via IndexNow.
+
+## Process
+
+1. Read index reports and the sitemap
+2. Find pages not indexed
+3. Diagnose and fix
+4. Submit and track index status
+
+## The details
+
+- **Sitemap completeness**: Check new pages enter the sitemap on time and lastmod is accurate.
+- **Orphan pages**: Find pages with no internal links and suggest where to link from.
+- **Misused noindex**: Catch important pages accidentally set to noindex or blocked by robots.
+- **IndexNow**: Search engines that support IndexNow are notified as soon as a page changes.
+
+## Example
+
+- Opportunity (Search Console · indexing): 12 blog posts are "discovered, not indexed"; the sitemap misses them.
+- Talos does it: PR #42: add /blog/* to sitemap.xml with lastmod.
+- Result: 12 posts back in the index
+
+## FAQ
+
+### What is IndexNow?
+
+A protocol that lets sites notify search engines when content changes, supported by Bing and others.
+
+### How long does indexing take?
+
+Usually days to weeks after a fix, depending on site size and crawl rate.
+
+### Does Google support IndexNow?
+
+Google does not use IndexNow; Talos handles Google through sitemaps and Search Console.
+
+### Will Talos change my site?
+
+Not directly. Fixes are written as pull requests and take effect only after you review and merge.
+
+### How soon will pages be indexed after submission?
+
+Usually days to weeks, depending on the search engine. Talos keeps tracking and tells you.
+
+---
+
+Source: https://taloswork.ai/en/chatgpt-geo
+Markdown: https://taloswork.ai/en/chatgpt-geo.md
+
+# Get mentioned when ChatGPT recommends
+
+Many people now hand "recommend a tool for X" straight to ChatGPT. Talos shows you what it says about you, and how to make it better.
+
+## What Talos does
+
+- **Monitor a fixed question set**: Check the same questions weekly and track the mention-rate trend.
+- **Verify the claims**: Compare price, features and platform support to catch outdated or wrong information.
+- **Fill the cited sources**: Based on the pages ChatGPT cites, add site copy, comparison pages and community answers.
+
+## Process
+
+1. Ask ChatGPT every week
+2. Record mentions, claims and sources
+3. Find gaps and errors
+4. Fill the content and track the mention rate
+
+## The details
+
+- **With and without browsing**: Answers from web search and from model knowledge are tracked separately; they are fixed differently.
+- **Source tracking**: Links in answers are logged to see which sites ChatGPT prefers to cite.
+- **Readable site**: Make sure your homepage opener, pricing page and comparison pages are clear text.
+- **Trends, not single answers**: AI answers vary each time, so Talos watches the mention rate over several weeks.
+
+## Example
+
+- Opportunity (ChatGPT · weekly check): Asked for "a good screenshot markup tool on Mac": 3 tools listed, FlowMark missing.
+- Talos does it: Added a "FlowMark vs ShotPro" page and updated the homepage positioning line.
+- Result: Mention rate 20% → 40%
+
+## FAQ
+
+### Can I make ChatGPT change its answer?
+
+Not directly. What works is improving the sources it reads and cites.
+
+### How soon will it change?
+
+Browsing answers often change within weeks; model knowledge depends on model updates.
+
+### Do I need a paid ChatGPT account?
+
+No account from you is needed; Talos runs the checks.
+
+### How soon will ChatGPT's answers change?
+
+Answers with web search often change within weeks; model knowledge changes with new model releases.
+
+### Is it only ChatGPT?
+
+No. The same questions are checked on DeepSeek, Doubao and Perplexity, and tracked separately.
+
+---
+
+Source: https://taloswork.ai/en/deepseek-geo
+Markdown: https://taloswork.ai/en/deepseek-geo.md
+
+# Get recommended accurately in DeepSeek answers
+
+DeepSeek is the first AI assistant for many Chinese-speaking users. Talos shows you how it introduces you in a Chinese context.
+
+## What Talos does
+
+- **Monitor Chinese questions**: Use questions phrased the way Chinese users ask, such as "which one is good" or "alternatives to X".
+- **Correct wrong information**: Catch wrong prices, features or platform support and locate likely sources.
+- **Fill Chinese sources**: Add accurate content where it gets cited: Zhihu, your Chinese site, Chinese reviews.
+
+## Process
+
+1. Check Chinese questions weekly
+2. Record mentions and claims
+3. Locate sources of errors and gaps
+4. Fill Chinese content and track
+
+## The details
+
+- **Chinese phrasing**: Users ask very differently than in English, so the question set uses real Chinese phrasing.
+- **Chinese sources**: Zhihu answers, Chinese reviews and your Chinese site are common citations.
+- **Web search**: With web search on, answers cite fresh pages and fixes show up faster.
+- **Errors first**: Wrong prices or features are marked top priority.
+
+## Example
+
+- Opportunity (DeepSeek · weekly check): The answer quotes FlowMark at ¥108/yr; the real price is ¥88/yr.
+- Talos does it: Updated the Chinese pricing page and fixed the price in an old blog post.
+- Result: Wrong claim gone
+
+## FAQ
+
+### Only Chinese questions?
+
+Chinese is the focus, but English questions can be added too.
+
+### How does it relate to Zhihu?
+
+Zhihu answers are a common DeepSeek source, so the two work well together.
+
+### How often does it check?
+
+Weekly by default, adjustable as needed.
+
+### Is it only DeepSeek?
+
+No. The same questions are checked on ChatGPT, Doubao and Perplexity and tracked separately.
+
+### How soon will answers change?
+
+Answers with web search often change within weeks; model knowledge changes with new model releases.
+
+---
+
+Source: https://taloswork.ai/en/doubao-geo
+Markdown: https://taloswork.ai/en/doubao-geo.md
+
+# Get mentioned in Doubao's answers
+
+Doubao has a huge user base, including many non-technical users. Talos shows you whether you are in the answer when they ask.
+
+## What Talos does
+
+- **Everyday-language questions**: Check with casual phrasing such as "how do I… on my phone" or "anything simple?".
+- **Track your position**: Record where you appear in answers and how you are described.
+- **Fill content platforms**: Add clear, accurate introductions on frequently cited platforms and your site.
+
+## Process
+
+1. Check casual questions weekly
+2. Record mentions and descriptions
+3. Find gaps and errors
+4. Fill content and track
+
+## The details
+
+- **Casual phrasing**: Doubao users ask in more casual, situational ways, and the question set follows that.
+- **Content ecosystem**: Information from ByteDance content platforms often appears in answers, so Talos watches those too.
+- **Accurate descriptions**: Not just whether you appear, but whether the description matches your positioning.
+- **Ongoing tracking**: Mention rate and descriptions are compared weekly.
+
+## Example
+
+- Opportunity (Doubao · weekly check): Asked for "a simple screenshot markup app": 2 apps recommended, not you.
+- Talos does it: Added a "who it's for" section to the site and a beginner tutorial.
+- Result: Started appearing in recommendations
+
+## FAQ
+
+### Is Doubao handled like DeepSeek?
+
+Same approach, but user phrasing and cited sources differ, so Talos checks each separately.
+
+### Which products fit best?
+
+Tools for mainstream users and consumer products have the most room on Doubao.
+
+### Do I need a Doubao account?
+
+No.
+
+### Is it only Doubao?
+
+No. The same questions are checked on ChatGPT, DeepSeek and Perplexity and tracked separately.
+
+### Do I need to provide the questions?
+
+No. Talos generates a set from your product, and you can add more any time.
+
+---
+
+Source: https://taloswork.ai/en/perplexity-geo
+Markdown: https://taloswork.ai/en/perplexity-geo.md
+
+# Become a source Perplexity cites
+
+Every Perplexity answer comes with source links, and being cited means direct clicks. Talos helps your pages become that source.
+
+## What Talos does
+
+- **Track cited sources**: Log the pages each answer cites and whether yours are listed.
+- **Analyse cited content**: Find what cited pages share: structure, where the conclusion sits, how data is shown.
+- **Rewrite for citation**: Rework key pages so conclusions are clear and the structure is easy to quote.
+
+## Process
+
+1. Ask weekly and log citations
+2. Compare your pages with cited pages
+3. Rewrite key pages
+4. Track citations and visits
+
+## The details
+
+- **Sources are traffic**: Perplexity citations bring direct clicks you can see in GA4.
+- **Conclusion first**: Pages that open with a direct answer are easier to excerpt.
+- **Data and comparisons**: Clear comparison tables and concrete numbers get cited more often.
+- **English markets**: Perplexity is more common among English-speaking users, a good fit for global products.
+
+## Example
+
+- Opportunity (Perplexity · weekly check): "best screenshot annotation tool for docs" cites 6 sources; none are yours.
+- Talos does it: Rewrote /features as a clear comparison guide with concrete usage data.
+- Result: Cited as a source, 38 visits
+
+## FAQ
+
+### How much traffic do citations bring?
+
+It depends on the question's popularity; citation links bring direct clicks you can track in GA4.
+
+### Only for English products?
+
+Perplexity is used more in English, but Chinese questions can be checked too.
+
+### Does it conflict with SEO?
+
+No. Clearly structured pages help both search and AI citations.
+
+### Why track "cited" instead of "mentioned"?
+
+Perplexity lists sources in every answer, and only cited pages drive clicks and visits, so it is the most direct metric.
+
+### Is it only Perplexity?
+
+No. The same questions are checked on ChatGPT, DeepSeek and Doubao and tracked separately.
+<!-- use-cases:end -->

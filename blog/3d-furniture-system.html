@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f1e8">
+  <meta name="description" content="本次用 Talos，从三段规格化 Prompt 到拿到可拖拽的两层别墅编辑器，全程约 24 分钟。">
+  <link rel="canonical" href="https://taloswork.ai/blog/3d-furniture-system">
+  <link rel="alternate" hreflang="zh-CN" href="https://taloswork.ai/blog/3d-furniture-system">
+  <link rel="alternate" hreflang="en" href="https://taloswork.ai/en/blog/3d-furniture-system">
+  <link rel="alternate" hreflang="x-default" href="https://taloswork.ai/blog/3d-furniture-system">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="author" content="Nexora AI Limited">
+  <!-- shared:head-assets:start -->
+  <link rel="icon" href="../assets/icons/talos-mark.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icons/talos-mark-180.png">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta name="google-site-verification" content="IPTvV4vidGaiCMnrngnU-DQtm7iVMrESgZStfmhSJPE">
+  <meta name="baidu-site-verification" content="codeva-evFXj2d1aD">
+  <meta name="baidu-site-verification" content="codeva-H7sNpOCmf1">
+  <script src="../assets/js/lang-redirect.js"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QCHZV1J5F0"></script>
+  <script src="../assets/js/analytics.js"></script>
+  <!-- shared:head-assets:end -->
+  <link rel="alternate" type="text/markdown" href="https://taloswork.ai/blog/3d-furniture-system.md" title="Markdown version">
+  <link rel="alternate" type="application/json" href="https://taloswork.ai/content/site-facts.json" title="Talos machine-readable facts">
+  <link rel="index" type="application/json" href="https://taloswork.ai/content/manifest.json" title="Talos content manifest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Talos">
+  <meta property="og:title" content="用 Talos 24 分钟生成 57 件 3D 家具与摆放系统">
+  <meta property="og:description" content="本次用 Talos，从三段规格化 Prompt 到拿到可拖拽的两层别墅编辑器，全程约 24 分钟。">
+  <meta property="og:url" content="https://taloswork.ai/blog/3d-furniture-system">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://taloswork.ai/assets/images/social/talos-og-zh-cn.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Talos：借助 Talos，创造你想要的一切。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="用 Talos 24 分钟生成 57 件 3D 家具与摆放系统">
+  <meta name="twitter:description" content="本次用 Talos，从三段规格化 Prompt 到拿到可拖拽的两层别墅编辑器，全程约 24 分钟。">
+  <meta name="twitter:image" content="https://taloswork.ai/assets/images/social/talos-og-zh-cn.png">
+  <meta name="twitter:image:alt" content="Talos：借助 Talos，创造你想要的一切。">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://taloswork.ai/#organization",
+          "name": "Nexora AI Limited",
+          "legalName": "Nexora AI Limited",
+          "url": "https://taloswork.ai/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://taloswork.ai/assets/icons/talos-mark-512.png",
+            "width": 512,
+            "height": 512
+          },
+          "email": "support@taloswork.ai",
+          "identifier": {
+            "@type": "PropertyValue",
+            "propertyID": "Hong Kong Business Registration Number",
+            "value": "80561870"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Flat/Room 1618A, 16/F, Pioneer Centre, 750 Nathan Road, Mong Kok, Kowloon",
+            "addressLocality": "Hong Kong",
+            "addressCountry": "HK"
+          },
+          "sameAs": [
+            "https://github.com/landerzhang/talos-releases"
+          ]
+        },
+        {
+          "@type": "BlogPosting",
+          "@id": "https://taloswork.ai/blog/3d-furniture-system#article",
+          "headline": "用 Talos 24 分钟生成 57 件 3D 家具与摆放系统",
+          "name": "用 Talos 24 分钟生成 57 件 3D 家具与摆放系统",
+          "description": "本次用 Talos，从三段规格化 Prompt 到拿到可拖拽的两层别墅编辑器，全程约 24 分钟。",
+          "datePublished": "2026-10-19",
+          "dateModified": "2026-10-19",
+          "inLanguage": "zh-CN",
+          "url": "https://taloswork.ai/blog/3d-furniture-system",
+          "mainEntityOfPage": "https://taloswork.ai/blog/3d-furniture-system",
+          "image": "https://taloswork.ai/assets/images/social/talos-og-zh-cn.png",
+          "isPartOf": {
+            "@id": "https://taloswork.ai/blog#webpage"
+          },
+          "author": {
+            "@id": "https://taloswork.ai/#organization"
+          },
+          "publisher": {
+            "@id": "https://taloswork.ai/#organization"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "首页",
+              "item": "https://taloswork.ai/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "博客",
+              "item": "https://taloswork.ai/blog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "用 Talos 24 分钟生成 57 件 3D 家具与摆放系统",
+              "item": "https://taloswork.ai/blog/3d-furniture-system"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://taloswork.ai/blog/3d-furniture-system#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "不装 Blender 也能做 3D 模型吗？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "低多边形的方体、圆柱、旋转体这类结构可以，本次 57 件家具全部如此生成。有机曲面（软包褶皱、异形椅背）用代码生成做不到，需配合建模软件或 3D 生成模型后再按同一套规范导出。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "生成的资产能直接进 Unity 或 Godot 吗？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "可以。资产为 GLB 格式，另附 JSON 清单，含精确尺寸、占地网格、承托面与安装方式。引擎侧按清单实现摆放判定即可，不需要额外量尺寸。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "房间能不能改成别的户型或尺寸？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "可以。房间尺寸、层数、楼梯位置都是参数，改一个数字即可重新生成整套墙体、地板与楼板；项目里已预留一个小户型预设。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "这三段 Prompt 能复用到别的主题吗？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "可以。三段分别对应“立规范出首批资产”“加交互与规则”“扩容与新增能力”，是资产型项目的通用推进顺序。核心是先定规范与验收标准，再分批推进，每批以自检全绿收尾。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+  <title>用 Talos 24 分钟生成 57 件 3D 家具与摆放系统</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/legal.css">
+  <link rel="stylesheet" href="../assets/css/blog-showcase.css">
+  <link rel="stylesheet" href="../assets/css/closing.css">
+  <!-- shared:site-shell-styles:start -->
+  <link rel="stylesheet" href="../assets/css/site-shell.css">
+  <!-- shared:site-shell-styles:end -->
+</head>
+<body>
+  <!-- shared:header:start -->
+  <nav class="nav" aria-label="主导航">
+    <div class="container nav-inner">
+      <a title="Talos 首页" class="brand" href="/#top" aria-label="Talos 首页">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <path d="M44.9 13.4L51.6 13.5L58.1 14.8L64.2 17.3L69.6 20.8L74.3 25.2L78.0 30.3L80.7 35.9L82.3 41.8L82.8 47.9L82.2 53.8L80.6 59.5L77.9 64.7L74.5 69.2L70.3 73.0L65.5 75.9L60.4 77.9L55.1 78.8L49.7 78.8L44.6 77.8L39.8 76.0L35.5 73.3L31.8 69.9L28.8 66.0L26.7 61.7L25.4 57.1L24.9 52.5L25.4 47.9L26.6 43.6L28.5 39.7L31.1 36.2L34.3 33.3L37.8 31.1L41.6 29.7L45.5 28.9L49.5 28.9L53.2 29.6L56.7 31.0L59.9 32.9L62.5 35.3L64.6 38.1L66.1 41.2L67.0 44.4L67.3 47.7L67.0 50.8" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="50" cy="50" r="6.75" fill="none" stroke="currentColor" stroke-width="5.5"/>
+        </svg>
+        <span>talos</span>
+      </a>
+      <div class="nav-links" id="site-navigation">
+        <a href="/" title="首页">首页</a>
+        <a href="/scenarios" title="怎么运作">怎么运作</a>
+        <div class="nav-menu" data-nav-menu>
+          <a class="nav-menu-top" href="/use-cases" title="解决方案" aria-haspopup="true">解决方案<svg class="nav-caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5l3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="mega"><div class="mega-inner"><div class="mega-col"><a class="mega-head" href="/social-media-growth" title="社交媒体"><strong>社交媒体</strong></a><div class="mega-list"><a class="mega-link" href="/reddit-marketing" title="Reddit"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/reddit.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>Reddit</strong></span></a><a class="mega-link" href="/x-twitter-marketing" title="X"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/x.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>X</strong></span></a><a class="mega-link" href="/xiaohongshu-marketing" title="小红书"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/xhs.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>小红书</strong></span></a><a class="mega-link" href="/zhihu-marketing" title="知乎"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/zhihu.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>知乎</strong></span></a></div></div><div class="mega-col"><a class="mega-head" href="/seo-growth" title="SEO"><strong>SEO</strong></a><div class="mega-list"><a class="mega-link" href="/technical-seo-audit" title="技术体检"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/gsc.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>技术体检</strong></span></a><a class="mega-link" href="/seo-click-through-rate" title="点击率优化"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/gsc.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>点击率优化</strong></span></a><a class="mega-link" href="/seo-keyword-content" title="关键词与内容"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/google.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>关键词与内容</strong></span></a><a class="mega-link" href="/seo-indexing" title="收录与索引"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/bing.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>收录与索引</strong></span></a></div></div><div class="mega-col"><a class="mega-head" href="/geo-ai-search" title="GEO"><strong>GEO</strong></a><div class="mega-list"><a class="mega-link" href="/chatgpt-geo" title="ChatGPT"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/chatgpt.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>ChatGPT</strong></span></a><a class="mega-link" href="/deepseek-geo" title="DeepSeek"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/deepseek.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>DeepSeek</strong></span></a><a class="mega-link" href="/doubao-geo" title="豆包"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/doubao.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>豆包</strong></span></a><a class="mega-link" href="/perplexity-geo" title="Perplexity"><span class="mega-ico" aria-hidden="true"><img src="../assets/images/logos/perplexity.png" alt="" width="20" height="20" loading="lazy"></span><span class="mega-txt"><strong>Perplexity</strong></span></a></div></div></div></div>
+        </div>
+        <a href="/pricing" title="定价">定价</a>
+        <a href="/blog" title="博客" aria-current="page">博客</a>
+      </div>
+      <div class="nav-actions">
+        <a title="切换到英文" class="language-switch" href="/en/blog/3d-furniture-system" lang="en" hreflang="en" aria-label="切换到英文"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>EN</span></a>
+        <a title="下载 Talos" class="download" href="/downloads">下载 Talos</a>
+        <button class="mobile-menu" type="button" aria-label="打开菜单" data-open-label="打开菜单" data-close-label="关闭菜单" aria-expanded="false" aria-controls="site-navigation" data-site-menu-toggle><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <!-- shared:header:end -->
+
+  <main class="blog-post">
+    <div class="container blog-back-bar"><a class="blog-back-link" href="/blog" title="← 返回博客">← 返回博客</a></div>
+    <header class="blog-hero">
+      <div class="container"><div class="blog-hero-inner">
+        <h1>用 Talos 24 分钟生成 57 件 3D 家具与摆放系统</h1>
+        <p class="updated"><time datetime="2026-10-19">发布于 2026年10月19日</time></p>
+      </div></div>
+    </header>
+
+    <div class="container blog-content">
+      <p class="blog-hero-lead">本次用 Talos，从三段规格化 Prompt 到拿到可拖拽的两层别墅编辑器，全程约 24 分钟。</p>
+
+      <div class="blog-body">
+        <!-- blog:body:start -->
+        
+        <section class="legal-section">
+          <h2>项目背景</h2>
+          <div class="section-body">
+<figure><img width="1080" height="870" src="../assets/images/blog/3d-furniture-system/01-prompt.webp" loading="lazy" alt="3D家具生成过程截图 1"><figcaption>01 prompt</figcaption></figure>
+
+            <p>家居 DIY 与模拟经营类游戏的内容量几乎等于资产数量，还需要一套摆放规则让家具能被正确放置。手工完成这一整套（57 件资产 + 两层别墅 + 摆放系统 + 编辑器），本次估算需要 1 周以上。本次用 Talos，24 分钟产出 57 件 3D 资产、一栋 14×14 m 的两层别墅与一个可拖拽的编辑器。</p>
+<figure><img width="1080" height="829" src="../assets/images/blog/3d-furniture-system/02-deliver.webp" loading="lazy" alt="3D家具生成过程截图 2"><figcaption>02 deliver</figcaption></figure>
+
+          </div>
+        </section>
+        <section class="legal-section">
+          <h2>挑战</h2>
+          <div class="section-body">
+            <p>这类任务有两个难点。一是资产一致性：尺寸、轴心、朝向必须统一，否则进引擎后会出现浮空与穿模，几十件之后逐个手改很耗时。二是摆放规则的正确性：承托、重叠、越界、跨楼层吸附写错一处，表现就是“台灯浮在半空”或“二层书桌被吸到一层台面”。</p>
+            <p>通用建模工具给出的是模型文件，拿不到附带精确尺寸、承托面与安装方式的结构化数据。本次的目标是产出一套能被程序直接调用、且自带自检的资产与规则。</p>
+<figure><img width="1080" height="693" src="../assets/images/blog/3d-furniture-system/03-editor.webp" loading="lazy" alt="3D家具生成过程截图 3"><figcaption>03 editor</figcaption></figure>
+
+          </div>
+        </section>
+        <section class="legal-section">
+          <h2>方法</h2>
+          <div class="section-body">
+            <h3>第一步：分三轮把需求规格化</h3>
+            <p>本次把每一轮的意图写成带约束和验收标准的 Prompt，分三轮推进。下方为规格化后的完整内容，可直接复用。</p>
+            <h3>第一轮 · 立项、定规范、出首批资产</h3>
+            <pre><code>【角色】资深游戏 3D 资产管线工程师。
+            【目标】为一款家居 DIY 游戏产出一套可直接进引擎的 3D 家具资产。
+            【技术路线】
+            用 Python（trimesh + numpy）程序化生成模型，不引入 Blender、不产出 .blend 文件，
+            除 trimesh 与 numpy 外不增加依赖。所有资产必须能通过脚本重复构建。
+            【资产规范（每一件都必须满足，不得例外）】
+            - 单位 1 = 1 米；坐标轴 Y 朝上
+            - 轴心为水平包围盒中心，local y = 0 为物件自身最低点
+            - 正面朝 +Z，绕 Y 轴旋转 0° 时正面朝向镜头
+            - 网格吸附 0.25 m
+            - 材质为纯色 PBR（金属度/粗糙度），不使用贴图，材质名跨资产共享，便于统一换色
+            - 节点名格式 &lt;资产key&gt;__&lt;材质key&gt;
+            - 尺寸按真实家居比例，且视觉几何必须与声明尺寸完全一致（引擎直接用清单做碰撞）
+            【首批资产】22 件
+            坐具 4、桌几 3、收纳 4、卧室 2、厨房 1、装饰 2、灯具 2、房间外壳 4
+            【交付物】
+            - 每件资产一个 GLB
+            - manifest.json：尺寸、占地网格、材质名、三角面数
+            - 资产包总览 GLB 与等距预览图
+            - README：规范说明与新增资产的方法
+            【验收】
+            自检必须全绿：贴地（最低点正好 y=0）、轴心居中、无浮空零件、每个零件闭合流形、
+            声明尺寸与几何实测一致、GLB 可回读且节点名与材质名不丢。
+            【工作方式】
+            先立规范与工具库，再批量出资产。每批结束跑完整自检，全绿才算完成。</code></pre>
+            <h3>第二轮 · 加入摆放系统与房间编辑器</h3>
+            <pre><code>【本轮目标】把静态资产变成可交互的摆放系统，并做出房间编辑器。
+            【房间数据化】
+            把房间定义成数据而非硬编码：室内净尺寸、层数、墙高、楼板厚做成参数，
+            墙体、地砖、楼板、门按尺寸自动铺设。改数字即可重新生成整套房间。
+            【摆放规则】判定顺序固定，规则写成纯函数，供生成端与编辑器共用
+            1. 平面范围：整体包围盒必须在本层可摆放区域内
+            2. 占用区：不能压到楼梯或楼板洞口
+            3. 层高：物件高度不能超过本层天花板
+            4. 重叠：同层、同高度不许占地重叠（地毯等地饰除外）
+            【安装语义】每件资产声明 placement 与 mount_y
+            - floor：pivot 放在 (x, 本层地面高, z)，先查承托面吸附，吸附不到就落地
+            - wall：y = 本层地面 + mount_y，整体包围盒贴到墙面内侧
+            - ceiling：y = 本层地面 + mount_y，x/z 直接使用
+            mount_y 以本层地面为基准（非世界高度）。承托吸附必须限定在同一层。
+            【编辑器】单文件 HTML，模型与清单全部内嵌，双击即可打开
+            点选放入、拖动吸附 0.25 m、R 键旋转 90°、Delete 删除、滚轮缩放、右键转视角；
+            拖到家具顶面自动吸附到桌面高度，拖出自动落回地面；
+            位置非法时高亮标红并在松手后退回原位；
+            导出布局 JSON，这就是引擎要存的存档格式；
+            内置摆放规则自检，页面打开时自动运行。
+            【验收】
+            编辑器自检全绿，且结论与 Python 端一致；样板房间逐条判定合法、承托高度自洽。</code></pre>
+            <h3>第三轮 · 扩容、加层、改色</h3>
+            <pre><code>【本轮变更】
+            1. 房间：面积扩大约 10 倍 → 每层改为 14 × 14 m
+            2. 层数：改为上下两层，层高 2.90 m（墙高 2.80 + 楼板 0.10）
+            新增楼板、直跑楼梯、楼板洞口与洞口栏杆
+            楼梯升高必须等于层高；楼板铺满且洞口正好罩住楼梯
+            3. 资产：新增 35 件
+            卫浴 6（浴缸、淋浴房、马桶、洗手台、镜柜、毛巾架）
+            厨房 5（冰箱、台面灶、油烟机、吊柜、中岛台）
+            收纳与书房 8（五斗柜、文件柜、屏风、落地镜、儿童床、书桌、办公椅、长凳）
+            灯具与装饰 7（吸顶灯、吊灯、壁灯、挂钟、装饰画、花瓶、大型绿植）
+            客厅与其他 5（L 型转角沙发、边几、电视、鞋柜、衣帽架）
+            结构 4（楼板、楼梯、栏杆、转角柱）
+            壁挂件与吸顶件用 mount_y 声明安装高度，吸顶件必须满足 mount_y + 高度 = 层高
+            4. 新增能力：颜色 DIY
+            单件改色（按材质槽逐槽配色）
+            整套配色（同名材质全屋一起换）
+            改色结果随布局 JSON 导出
+            【不变】资产规范、摆放判定顺序、安装语义、交付物形态、验收标准
+            【验收】自检全绿；房子交叉校验通过；编辑器与 Python 端结论一致</code></pre>
+            <p>三段 Prompt 共同锁定了四件事：</p>
+            <ul><li>资产规范：单位、轴心、朝向、网格、材质命名、节点命名，一次定死后所有资产自动对齐。</li><li>摆放语义：落地 / 壁挂 / 吸顶三类安装方式，以及承托吸附只看同一层。</li><li>验收标准：自检必须全绿，且编辑器与 Python 端结论一致。</li><li>变更边界：第三轮显式写出“不变”的部分，避免已对齐的约定被顺手重写。</li></ul>
+            <h3>第二步：Talos 生成与自我校验</h3>
+            <p>Talos 接续执行了以下环节：</p>
+            <ol><li>确认技术路线并立规范：定下单位 1 米、Y 轴朝上、轴心为底面中心、正面朝 +Z、0.25 m 网格吸附，所有资产必须遵守。</li><li>并行分派四组资产：分别产出卫浴、厨房、收纳书房、灯具装饰四组共 31 件新家具，各自独立生成后统一并入资产库。</li><li>把摆放规则抽成独立模块：判定逻辑写成纯函数（尺寸换算、重叠检测、承托吸附、越界与层高），供生成端与编辑器共用。</li><li>构建并渲染：输出 57 个 GLB 文件、资产清单、两层别墅场景与预览图。</li><li>自检并修复：Python 端 11 类检查与编辑器 15 项自检全部通过；过程中自检报出“二层书桌被吸附到一层厨房台面”，定位为承托吸附未按楼层过滤并修复。</li></ol>
+            <p>全程约 24 分钟。</p>
+            <h3>第三步：输出结构与资产规范</h3>
+            <p>资产构成：57 件，11 个类别。</p>
+            <table><thead><tr><th>类别</th><th>数量</th><th>内容</th></tr></thead><tbody><tr><td>坐具</td><td>7</td><td>三人沙发、扶手椅、餐椅、L 型转角沙发、长凳、办公椅</td></tr><tr><td>桌几</td><td>5</td><td>茶几、餐桌、书桌、边几、儿童书桌</td></tr><tr><td>收纳</td><td>6</td><td>床头柜、衣柜、书架、电视柜、五斗柜、文件柜</td></tr><tr><td>厨房</td><td>6</td><td>橱柜、冰箱、台面灶、油烟机、吊柜、中岛台</td></tr><tr><td>卫浴</td><td>6</td><td>浴缸、淋浴房、马桶、洗手台、镜柜、毛巾架</td></tr><tr><td>卧室</td><td>3</td><td>双人床、单人床、儿童床</td></tr><tr><td>玄关</td><td>2</td><td>鞋柜、衣帽架</td></tr><tr><td>装饰</td><td>9</td><td>地毯、盆栽、大型绿植、电视、屏风、落地镜、挂钟、装饰画、花瓶</td></tr><tr><td>灯具</td><td>5</td><td>落地灯、台灯、吸顶灯、吊灯、壁灯</td></tr><tr><td>结构与楼层</td><td>4</td><td>楼板、楼梯、栏杆、转角柱</td></tr><tr><td>房间外壳</td><td>4</td><td>墙段、地砖、门扇、窗框</td></tr></tbody></table>
+            <p>合计约 2.3 万三角面，GLB 合计 1.1 MB。</p>
+            <p>房子本身也是一份数据：两层别墅每层 14×14 m，层高 2.90 m，墙、地砖、楼板、楼梯、栏杆、门全部按尺寸参数自动铺设，共 510 个外壳构件。</p>
+            <p>摆放规则：每件资产在清单里带尺寸、凸出量、承托面与安装方式，判定按固定顺序执行。</p>
+            <table><thead><tr><th>判定顺序</th><th>规则</th></tr></thead><tbody><tr><td>1</td><td>整体包围盒必须在本层可摆放区域内</td></tr><tr><td>2</td><td>不能压到楼梯或楼板洞口</td></tr><tr><td>3</td><td>物件高度不能超过本层天花板</td></tr><tr><td>4</td><td>同层、同高度不允许占地重叠（地毯等地饰除外）</td></tr></tbody></table>
+            <p>安装方式分三类：floor 落地并优先吸附承托面，wall 与 ceiling 按声明的安装高度自动就位。壁挂件拖到墙附近会自动贴墙并转向房内。</p>
+            <p>颜色 DIY：材质名跨资产共享，单件改色按材质槽逐槽生效，整套配色可一键把同名材质全屋换掉，改色结果随布局 JSON 一起导出。</p>
+          </div>
+        </section>
+        <section class="legal-section">
+          <h2>结果</h2>
+          <div class="section-body">
+            <table><thead><tr><th>指标</th><th>手动制作</th><th>Talos</th><th>变化</th></tr></thead><tbody><tr><td>总耗时</td><td>1 周以上（估算）</td><td>24 分钟</td><td>约 -99%</td></tr><tr><td>资产数量</td><td>57 件</td><td>57 件</td><td>持平</td></tr><tr><td>尺寸与轴心一致性</td><td>需逐件核对</td><td>由自检强制保证</td><td>更可靠</td></tr><tr><td>摆放规则验证</td><td>手写用例</td><td>两端 26 项自检</td><td>自动</td></tr><tr><td>输出格式</td><td>模型文件</td><td>GLB + 结构化清单 + 可拖拽编辑器</td><td>可直接接入</td></tr><tr><td>可复用性</td><td>每次重新建模</td><td>改参数即出新变体</td><td>高</td></tr></tbody></table>
+            <p>Talos 在 24 分钟内产出 57 件带统一规范的 3D 资产、一栋两层别墅与一个可拖拽编辑器。Python 端 11 类检查与编辑器 15 项自检全部通过，其中编辑器自检在页面打开时自动运行。（数据截至 2026 年 10 月）</p>
+          </div>
+        </section>
+        <section class="legal-section">
+          <h2>业务影响</h2>
+          <div class="section-body">
+            <ul><li>单次产出：从“先建规范再逐件建模”变成“先立规范、再批量生成”。规范由程序强制执行，团队不再需要靠人工评审去发现浮空与轴心偏移。</li><li>扩量成本：加一件新家具是写一个函数，自动进入资产库、清单、编辑器与碰撞检查。想要新变体改参数即可，边际成本很低。</li><li>规则正确性：摆放判定抽成独立模块后，生成端与编辑器跑同一套规则、同一套自检。任何一侧出错，另一侧会先报出来。</li><li>引擎接入：资产清单自带尺寸、承托面与安装方式，引擎侧不需要再补隐藏参数即可实现摆放系统。</li></ul>
+          </div>
+        </section>
+        <section class="legal-section">
+          <h2>可复制的启示</h2>
+          <div class="section-body">
+            <ol><li>先立规范，再上量。单位、轴心、朝向、网格这些约定一旦定死，后续所有资产自动对齐；跳过这一步，几十件之后一定返工。</li><li>把验收标准写进 Prompt。写明“自检全绿”之后，完成信号就变得可判定，不需要每轮重新对齐“什么算做完”。</li><li>追加需求时显式写出“不变”的部分。把边界画出来，改动范围才可控。</li><li>要求两端跑同一套自检。生成端与运行端各写一套校验，两边结果不一致时，先报错的那一侧往往才是对的。</li></ol>
+          </div>
+        </section>
+        <section class="legal-section">
+          <h2>常见问题</h2>
+          <div class="section-body">
+            <p><strong>Q：不装 Blender 也能做 3D 模型吗？</strong></p>
+            <p>A：低多边形的方体、圆柱、旋转体这类结构可以，本次 57 件家具全部如此生成。有机曲面（软包褶皱、异形椅背）用代码生成做不到，需配合建模软件或 3D 生成模型后再按同一套规范导出。</p>
+            <p><strong>Q：生成的资产能直接进 Unity 或 Godot 吗？</strong></p>
+            <p>A：可以。资产为 GLB 格式，另附 JSON 清单，含精确尺寸、占地网格、承托面与安装方式。引擎侧按清单实现摆放判定即可，不需要额外量尺寸。</p>
+            <p><strong>Q：房间能不能改成别的户型或尺寸？</strong></p>
+            <p>A：可以。房间尺寸、层数、楼梯位置都是参数，改一个数字即可重新生成整套墙体、地板与楼板；项目里已预留一个小户型预设。</p>
+            <p><strong>Q：这三段 Prompt 能复用到别的主题吗？</strong></p>
+            <p>A：可以。三段分别对应“立规范出首批资产”“加交互与规则”“扩容与新增能力”，是资产型项目的通用推进顺序。核心是先定规范与验收标准，再分批推进，每批以自检全绿收尾。</p>
+          </div>
+        </section>
+        <section class="legal-section">
+          </div>
+        </section>
+        <!-- blog:body:end -->
+      </div>
+      <p class="blog-back"><a href="/blog" title="← 返回博客">← 返回博客</a></p>
+    </div>
+
+  <section class="closing" id="download">
+    <div class="container closing-inner">
+      <h2>你的下一个任务，从这里开始</h2>
+      <p class="closing-label">桌面端</p>
+      <div class="closing-platforms">
+        <a class="closing-card" href="https://talos-dl-1256833134.cos.ap-guangzhou.myqcloud.com/v0.91.0/Talos-0.91.0-universal.dmg" title="下载 Talos macOS 版" target="_blank" rel="noopener" data-platform="mac" data-note="当前设备">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.9c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2-.1 1.6-.8 3-.8s1.8.8 3 .7c1.2 0 2-1.1 2.8-2.3.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-.9-2.5-3.6zM14.2 5.8c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
+          <span class="closing-card-text"><strong>macOS</strong><span class="closing-card-note"></span></span>
+          <span class="closing-card-action" aria-hidden="true">下载 ↓</span>
+        </a>
+        <a class="closing-card" href="https://talos-dl-1256833134.cos.ap-guangzhou.myqcloud.com/v0.91.0/Talos-Setup-0.91.0.exe" title="下载 Talos Windows 版" target="_blank" rel="noopener" data-platform="win" data-note="当前设备">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.3 10.4 4v7.3H3zM3 12.7h7.4V20L3 18.7zM11.4 3.9 21 2.5v8.8h-9.6zM11.4 12.3H21v8.8l-9.6-1.4z"/></svg>
+          <span class="closing-card-text"><strong>Windows</strong><span class="closing-card-note"></span></span>
+          <span class="closing-card-action" aria-hidden="true">下载 ↓</span>
+        </a>
+      </div>
+      <p class="closing-note"><a href="/downloads" title="查看系统要求与全部版本">查看系统要求与全部版本 →</a></p>
+    </div>
+  </section>
+  </main>
+
+  <!-- shared:footer:start -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-column">
+          <div class="footer-brand-lockup">
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <path d="M44.9 13.4L51.6 13.5L58.1 14.8L64.2 17.3L69.6 20.8L74.3 25.2L78.0 30.3L80.7 35.9L82.3 41.8L82.8 47.9L82.2 53.8L80.6 59.5L77.9 64.7L74.5 69.2L70.3 73.0L65.5 75.9L60.4 77.9L55.1 78.8L49.7 78.8L44.6 77.8L39.8 76.0L35.5 73.3L31.8 69.9L28.8 66.0L26.7 61.7L25.4 57.1L24.9 52.5L25.4 47.9L26.6 43.6L28.5 39.7L31.1 36.2L34.3 33.3L37.8 31.1L41.6 29.7L45.5 28.9L49.5 28.9L53.2 29.6L56.7 31.0L59.9 32.9L62.5 35.3L64.6 38.1L66.1 41.2L67.0 44.4L67.3 47.7L67.0 50.8" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="50" cy="50" r="6.75" fill="none" stroke="currentColor" stroke-width="5.5"/>
+            </svg>
+            <span>talos</span>
+          </div>
+          <p class="footer-tagline">让增长机会，主动来找你。</p>
+        </div>
+        <div>
+          <h2 class="footer-heading">产品</h2>
+          <div class="footer-list"><a class="footer-item" href="/use-cases" title="解决方案">解决方案</a><a class="footer-item" href="/scenarios" title="怎么运作">怎么运作</a><a class="footer-item" href="/pricing" title="定价">定价</a><a class="footer-item" href="/downloads#latest" title="下载 Talos">下载 Talos</a><a class="footer-item" href="/downloads#requirements" title="系统要求">系统要求</a><a class="footer-item" href="/changelog" title="更新日志">更新日志</a></div>
+        </div>
+        <div>
+          <h2 class="footer-heading">资源</h2>
+          <div class="footer-list"><a class="footer-item" href="/blog" title="博客">博客</a><a class="footer-item" href="/learn" title="学习中心">学习中心</a><a class="footer-item" href="/faq" title="常见问题">常见问题</a><a class="footer-item" href="/about" title="关于 Talos">关于 Talos</a><a class="footer-item" href="/testimonials" title="用户声音">用户声音</a><a class="footer-item" href="https://github.com/landerzhang/talos-releases" title="发布仓库" target="_blank" rel="noopener">发布仓库</a></div>
+        </div>
+        <div>
+          <h2 class="footer-heading">联系</h2>
+          <div class="footer-list"><a class="footer-item" href="/contact" title="合作">合作</a><a class="footer-item" href="mailto:support@taloswork.ai" title="支持邮箱">支持邮箱</a><a class="footer-item" href="/privacy" title="隐私政策">隐私政策</a><a class="footer-item" href="/terms" title="服务条款">服务条款</a><a class="footer-item" href="/legal" title="法律信息">法律信息</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copyright">© 2026 Nexora AI Limited</span>
+        <div class="footer-social"><a class="footer-social-link" href="#" title="Reddit" aria-label="Reddit"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg></a><a class="footer-social-link" href="#" title="X" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a><a class="footer-social-link" href="#" title="小红书" aria-label="小红书"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.405 9.879c.002.016.01.02.07.019h.725a.797.797 0 0 0 .78-.972.794.794 0 0 0-.884-.618.795.795 0 0 0-.692.794c0 .101-.002.666.001.777zm-11.509 4.808c-.203.001-1.353.004-1.685.003a2.528 2.528 0 0 1-.766-.126.025.025 0 0 0-.03.014L7.7 16.127a.025.025 0 0 0 .01.032c.111.06.336.124.495.124.66.01 1.32.002 1.981 0 .01 0 .02-.006.023-.015l.712-1.545a.025.025 0 0 0-.024-.036zM.477 9.91c-.071 0-.076.002-.076.01a.834.834 0 0 0-.01.08c-.027.397-.038.495-.234 3.06-.012.24-.034.389-.135.607-.026.057-.033.042.003.112.046.092.681 1.523.787 1.74.008.015.011.02.017.02.008 0 .033-.026.047-.044.147-.187.268-.391.371-.606.306-.635.44-1.325.486-1.706.014-.11.021-.22.03-.33l.204-2.616.022-.293c.003-.029 0-.033-.03-.034zm7.203 3.757a1.427 1.427 0 0 1-.135-.607c-.004-.084-.031-.39-.235-3.06a.443.443 0 0 0-.01-.082c-.004-.011-.052-.008-.076-.008h-1.48c-.03.001-.034.005-.03.034l.021.293c.076.982.153 1.964.233 2.946.05.4.186 1.085.487 1.706.103.215.223.419.37.606.015.018.037.051.048.049.02-.003.742-1.642.804-1.765.036-.07.03-.055.003-.112zm3.861-.913h-.872a.126.126 0 0 1-.116-.178l1.178-2.625a.025.025 0 0 0-.023-.035l-1.318-.003a.148.148 0 0 1-.135-.21l.876-1.954a.025.025 0 0 0-.023-.035h-1.56c-.01 0-.02.006-.024.015l-.926 2.068c-.085.169-.314.634-.399.938a.534.534 0 0 0-.02.191.46.46 0 0 0 .23.378.981.981 0 0 0 .46.119h.59c.041 0-.688 1.482-.834 1.972a.53.53 0 0 0-.023.172.465.465 0 0 0 .23.398c.15.092.342.12.475.12l1.66-.001c.01 0 .02-.006.023-.015l.575-1.28a.025.025 0 0 0-.024-.035zm-6.93-4.937H3.1a.032.032 0 0 0-.034.033c0 1.048-.01 2.795-.01 6.829 0 .288-.269.262-.28.262h-.74c-.04.001-.044.004-.04.047.001.037.465 1.064.555 1.263.01.02.03.033.051.033.157.003.767.009.938-.014.153-.02.3-.06.438-.132.3-.156.49-.419.595-.765.052-.172.075-.353.075-.533.002-2.33 0-4.66-.007-6.991a.032.032 0 0 0-.032-.032zm11.784 6.896c0-.014-.01-.021-.024-.022h-1.465c-.048-.001-.049-.002-.05-.049v-4.66c0-.072-.005-.07.07-.07h.863c.08 0 .075.004.075-.074V8.393c0-.082.006-.076-.08-.076h-3.5c-.064 0-.075-.006-.075.073v1.445c0 .083-.006.077.08.077h.854c.075 0 .07-.004.07.07v4.624c0 .095.008.084-.085.084-.37 0-1.11-.002-1.304 0-.048.001-.06.03-.06.03l-.697 1.519s-.014.025-.008.036c.006.01.013.008.058.008 1.748.003 3.495.002 5.243.002.03-.001.034-.006.035-.033v-1.539zm4.177-3.43c0 .013-.007.023-.02.024-.346.006-.692.004-1.037.004-.014-.002-.022-.01-.022-.024-.005-.434-.007-.869-.01-1.303 0-.072-.006-.071.07-.07l.733-.003c.041 0 .081.002.12.015.093.025.16.107.165.204.006.431.002 1.153.001 1.153zm2.67.244a1.953 1.953 0 0 0-.883-.222h-.18c-.04-.001-.04-.003-.042-.04V10.21c0-.132-.007-.263-.025-.394a1.823 1.823 0 0 0-.153-.53 1.533 1.533 0 0 0-.677-.71 2.167 2.167 0 0 0-1-.258c-.153-.003-.567 0-.72 0-.07 0-.068.004-.068-.065V7.76c0-.031-.01-.041-.046-.039H17.93s-.016 0-.023.007c-.006.006-.008.012-.008.023v.546c-.008.036-.057.015-.082.022h-.95c-.022.002-.028.008-.03.032v1.481c0 .09-.004.082.082.082h.913c.082 0 .072.128.072.128V11.19s.003.117-.06.117h-1.482c-.068 0-.06.082-.06.082v1.445s-.01.068.064.068h1.457c.082 0 .076-.006.076.079v3.225c0 .088-.007.081.082.081h1.43c.09 0 .082.007.082-.08v-3.27c0-.029.006-.035.033-.035l2.323-.003c.098 0 .191.02.28.061a.46.46 0 0 1 .274.407c.008.395.003.79.003 1.185 0 .259-.107.367-.33.367h-1.218c-.023.002-.029.008-.028.033.184.437.374.871.57 1.303a.045.045 0 0 0 .04.026c.17.005.34.002.51.003.15-.002.517.004.666-.01a2.03 2.03 0 0 0 .408-.075c.59-.18.975-.698.976-1.313v-1.981c0-.128-.01-.254-.034-.38 0 .078-.029-.641-.724-.998z"/></svg></a><a class="footer-social-link" href="#" title="知乎" aria-label="知乎"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.721 0C2.251 0 0 2.25 0 5.719V18.28C0 21.751 2.252 24 5.721 24h12.56C21.751 24 24 21.75 24 18.281V5.72C24 2.249 21.75 0 18.281 0zm1.964 4.078c-.271.73-.5 1.434-.68 2.11h4.587c.545-.006.445 1.168.445 1.171H9.384a58.104 58.104 0 01-.112 3.797h2.712c.388.023.393 1.251.393 1.266H9.183a9.223 9.223 0 01-.408 2.102l.757-.604c.452.456 1.512 1.712 1.906 2.177.473.681.063 2.081.063 2.081l-2.794-3.382c-.653 2.518-1.845 3.607-1.845 3.607-.523.468-1.58.82-2.64.516 2.218-1.73 3.44-3.917 3.667-6.497H4.491c0-.015.197-1.243.806-1.266h2.71c.024-.32.086-3.254.086-3.797H6.598c-.136.406-.158.447-.268.753-.594 1.095-1.603 1.122-1.907 1.155.906-1.821 1.416-3.6 1.591-4.064.425-1.124 1.671-1.125 1.671-1.125zM13.078 6h6.377v11.33h-2.573l-2.184 1.373-.401-1.373h-1.219zm1.313 1.219v8.86h.623l.263.937 1.455-.938h1.456v-8.86z"/></svg></a><a class="footer-social-link" href="#" title="抖音" aria-label="抖音"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/site-shell.js" defer></script>
+  <!-- shared:footer:end -->
+  <script src="../assets/js/blog-filter.js" defer></script>
+  <script src="../assets/js/download-hint.js" defer></script>
+</body>
+</html>
