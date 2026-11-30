@@ -564,7 +564,7 @@ More people ask AI for recommendations instead of searching. AI answers usually 
 Source: https://taloswork.ai/en/reddit-marketing
 Markdown: https://taloswork.ai/en/reddit-marketing.md
 
-# On Reddit, answer honestly as the maker
+# Reddit community reply agent
 
 Redditors dislike ads but welcome makers who know their stuff. Talos helps you show up in the right threads and answer well, as the maker.
 

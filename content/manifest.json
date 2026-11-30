@@ -459,21 +459,21 @@
       "id": "reddit-marketing:zh-CN",
       "type": "use-case",
       "language": "zh-CN",
-      "title": "Reddit 推广：找到求推荐的帖子并真诚回复｜Talos",
-      "description": "Talos 在相关子版块里发现求推荐、找替代、吐槽竞品的帖子，读懂版规，写好先表明身份、先回答问题的回复，你确认后发布并追踪点击与注册。",
+      "title": "Reddit 社区回复代理：找到求推荐的帖子，把回复写好｜Talos",
+      "description": "Talos 在相关子版块里找到求推荐、找替代的帖子，读懂版规，写好先表明身份、先回答问题的回复，你确认后用自己的账号发布。",
       "canonical_url": "https://taloswork.ai/reddit-marketing",
       "markdown_url": "https://taloswork.ai/reddit-marketing.md",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-11-30"
     },
     {
       "id": "reddit-marketing:en",
       "type": "use-case",
       "language": "en",
-      "title": "Reddit Promotion: Find Recommendation Threads and Reply Honestly | Talos",
-      "description": "Talos finds threads asking for recommendations, alternatives or complaining about competitors in relevant subreddits, reads the rules, and drafts replies that disclose who you are and answer first. You approve, then it tracks clicks and sign-ups.",
+      "title": "Reddit community reply agent: find recommendation threads, write the reply | Talos",
+      "description": "Talos finds recommendation and alternative-seeking threads in relevant subreddits, reads each community's rules, and drafts replies that disclose who you are and answer first. You approve before anything is posted from your own account.",
       "canonical_url": "https://taloswork.ai/en/reddit-marketing",
       "markdown_url": "https://taloswork.ai/en/reddit-marketing.md",
-      "last_updated": "2026-11-24"
+      "last_updated": "2026-11-30"
     },
     {
       "id": "x-twitter-marketing:zh-CN",
