@@ -864,4 +864,18 @@
     <lastmod>2026-11-17</lastmod>
   </url>
   <!-- learn:end -->
+  <url>
+    <loc>https://taloswork.ai/ai-marketing-agents</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://taloswork.ai/ai-marketing-agents"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taloswork.ai/en/ai-marketing-agents"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taloswork.ai/ai-marketing-agents"/>
+    <lastmod>2026-11-07</lastmod>
+  </url>
+  <url>
+    <loc>https://taloswork.ai/en/ai-marketing-agents</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://taloswork.ai/ai-marketing-agents"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://taloswork.ai/en/ai-marketing-agents"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://taloswork.ai/ai-marketing-agents"/>
+    <lastmod>2026-11-07</lastmod>
+  </url>
 </urlset>
